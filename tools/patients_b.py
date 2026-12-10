@@ -1,11 +1,11 @@
-"""Synthetic patient specs, part B (DEMO-0011..0020). All invented."""
+"""Synthetic patient specs, part B (M100011..M100020). All invented."""
 from patients_a import L, R, I, Pr, T, M
 
 P = []
 
-# ---------------------------------------------------------------- DEMO-0011
+# ---------------------------------------------------------------- M100011
 P.append(dict(
-    mrn="DEMO-0011", given="Susan", family="Placebo", dob="1979-05-14",
+    mrn="M100011", given="Susan", family="Placebo", dob="1979-05-14",
     address="5 Stand-In St, Leander, TX 00000 (fictional)", phone="(512) 555-0111", menopause="premenopausal on OFS (leuprolide)", ecog=1, height=172, weight=70.0,
     insurance=dict(payer="GCH", plan="Gulf Coast Health Choice PPO (fictional)", member_id="GCH-4412907", group="GCH-77810", type="Commercial PPO", effective="2022-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -52,9 +52,9 @@ P.append(dict(
     plan=["CBC today; transfuse if Hgb <8 or symptomatic.", "Continue olaparib 250 mg BID + leuprolide.", "Cascade testing letters."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0012
+# ---------------------------------------------------------------- M100012
 P.append(dict(
-    mrn="DEMO-0012", given="Karen", family="Dummy", dob="1968-10-23",
+    mrn="M100012", given="Karen", family="Dummy", dob="1968-10-23",
     address="19 Facsimile Pl, Hutto, TX 00000 (fictional)", phone="(512) 555-0112", menopause="postmenopausal", ecog=0, height=164, weight=77.0,
     insurance=dict(payer="PMI", plan="Prairie Mutual Choice HMO (fictional)", member_id="PMI-7731034", group="PMI-31440", type="Commercial HMO", effective="2024-01-01"),
     oncologist="PRV-DEMO",
@@ -88,9 +88,9 @@ P.append(dict(
     plan=["Reauthorize abemaciclib urgently.", "Labs monthly.", "Baseline DEXA."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0013
+# ---------------------------------------------------------------- M100013
 P.append(dict(
-    mrn="DEMO-0013", given="Nancy", family="Fictional", dob="1984-04-30",
+    mrn="M100013", given="Nancy", family="Fictional", dob="1984-04-30",
     address="230 Pretend Pkwy, Manor, TX 00000 (fictional)", phone="(512) 555-0113", menopause="premenopausal", ecog=0, height=158, weight=55.0,
     insurance=dict(payer="TDM", plan="Texas Demo Medicaid - STAR (fictional)", member_id="TDM-55120773", group="TDM-STAR", type="Medicaid managed care", effective="2025-06-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -126,9 +126,9 @@ P.append(dict(
     plan=["Echo before C9.", "Continue T-DM1 if PLT >=75 and LFT <=3x ULN.", "Continue tamoxifen."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0014
+# ---------------------------------------------------------------- M100014
 P.append(dict(
-    mrn="DEMO-0014", given="Betty", family="Imaginary", dob="1950-01-09",
+    mrn="M100014", given="Betty", family="Imaginary", dob="1950-01-09",
     address="8 Hypothesis Ln, Wimberley, TX 00000 (fictional)", phone="(512) 555-0114", menopause="postmenopausal", ecog=0, height=155, weight=60.0,
     insurance=dict(payer="LSSA", plan="Lone Star Senior Advantage HMO (fictional)", member_id="LSSA-30017745", group="LSSA-MA-02", type="Medicare Advantage", effective="2015-01-01"),
     oncologist="PRV-DEMO",
@@ -161,9 +161,9 @@ P.append(dict(
     plan=["Mammogram and DEXA - schedule now.", "Exercise/acupuncture for arthralgia; consider switch to letrozole if intolerable."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0015
+# ---------------------------------------------------------------- M100015
 P.append(dict(
-    mrn="DEMO-0015", given="Sandra", family="Sampleton", dob="1973-06-17",
+    mrn="M100015", given="Sandra", family="Sampleton", dob="1973-06-17",
     address="400 Example Bend, Lockhart, TX 00000 (fictional)", phone="(512) 555-0115", menopause="perimenopausal", ecog=0, height=167, weight=83.0,
     insurance=dict(payer="GCH", plan="Gulf Coast Health Value HMO (fictional)", member_id="GCH-4419330", group="GCH-90211", type="Commercial HMO", effective="2026-11-01", verification="PENDING - plan effective 11/01; eligibility not yet verified"),
     oncologist="PRV-DEMO",
@@ -203,9 +203,9 @@ P.append(dict(
     plan=["Complete staging (CT C/A/P, bone scan) and breast MRI.", "Await HER2 ISH / Ki-67.", "Genetic counseling (age, triple-risk features).", "Surgery consult. Port placement once regimen confirmed."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0016
+# ---------------------------------------------------------------- M100016
 P.append(dict(
-    mrn="DEMO-0016", given="Carol", family="Mockingbird", dob="1977-09-02",
+    mrn="M100016", given="Carol", family="Mockingbird", dob="1977-09-02",
     address="77 Lorem Ipsum Rd, Dripping Springs, TX 00000 (fictional)", phone="(512) 555-0116", menopause="postmenopausal (chemotherapy-induced)", ecog=1, height=169, weight=65.0,
     insurance=dict(payer="GCH", plan="Gulf Coast Health Choice PPO (fictional)", member_id="GCH-4415562", group="GCH-77810", type="Commercial PPO", effective="2023-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -250,9 +250,9 @@ P.append(dict(
     plan=["Appeal with 2025 lung biopsy report; request peer-to-peer.", "If delays continue, consider trial or eribulin bridge.", "Repeat thoracentesis PRN."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0017
+# ---------------------------------------------------------------- M100017
 P.append(dict(
-    mrn="DEMO-0017", given="Deborah", family="Exampleton", dob="1961-04-04",
+    mrn="M100017", given="Deborah", family="Exampleton", dob="1961-04-04",
     address="15 Specimen St, Taylor, TX 00000 (fictional)", phone="(512) 555-0117", menopause="postmenopausal", ecog=1, height=163, weight=72.0,
     insurance=dict(payer="LSSA", plan="Lone Star Senior Advantage PPO (fictional)", member_id="LSSA-30104456", group="LSSA-MA-01", type="Medicare Advantage", effective="2026-05-01"),
     oncologist="PRV-DEMO",
@@ -290,9 +290,9 @@ P.append(dict(
     plan=["Ribociclib 600 mg d1-21 once covered.", "Chase coverage determination; request expedited.", "Copay foundation.", "Follow ctDNA."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0018
+# ---------------------------------------------------------------- M100018
 P.append(dict(
-    mrn="DEMO-0018", given="Michelle", family="Phantom", dob="1990-11-11",
+    mrn="M100018", given="Michelle", family="Phantom", dob="1990-11-11",
     address="2 Model Ct, Austin, TX 00000 (fictional)", phone="(512) 555-0118", menopause="premenopausal on OFS", ecog=0, height=170, weight=62.0,
     insurance=dict(payer="PMI", plan="Prairie Mutual Select PPO (fictional)", member_id="PMI-7740021", group="PMI-31002", type="Commercial PPO", effective="2024-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -326,9 +326,9 @@ P.append(dict(
     plan=["Continue olaparib 1 year.", "Monthly CBC.", "Discuss POSITIVE-trial-style treatment interruption for pregnancy in future.", "Psycho-oncology referral."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0019
+# ---------------------------------------------------------------- M100019
 P.append(dict(
-    mrn="DEMO-0019", given="Laura", family="Testarossa", dob="1976-03-21",
+    mrn="M100019", given="Laura", family="Testarossa", dob="1976-03-21",
     address="61 Stub Ave, Elgin, TX 00000 (fictional)", phone="(512) 555-0119", menopause="perimenopausal", ecog=1, height=160, weight=59.0,
     insurance=dict(payer="TDM", plan="Texas Demo Medicaid - STAR (fictional)", member_id="TDM-55139902", group="TDM-STAR", type="Medicaid managed care", effective="2026-08-01"),
     oncologist="PRV-DEMO",
@@ -360,9 +360,9 @@ P.append(dict(
     plan=["Echo before C5 (12/15).", "Prophylactic loperamide; consider dose reduction of docetaxel.", "Surgery after C6."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0020
+# ---------------------------------------------------------------- M100020
 P.append(dict(
-    mrn="DEMO-0020", given="Joan", family="Hypothetical", dob="1948-07-27",
+    mrn="M100020", given="Joan", family="Hypothetical", dob="1948-07-27",
     address="99 Conjecture Cir, Bee Cave, TX 00000 (fictional)", phone="(512) 555-0120", menopause="postmenopausal", ecog=1, height=152, weight=54.0,
     insurance=dict(payer="LSSA", plan="Lone Star Senior Advantage PPO (fictional)", member_id="LSSA-30008891", group="LSSA-MA-01", type="Medicare Advantage", effective="2013-07-01"),
     oncologist="PRV-DEMO",
