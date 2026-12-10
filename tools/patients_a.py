@@ -1,4 +1,4 @@
-"""Synthetic patient specs, part A (DEMO-0001..0010). All invented."""
+"""Synthetic patient specs, part A (M100001..M100010). All invented."""
 
 def L(setting, line, regimen, drugs, start, end=None, status="completed", response=None, stop=None, intent=None):
     return dict(setting=setting, line=line, regimen=regimen, drugs=drugs, start=start, end=end, status=status, response=response, stop=stop, intent=intent)
@@ -20,9 +20,9 @@ def M(date, type_, frm, subject, body, status="unread", priority="normal"):
 
 P = []
 
-# ---------------------------------------------------------------- DEMO-0001
+# ---------------------------------------------------------------- M100001
 P.append(dict(
-    mrn="DEMO-0001", given="Jane", family="Sample", dob="1968-04-12", portal_mrn="MRN-0001",
+    mrn="M100001", given="Jane", family="Sample", dob="1968-04-12",
     address="12 Example Lane, Austin, TX 00000 (fictional)", phone="(512) 555-0101", menopause="postmenopausal", ecog=1, height=165, weight=71.4,
     insurance=dict(payer="BBH", plan="Bluebonnet Gold PPO (fictional)", member_id="BBH-100001", group="BBH-GRP-2201", type="Commercial PPO", effective="2026-01-01"),
     oncologist="PRV-DEMO",
@@ -89,9 +89,9 @@ P.append(dict(
     plan=["Start trastuzumab deruxtecan 5.4 mg/kg IV q21d - target C1D1 2026-12-17 pending Bluebonnet prior authorization.", "PA team: submit to Bluebonnet with 2023-03-20 liver biopsy HER2 IHC 1+ report, prior-therapy list and 2026-12-04 echo.", "Premedication: olanzapine 5 mg + 5-HT3 + dexamethasone (high emetogenic risk).", "ILD/pneumonitis education; baseline CT chest reviewed (no ILD). Restage after 3 cycles.", "Continue denosumab q4w. Stop capecitabine.", "Refer to research coordinator: screen for HER2-low / ADC trials as alternative."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0002
+# ---------------------------------------------------------------- M100002
 P.append(dict(
-    mrn="DEMO-0002", given="Maria", family="Testcase", dob="1975-09-30", portal_mrn="MRN-0002",
+    mrn="M100002", given="Maria", family="Testcase", dob="1975-09-30",
     address="88 Placeholder Ave, Pflugerville, TX 00000 (fictional)", phone="(512) 555-0102", menopause="postmenopausal (amenorrhea since 2024; FSH 68, E2 <15 on 2026-10-30)", ecog=1, height=160, weight=64.0,
     insurance=dict(payer="BBH", plan="Bluebonnet Silver HMO (fictional)", member_id="BBH-100002", group="BBH-GRP-3307", type="Commercial HMO", effective="2025-01-01"),
     oncologist="PRV-DEMO",
@@ -143,9 +143,9 @@ P.append(dict(
     plan=["Continue ribociclib 600 mg d1-21 q28d + letrozole 2.5 mg daily.", "ECG on day 14 (12/19) and start of cycle 2; CBC/CMP q2 weeks x2 cycles then monthly.", "Zoledronic acid 4 mg q12w once dental clearance obtained.", "Follow up tissue NGS (PIK3CA, ESR1) - needed for later-line planning.", "Restaging CT + bone scan after 3 cycles (~late Feb 2027)."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0003
+# ---------------------------------------------------------------- M100003
 P.append(dict(
-    mrn="DEMO-0003", given="Linda", family="Placeholder", dob="1959-01-22", portal_mrn="MRN-0003",
+    mrn="M100003", given="Linda", family="Placeholder", dob="1959-01-22",
     address="301 Sample St, Georgetown, TX 00000 (fictional)", phone="(512) 555-0103", menopause="postmenopausal", ecog=1, height=162, weight=78.2,
     insurance=dict(payer="BBH", plan="Bluebonnet Medicare Advantage (fictional)", member_id="BBH-100003", group="BBH-MA-0001", type="Medicare Advantage", effective="2024-01-01"),
     oncologist="PRV-DEMO",
@@ -203,9 +203,9 @@ P.append(dict(
     plan=["Trastuzumab deruxtecan 5.4 mg/kg q21d once Bluebonnet approves (BBH-PA-2026-100102 in review).", "Research coordinator to screen ESR1-mutant / HER2-low trials.", "Gabapentin for neuropathy; PT referral for balance.", "Continue denosumab; monitor creatinine."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0004
+# ---------------------------------------------------------------- M100004
 P.append(dict(
-    mrn="DEMO-0004", given="Ann", family="Example", dob="1982-06-05", portal_mrn="MRN-0004",
+    mrn="M100004", given="Ann", family="Example", dob="1982-06-05",
     address="7 Demo Ct, Cedar Park, TX 00000 (fictional)", phone="(512) 555-0104", menopause="premenopausal (on goserelin since 2026-11-20)", ecog=0, height=168, weight=66.0,
     insurance=dict(payer="BBH", plan="Bluebonnet Gold PPO (fictional)", member_id="BBH-100004", group="BBH-GRP-2201", type="Commercial PPO", effective="2026-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -252,9 +252,9 @@ P.append(dict(
     plan=["Goserelin 3.6 mg q28d + anastrozole once estradiol confirms suppression.", "Add ribociclib 400 mg d1-21 q28d x 3 years - submit Bluebonnet PA (policy BB-ONC-0377).", "Baseline ECG (QTcF), CBC, LFTs before ribociclib.", "Baseline DEXA."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0005
+# ---------------------------------------------------------------- M100005
 P.append(dict(
-    mrn="DEMO-0005", given="Rosa", family="Fictitious", dob="1964-11-18", portal_mrn="MRN-0005",
+    mrn="M100005", given="Rosa", family="Fictitious", dob="1964-11-18",
     address="55 Mock Rd, San Marcos, TX 00000 (fictional)", phone="(512) 555-0105", menopause="postmenopausal", ecog=1, height=158, weight=69.5,
     insurance=dict(payer="BBH", plan="Bluebonnet Bronze EPO (fictional)", member_id="BBH-100005", group="BBH-GRP-4410", type="Commercial EPO", effective="2025-07-01"),
     oncologist="PRV-DEMO",
@@ -313,9 +313,9 @@ P.append(dict(
     plan=["Appeal Enhertu denial with ISH addendum, liver biopsy report, prior-therapy list (tamoxifen, anastrozole+ribociclib, capecitabine) and 11/16 CT.", "Request peer-to-peer if needed (by 12/22).", "Correct ICD-10 to C50.412 on appeal.", "Bridge: no therapy x 2-3 weeks acceptable; recheck LFTs weekly."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0006
+# ---------------------------------------------------------------- M100006
 P.append(dict(
-    mrn="DEMO-0006", given="Patricia", family="Mockwell", dob="1971-07-19",
+    mrn="M100006", given="Patricia", family="Mockwell", dob="1971-07-19",
     address="910 Fictional Blvd, Round Rock, TX 00000 (fictional)", phone="(512) 555-0106", menopause="postmenopausal", ecog=1, height=170, weight=74.0,
     insurance=dict(payer="GCH", plan="Gulf Coast Health Choice PPO (fictional)", member_id="GCH-4410021", group="GCH-77810", type="Commercial PPO", effective="2024-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -362,9 +362,9 @@ P.append(dict(
     plan=["Trastuzumab deruxtecan 5.4 mg/kg q21d pending Gulf Coast PA.", "Echo this week - required for PA and HER2 cardiac monitoring.", "MRI brain 8 weeks post-SRS.", "Taper dexamethasone off over 2 weeks."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0007
+# ---------------------------------------------------------------- M100007
 P.append(dict(
-    mrn="DEMO-0007", given="Grace", family="Fakerson", dob="1988-02-27",
+    mrn="M100007", given="Grace", family="Fakerson", dob="1988-02-27",
     address="14 Notreal Dr, Austin, TX 00000 (fictional)", phone="(512) 555-0107", menopause="premenopausal", ecog=0, height=163, weight=58.0,
     insurance=dict(payer="PMI", plan="Prairie Mutual Select PPO (fictional)", member_id="PMI-7720145", group="PMI-31002", type="Commercial PPO", effective="2025-01-01"),
     oncologist="PRV-PLACEHOLDER",
@@ -414,9 +414,9 @@ P.append(dict(
     plan=["Continue pembrolizumab to complete 9 adjuvant cycles; olaparib 300 mg BID x 1 year.", "TSH/free T4 6 weeks after levothyroxine start.", "Monthly CBC on olaparib.", "Gyn-onc referral for RRSO; cascade testing letter for relatives."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0008
+# ---------------------------------------------------------------- M100008
 P.append(dict(
-    mrn="DEMO-0008", given="Dorothy", family="Synthetica", dob="1955-03-03",
+    mrn="M100008", given="Dorothy", family="Synthetica", dob="1955-03-03",
     address="3 Imaginary Way, Bastrop, TX 00000 (fictional)", phone="(512) 555-0108", menopause="postmenopausal", ecog=1, height=157, weight=61.0,
     insurance=dict(payer="LSSA", plan="Lone Star Senior Advantage HMO (fictional)", member_id="LSSA-30088412", group="LSSA-MA-02", type="Medicare Advantage", effective="2020-04-01"),
     oncologist="PRV-DEMO",
@@ -467,9 +467,9 @@ P.append(dict(
     plan=["Continue sacituzumab 7.5 mg/kg d1,8 q21d with pegfilgrastim.", "Restaging CT now (overdue).", "Research coordinator: screen for post-ADC TNBC trials in case of progression.", "Diarrhea management: loperamide; hold if grade 3."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0009
+# ---------------------------------------------------------------- M100009
 P.append(dict(
-    mrn="DEMO-0009", given="Helen", family="Notreal", dob="1962-08-08",
+    mrn="M100009", given="Helen", family="Notreal", dob="1962-08-08",
     address="27 Synthetic Loop, Kyle, TX 00000 (fictional)", phone="(512) 555-0109", menopause="postmenopausal", ecog=0, height=166, weight=80.0,
     insurance=dict(payer="PMI", plan="Prairie Mutual Select PPO (fictional)", member_id="PMI-7720588", group="PMI-31002", type="Commercial PPO", effective="2023-01-01"),
     oncologist="PRV-DEMO",
@@ -516,9 +516,9 @@ P.append(dict(
     plan=["Research coordinator pre-screen for PIK3CA-mutant trials.", "Backup: capivasertib + fulvestrant - start PA.", "Dietitian referral; fasting glucose monitoring."],
 ))
 
-# ---------------------------------------------------------------- DEMO-0010
+# ---------------------------------------------------------------- M100010
 P.append(dict(
-    mrn="DEMO-0010", given="Barbara", family="Testwell", dob="1958-12-01",
+    mrn="M100010", given="Barbara", family="Testwell", dob="1958-12-01",
     address="64 Template Trl, Buda, TX 00000 (fictional)", phone="(512) 555-0110", menopause="postmenopausal", ecog=1, height=161, weight=68.0,
     insurance=dict(payer="LSSA", plan="Lone Star Senior Advantage PPO (fictional)", member_id="LSSA-30091277", group="LSSA-MA-01", type="Medicare Advantage", effective="2023-01-01"),
     oncologist="PRV-PLACEHOLDER",

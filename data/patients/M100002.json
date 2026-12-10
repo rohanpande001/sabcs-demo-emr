@@ -1,0 +1,2567 @@
+{
+ "resourceType": "PatientRecord",
+ "schema": "pmg-like-v1",
+ "synthetic": true,
+ "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+ "generated": "2026-12-10",
+ "mrn": "M100002",
+ "summary": {
+  "mrn": "M100002",
+  "name": "Maria Testcase",
+  "dob": "1975-09-30",
+  "age": 51,
+  "sex": "F",
+  "subtype": "HR+/HER2-negative (IHC 0)",
+  "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+  "stage": "Stage IV de novo (cT2 cN1 M1, bone-only)",
+  "currentTherapy": "Ribociclib + letrozole [active]",
+  "oncologist": "Dr. Alex Demo, MD",
+  "payer": "Bluebonnet Health Plan",
+  "plan": "Bluebonnet Silver HMO (fictional)",
+  "memberId": "BBH-100002",
+  "bluebonnetPortalMember": true,
+  "priorAuths": [
+   {
+    "ref": "BBH-PA-2026-100101",
+    "drug": "Ribociclib (Kisqali)",
+    "status": "Approved"
+   }
+  ],
+  "openTasks": 4,
+  "overdueTasks": 2,
+  "unreadInbox": 1,
+  "scenario": "De novo HR+/HER2- (IHC 0) bone-only metastatic breast cancer; 1L ribociclib + letrozole started 2026-12-05 after Bluebonnet approval. Monitoring calendar (ECG/LFT) and pending NGS.",
+  "useCases": [
+   "Nurse navigator: ribociclib monitoring + overdue items",
+   "Prior auth: approved Kisqali example (BBH-PA-2026-100101)"
+  ],
+  "dataQualityFlags": [
+   "Tissue NGS (PIK3CA/ESR1) sent 2026-11-02, still pending (>5 weeks).",
+   "Dental clearance before zoledronic acid overdue.",
+   "Day-14 ECG and LFTs not yet scheduled."
+  ],
+  "ecog": 1,
+  "lastVisit": "2026-12-05"
+ },
+ "Patient": {
+  "id": "M100002",
+  "pmgType": "Patient",
+  "resourceType": "Patient",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+  "identifier": [
+   {
+    "system": "urn:demo:lone-star-breast-oncology:mrn",
+    "value": "M100002"
+   }
+  ],
+  "mrn": "M100002",
+  "name": {
+   "given": [
+    "Maria"
+   ],
+   "family": "Testcase",
+   "text": "Maria Testcase"
+  },
+  "gender": "female",
+  "birthDate": "1975-09-30",
+  "age": 51,
+  "address": "88 Placeholder Ave, Pflugerville, TX 00000 (fictional)",
+  "telecom": [
+   {
+    "system": "phone",
+    "value": "(512) 555-0102",
+    "use": "mobile"
+   },
+   {
+    "system": "email",
+    "value": "maria.testcase@example.com"
+   }
+  ],
+  "preferredLanguage": "English/Spanish",
+  "menopausalStatus": "postmenopausal (amenorrhea since 2024; FSH 68, E2 <15 on 2026-10-30)",
+  "ecog": 1,
+  "primaryOncologist": "Dr. Alex Demo, MD",
+  "nurseNavigator": "Taylor Navigator, RN, OCN",
+  "clinic": "Lone Star Breast Oncology",
+  "emergencyContact": {
+   "name": "Family contact (fictional)",
+   "phone": "(512) 555-0192"
+  },
+  "heightCm": 160,
+  "weightKg": 64.0,
+  "bsaM2": 1.69
+ },
+ "ConditionState": [
+  {
+   "id": "M100002-ConditionState-001",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.412",
+    "display": "Breast cancer, left (upper-outer quadrant)"
+   },
+   "category": "oncology-primary",
+   "onsetDate": "2026-10-20",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "M100002-ConditionState-002",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "Z17.0",
+    "display": "Estrogen receptor positive status"
+   },
+   "category": "oncology-status",
+   "onsetDate": "2026-10-20",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "M100002-ConditionState-003",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "K21.9",
+    "display": "Gastroesophageal reflux disease"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2019-01-01",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "M100002-ConditionState-004",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "M54.50",
+    "display": "Low back pain due to bone metastases"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2026-09-15",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "M100002-ConditionState-005",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C79.51",
+    "display": "Secondary malignant neoplasm - Bone"
+   },
+   "category": "oncology-metastasis",
+   "onsetDate": "2026-10-14",
+   "clinicalStatus": "active"
+  }
+ ],
+ "CancerOccurrence": [
+  {
+   "id": "M100002-CancerOccurrence-001",
+   "pmgType": "CancerOccurrence",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.412",
+    "display": "Malignant neoplasm of upper-outer quadrant of left female breast"
+   },
+   "bodySite": "Left breast, upper-outer quadrant",
+   "laterality": "left",
+   "histology": "Invasive ductal carcinoma",
+   "diagnosisDate": "2026-10-20",
+   "tumorSizeCm": 3.2,
+   "clinicalStatus": "active",
+   "subtype": "HR+/HER2-negative (IHC 0)",
+   "currentStage": "Stage IV de novo (cT2 cN1 M1, bone-only)",
+   "recurrence": null
+  }
+ ],
+ "Stage": [
+  {
+   "id": "M100002-Stage-001",
+   "pmgType": "Stage",
+   "resourceType": "Observation",
+   "type": "clinical",
+   "system": "AJCC 8th edition (anatomic)",
+   "tnm": "cT2 cN1 cM1 (bone)",
+   "stageGroup": "IV",
+   "date": "2026-10-20"
+  },
+  {
+   "id": "M100002-Stage-002",
+   "pmgType": "Stage",
+   "resourceType": "Observation",
+   "type": "current",
+   "system": "AJCC 8th edition",
+   "stageGroup": "Stage IV de novo (cT2 cN1 M1, bone-only)",
+   "date": "2026-10-20"
+  }
+ ],
+ "Grade": [
+  {
+   "id": "M100002-Grade-001",
+   "pmgType": "Grade",
+   "resourceType": "Observation",
+   "system": "Nottingham (modified Scarff-Bloom-Richardson)",
+   "value": 2,
+   "display": "Grade 2",
+   "date": "2026-10-20"
+  }
+ ],
+ "Biomarker": [
+  {
+   "id": "M100002-Biomarker-001",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "ER",
+   "value": "Positive, 95%, strong",
+   "interpretation": "positive",
+   "method": "IHC (SP1)",
+   "specimen": "Left breast 2 o'clock, US-guided core biopsy",
+   "date": "2026-10-20",
+   "status": "final",
+   "sourceDocument": "M100002-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "M100002-Biomarker-002",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "PR",
+   "value": "Positive, 70%, strong",
+   "interpretation": "positive",
+   "method": "IHC (1E2)",
+   "specimen": "Left breast 2 o'clock, US-guided core biopsy",
+   "date": "2026-10-20",
+   "status": "final",
+   "sourceDocument": "M100002-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "M100002-Biomarker-003",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "HER2 IHC",
+   "value": "0",
+   "interpretation": "negative (HER2-null)",
+   "method": "IHC (4B5)",
+   "specimen": "Left breast 2 o'clock, US-guided core biopsy",
+   "date": "2026-10-20",
+   "status": "final",
+   "sourceDocument": "M100002-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "M100002-Biomarker-004",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "Ki-67",
+   "value": "20%",
+   "interpretation": "intermediate",
+   "method": "IHC (MIB-1)",
+   "specimen": "Left breast 2 o'clock, US-guided core biopsy",
+   "date": "2026-10-20",
+   "status": "final",
+   "sourceDocument": "M100002-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "M100002-Biomarker-005",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "ER",
+   "value": "Positive, 90%",
+   "interpretation": "positive",
+   "method": "IHC (SP1), decalcified - interpret with caution",
+   "specimen": "Left iliac bone, CT-guided core biopsy (decalcified)",
+   "date": "2026-10-28",
+   "status": "final",
+   "sourceDocument": "M100002-Document-002",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "M100002-Biomarker-006",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "PIK3CA",
+   "value": "Pending",
+   "interpretation": "pending",
+   "method": "Tissue NGS",
+   "specimen": "Left breast core 2026-10-20 (tissue)",
+   "date": "2026-11-02",
+   "status": "pending",
+   "sourceDocument": "M100002-Document-003",
+   "category": "genomic"
+  },
+  {
+   "id": "M100002-Biomarker-007",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "ESR1",
+   "value": "Pending",
+   "interpretation": "pending",
+   "method": "Tissue NGS",
+   "specimen": "Left breast core 2026-10-20 (tissue)",
+   "date": "2026-11-02",
+   "status": "pending",
+   "sourceDocument": "M100002-Document-003",
+   "category": "genomic"
+  }
+ ],
+ "Metastasis": [
+  {
+   "id": "M100002-Metastasis-001",
+   "pmgType": "Metastasis",
+   "resourceType": "Condition",
+   "site": "Bone",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C79.51",
+    "display": "Secondary malignant neoplasm - Bone"
+   },
+   "diagnosisDate": "2026-10-14",
+   "confirmation": "MRI spine + biopsy-proven (left iliac) 2026-10-28",
+   "status": "active"
+  }
+ ],
+ "MedicationState": [
+  {
+   "id": "M100002-MedicationState-001",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "ribociclib",
+   "brand": "Kisqali",
+   "code": {
+    "system": "route",
+    "code": "oral"
+   },
+   "dose": "600 mg",
+   "route": "PO",
+   "schedule": "daily d1-21 q28d",
+   "category": "antineoplastic",
+   "startDate": "2026-12-05",
+   "endDate": null,
+   "status": "active",
+   "regimen": "Ribociclib + letrozole",
+   "setting": "metastatic",
+   "lineOfTherapy": 1
+  },
+  {
+   "id": "M100002-MedicationState-002",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "letrozole",
+   "brand": "Femara",
+   "code": {
+    "system": "route",
+    "code": "oral"
+   },
+   "dose": "2.5 mg",
+   "route": "PO",
+   "schedule": "daily",
+   "category": "antineoplastic",
+   "startDate": "2026-12-05",
+   "endDate": null,
+   "status": "active",
+   "regimen": "Ribociclib + letrozole",
+   "setting": "metastatic",
+   "lineOfTherapy": 1
+  },
+  {
+   "id": "M100002-MedicationState-003",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "zoledronic acid",
+   "dose": "4 mg IV q12 weeks (planned; pending dental clearance)",
+   "category": "supportive/other",
+   "startDate": "2026-12-10",
+   "endDate": null,
+   "status": "active"
+  },
+  {
+   "id": "M100002-MedicationState-004",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "oxycodone",
+   "dose": "5 mg PO q6h PRN pain",
+   "category": "supportive/other",
+   "startDate": "2026-10-14",
+   "endDate": null,
+   "status": "active"
+  },
+  {
+   "id": "M100002-MedicationState-005",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "omeprazole",
+   "dose": "20 mg PO daily",
+   "category": "supportive/other",
+   "startDate": "2019-01-01",
+   "endDate": null,
+   "status": "active"
+  },
+  {
+   "id": "M100002-MedicationState-006",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "calcium + vitamin D3",
+   "dose": "600 mg/800 IU PO BID",
+   "category": "supportive/other",
+   "startDate": "2026-11-25",
+   "endDate": null,
+   "status": "active"
+  }
+ ],
+ "TreatmentPlan": [
+  {
+   "id": "M100002-TreatmentPlan-001",
+   "pmgType": "TreatmentPlan",
+   "resourceType": "CarePlan",
+   "setting": "metastatic",
+   "lineOfTherapy": 1,
+   "regimen": "Ribociclib + letrozole",
+   "intent": "palliative",
+   "startDate": "2026-12-05",
+   "endDate": null,
+   "status": "active",
+   "bestResponse": null,
+   "reasonStopped": null,
+   "prescriber": "Dr. Alex Demo, MD"
+  }
+ ],
+ "Laboratory": [
+  {
+   "id": "M100002-Laboratory-027",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 5.8,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-028",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 4.0,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-029",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 12.1,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-030",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 229,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-031",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 0.78,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-032",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 22,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-033",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 19,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-034",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.52,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-035",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 181,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "H",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-036",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 91,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-037",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.3,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-038",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 10.0,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-039",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.0,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-12-05",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-041",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "CA 27-29",
+   "code": {
+    "system": "LOINC",
+    "code": "17842-6"
+   },
+   "value": 81,
+   "unit": "U/mL",
+   "referenceRange": "<38",
+   "flag": "H",
+   "date": "2026-12-05",
+   "panel": "Tumor marker",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-042",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "QTcF (ECG)",
+   "code": {
+    "system": "LOINC",
+    "code": "8636-3"
+   },
+   "value": 428,
+   "unit": "ms",
+   "referenceRange": "-450",
+   "flag": "",
+   "date": "2026-11-25",
+   "panel": "ECG",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-014",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 5.8,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-015",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 3.8,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-016",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 12.2,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-017",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 239,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-018",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 0.81,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-019",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 23,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-020",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 21,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-021",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.52,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-022",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 179,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "H",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-023",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 93,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-024",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.2,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-025",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.4,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-026",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.2,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-11-21",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-001",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 5.9,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-002",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 3.6,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-003",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 14.0,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-004",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 240,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-005",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 0.79,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-006",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 22,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-007",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 20,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-008",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.52,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-009",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 188,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "H",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-010",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 90,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-011",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 3.8,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-012",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.8,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-013",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.3,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-11-07",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-040",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "CA 27-29",
+   "code": {
+    "system": "LOINC",
+    "code": "17842-6"
+   },
+   "value": 88,
+   "unit": "U/mL",
+   "referenceRange": "<38",
+   "flag": "H",
+   "date": "2026-10-30",
+   "panel": "Tumor marker",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-043",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "FSH",
+   "code": {
+    "system": "LOINC",
+    "code": "15067-2"
+   },
+   "value": 68,
+   "unit": "mIU/mL",
+   "referenceRange": "see report",
+   "flag": "",
+   "date": "2026-10-30",
+   "panel": "Chemistry/endocrine",
+   "status": "final"
+  },
+  {
+   "id": "M100002-Laboratory-044",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Estradiol",
+   "code": {
+    "system": "LOINC",
+    "code": "2243-4"
+   },
+   "value": 12,
+   "unit": "pg/mL",
+   "referenceRange": "see report",
+   "flag": "",
+   "date": "2026-10-30",
+   "panel": "Chemistry/endocrine",
+   "status": "final"
+  }
+ ],
+ "Vitals": [
+  {
+   "id": "M100002-Vitals-006",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-12-05",
+   "encounter": "M100002-Encounter-006",
+   "bpSystolic": 131,
+   "bpDiastolic": 77,
+   "heartRate": 68,
+   "temperatureC": 37.0,
+   "respiratoryRate": 18,
+   "spo2": 95,
+   "weightKg": 64.1,
+   "heightCm": 160,
+   "bmi": 25.0,
+   "painScore": 1,
+   "ecog": 1
+  },
+  {
+   "id": "M100002-Vitals-005",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-11-25",
+   "encounter": "M100002-Encounter-005",
+   "bpSystolic": 114,
+   "bpDiastolic": 85,
+   "heartRate": 87,
+   "temperatureC": 36.9,
+   "respiratoryRate": 16,
+   "spo2": 98,
+   "weightKg": 63.7,
+   "heightCm": 160,
+   "bmi": 24.9,
+   "painScore": 2,
+   "ecog": 1
+  },
+  {
+   "id": "M100002-Vitals-004",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-11-21",
+   "encounter": "M100002-Encounter-004",
+   "bpSystolic": 131,
+   "bpDiastolic": 72,
+   "heartRate": 87,
+   "temperatureC": 36.7,
+   "respiratoryRate": 15,
+   "spo2": 98,
+   "weightKg": 64.5,
+   "heightCm": 160,
+   "bmi": 25.2,
+   "painScore": 1,
+   "ecog": 1
+  },
+  {
+   "id": "M100002-Vitals-003",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-11-07",
+   "encounter": "M100002-Encounter-003",
+   "bpSystolic": 134,
+   "bpDiastolic": 69,
+   "heartRate": 87,
+   "temperatureC": 37.0,
+   "respiratoryRate": 16,
+   "spo2": 96,
+   "weightKg": 64.0,
+   "heightCm": 160,
+   "bmi": 25.0,
+   "painScore": 3,
+   "ecog": 1
+  },
+  {
+   "id": "M100002-Vitals-002",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-10-30",
+   "encounter": "M100002-Encounter-002",
+   "bpSystolic": 115,
+   "bpDiastolic": 73,
+   "heartRate": 73,
+   "temperatureC": 36.7,
+   "respiratoryRate": 15,
+   "spo2": 99,
+   "weightKg": 63.2,
+   "heightCm": 160,
+   "bmi": 24.7,
+   "painScore": 2,
+   "ecog": 1
+  },
+  {
+   "id": "M100002-Vitals-001",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-10-29",
+   "encounter": "M100002-Encounter-001",
+   "bpSystolic": 131,
+   "bpDiastolic": 68,
+   "heartRate": 68,
+   "temperatureC": 37.0,
+   "respiratoryRate": 15,
+   "spo2": 97,
+   "weightKg": 63.6,
+   "heightCm": 160,
+   "bmi": 24.8,
+   "painScore": 1,
+   "ecog": 1
+  }
+ ],
+ "Procedure": [
+  {
+   "id": "M100002-Procedure-001",
+   "pmgType": "Procedure",
+   "resourceType": "Procedure",
+   "name": "CT-guided bone biopsy, left iliac",
+   "code": {
+    "system": "CPT",
+    "code": "20225"
+   },
+   "date": "2026-10-28",
+   "status": "completed",
+   "detail": "Core x3",
+   "performer": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging"
+  },
+  {
+   "id": "M100002-Procedure-002",
+   "pmgType": "Procedure",
+   "resourceType": "Procedure",
+   "name": "12-lead ECG (baseline, pre-ribociclib)",
+   "code": {
+    "system": "CPT",
+    "code": "93000"
+   },
+   "date": "2026-11-25",
+   "status": "completed",
+   "detail": "Sinus rhythm 72, QTcF 428 ms",
+   "performer": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology"
+  }
+ ],
+ "Allergies": [
+  {
+   "id": "M100002-Allergies-001",
+   "pmgType": "Allergies",
+   "resourceType": "AllergyIntolerance",
+   "substance": "No known drug allergies",
+   "reaction": null,
+   "severity": null,
+   "status": "active",
+   "verification": "confirmed"
+  }
+ ],
+ "Encounter": [
+  {
+   "id": "M100002-Encounter-006",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Office visit",
+   "date": "2026-12-05",
+   "reason": "C1D1 ribociclib",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "M100002-Encounter-005",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Office visit",
+   "date": "2026-11-25",
+   "reason": "Treatment planning ribociclib + letrozole",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "M100002-Encounter-004",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-11-21",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "M100002-Encounter-003",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-11-07",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "M100002-Encounter-002",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "New patient consult",
+   "date": "2026-10-30",
+   "reason": "New diagnosis metastatic breast cancer",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "M100002-Encounter-001",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "New patient consult",
+   "date": "2026-10-29",
+   "reason": "New diagnosis of breast cancer",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  }
+ ],
+ "ImagingStudy": [
+  {
+   "id": "M100002-ImagingStudy-001",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "MRI",
+   "region": "Thoracolumbar spine",
+   "date": "2026-10-14",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "Multiple T1-hypointense marrow lesions T10, L1, L4 and sacrum without cord compression or pathologic fracture.",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "M100002-ImagingStudy-002",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "PET/CT",
+   "region": "Skull base to thigh",
+   "date": "2026-10-22",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "FDG-avid left breast mass (3.2 cm) and left axillary node (1.6 cm). Multifocal osseous metastases (spine, pelvis, left iliac). No visceral disease.",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "M100002-ImagingStudy-003",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "Mammogram + US",
+   "region": "Bilateral diagnostic",
+   "date": "2026-10-18",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "Left breast 2 o'clock irregular mass 3.2 cm, BI-RADS 5. Abnormal left axillary node.",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "M100002-ImagingStudy-004",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "CT",
+   "region": "Chest/abdomen/pelvis with contrast",
+   "date": null,
+   "status": "ordered",
+   "dueDate": "2027-02-26",
+   "overdue": false,
+   "reason": "Restaging on ribociclib",
+   "impression": null,
+   "orderDescription": "Restaging after 3 cycles",
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": null
+  }
+ ],
+ "Document": [
+  {
+   "id": "M100002-Document-007",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Progress note",
+   "title": "Medical oncology progress note - C1D1 ribociclib",
+   "date": "2026-12-05",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - MEDICAL ONCOLOGY PROGRESS NOTE\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30 (51 y)    Payer: Bluebonnet Health Plan BBH-100002\nDate of service: 2026-12-05    Provider: Dr. Alex Demo, MD    Visit: Office visit - C1D1 ribociclib\n\nDIAGNOSIS: Left breast Invasive ductal carcinoma (C50.412), HR+/HER2-negative (IHC 0). Current: Stage IV de novo (cT2 cN1 M1, bone-only).\n\nONCOLOGIC HISTORY:\n  - 2026-10-20: Diagnosed left breast Invasive ductal carcinoma, grade 2, cT2 cN1 cM1 (bone) (clinical stage IV).\n  - 2026-10-28: CT-guided bone biopsy, left iliac - Core x3.\n  - 2026-11-25: 12-lead ECG (baseline, pre-ribociclib) - Sinus rhythm 72, QTcF 428 ms.\n  - 2026-12-05: Metastatic line 1: Ribociclib + letrozole (2026-12-05 - present).\n\nBIOMARKERS:\n  - ER: Positive, 95%, strong [positive] - Left breast 2 o'clock, US-guided core biopsy, 2026-10-20\n  - PR: Positive, 70%, strong [positive] - Left breast 2 o'clock, US-guided core biopsy, 2026-10-20\n  - HER2 IHC: 0 [negative (HER2-null)] - Left breast 2 o'clock, US-guided core biopsy, 2026-10-20\n  - Ki-67: 20% [intermediate] - Left breast 2 o'clock, US-guided core biopsy, 2026-10-20\n  - ER: Positive, 90% [positive] - Left iliac bone, CT-guided core biopsy (decalcified), 2026-10-28\n  - PIK3CA: Pending [pending] - Left breast core 2026-10-20 (tissue), 2026-11-02\n  - ESR1: Pending [pending] - Left breast core 2026-10-20 (tissue), 2026-11-02\n\nINTERVAL HISTORY:\n  51-year-old postmenopausal woman presenting 09/2026 with low back pain; MRI showed multilevel spinal lesions. Left breast core biopsy: IDC grade 2, ER 95%, PR 70%, HER2 IHC 0. Left iliac biopsy confirmed metastatic breast cancer (ER+). PET/CT: bone-only disease. Bluebonnet approved ribociclib (BBH-AUTH-77001) and she started ribociclib 600 mg + letrozole on 12/05/2026. Back pain 3/10 on PRN oxycodone.\n\nCURRENT MEDICATIONS:\n  - ribociclib 600 mg PO daily d1-21 q28d\n  - letrozole 2.5 mg PO daily\n  - zoledronic acid 4 mg IV q12 weeks (planned; pending dental clearance)\n  - oxycodone 5 mg PO q6h PRN pain\n  - omeprazole 20 mg PO daily\n  - calcium + vitamin D3 600 mg/800 IU PO BID\n\nALLERGIES: No known drug allergies\n\nPHYSICAL EXAM: ECOG 1. NAD. Left breast 3 cm firm mass at 2 o'clock; palpable 1.5 cm left axillary node. Mild tenderness lower lumbar spine. Neuro intact.\n\nLABS (2026-12-05): White blood cell count 5.8, Absolute neutrophil count 4.0, Hemoglobin 12.1, Platelet count 229, Creatinine 0.78, AST 22, ALT 19, Total bilirubin 0.52, Alkaline phosphatase 181 H, Glucose 91, Albumin 4.3, Calcium 10.0, Potassium 4.0, CA 27-29 81 H\n\nIMAGING (2026-10-22, PET/CT Skull base to thigh): FDG-avid left breast mass (3.2 cm) and left axillary node (1.6 cm). Multifocal osseous metastases (spine, pelvis, left iliac). No visceral disease.\n\nASSESSMENT:\n  De novo HR+/HER2- (IHC 0) metastatic breast cancer, bone-only, endocrine-sensitive. On first-line ribociclib + letrozole (C1D1 12/05/2026). Baseline QTcF 428 ms. NGS pending.\n\nPLAN:\n  1. Continue ribociclib 600 mg d1-21 q28d + letrozole 2.5 mg daily.\n  2. ECG on day 14 (12/19) and start of cycle 2; CBC/CMP q2 weeks x2 cycles then monthly.\n  3. Zoledronic acid 4 mg q12w once dental clearance obtained.\n  4. Follow up tissue NGS (PIK3CA, ESR1) - needed for later-line planning.\n  5. Restaging CT + bone scan after 3 cycles (~late Feb 2027).\n\nElectronically signed: Dr. Alex Demo, MD  2026-12-05"
+  },
+  {
+   "id": "M100002-Document-003",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Genomic profiling report (tissue NGS)",
+   "title": "Genomic profiling report (tissue NGS) - Left breast core 2026-10-20 (tissue)",
+   "date": "2026-11-02",
+   "status": "pending",
+   "accession": "DS-26-81570",
+   "author": "DemoSeq Genomics (fictional)",
+   "facility": "DemoSeq Genomics (fictional lab)",
+   "text": "DEMOSEQ GENOMICS (FICTIONAL LAB)\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nGENOMIC PROFILING REPORT (TISSUE NGS)\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30\nAccession: DS-26-81570    Collected: 2026-11-02    Status: PENDING\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Left breast core 2026-10-20 (tissue)\n\nDIAGNOSIS / SUMMARY:\n  DemoSeq Tissue 324-gene panel - IN PROGRESS.\n\nBIOMARKER RESULTS:\n  PIK3CA                             Pending  [pending]  (Tissue NGS)\n  ESR1                               Pending  [pending]  (Tissue NGS)\n\nCOMMENT:\n  Specimen received 2026-11-04. Lab notes: initial block insufficient tumor content; second block requested 2026-11-18 (no response recorded).\n\nElectronically signed: DemoSeq Laboratory Director (fictional)  2026-11-02"
+  },
+  {
+   "id": "M100002-Document-008",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Consult note",
+   "title": "New patient consultation",
+   "date": "2026-10-29",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - NEW PATIENT CONSULTATION\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30 (51 y)\nDate of service: 2026-10-29    Provider: Dr. Alex Demo, MD    Referred by: Dr. Pat Primary (PCP, fictional)\n\nREASON FOR CONSULTATION: Newly diagnosed left breast invasive ductal carcinoma.\n\nHPI: 51-year-old postmenopausal woman with a 3.2 cm left breast mass (upper-outer quadrant). Core biopsy 2026-10-20: Invasive ductal carcinoma, grade 2.\nBIOMARKERS AT DIAGNOSIS: ER Positive, 95%, strong; PR Positive, 70%, strong; HER2 IHC 0; Ki-67 20%\nCLINICAL STAGE: cT2 cN1 cM1 (bone) - stage IV.\n\nPAST MEDICAL HISTORY: Gastroesophageal reflux disease; Low back pain due to bone metastases\nFAMILY HISTORY: See genetics documentation.\nSOCIAL: Lives in Central Texas (fictional address). Never smoker. Rare alcohol.\n\nASSESSMENT/PLAN: Discussed diagnosis, staging, biomarker-directed treatment and multidisciplinary plan. Genetic counseling offered. Navigator introduced.\n\nElectronically signed: Dr. Alex Demo, MD  2026-10-29"
+  },
+  {
+   "id": "M100002-Document-002",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Pathology report",
+   "title": "Pathology report - Left iliac bone, CT-guided core biopsy (decalcified)",
+   "date": "2026-10-28",
+   "status": "final",
+   "accession": "SP-26-32469",
+   "author": "Dr. Morgan Testa, MD",
+   "facility": "Synthetic Pathology Associates",
+   "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30\nAccession: SP-26-32469    Collected: 2026-10-28    Status: FINAL\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Left iliac bone, CT-guided core biopsy (decalcified)\n\nDIAGNOSIS / SUMMARY:\n  Metastatic carcinoma consistent with breast primary.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 90%  [positive]  (IHC (SP1), decalcified - interpret with caution)\n\nCOMMENT:\n  HER2 not performed on decalcified specimen.\n\nElectronically signed: Dr. Morgan Testa, MD  2026-10-28"
+  },
+  {
+   "id": "M100002-Document-005",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "PET/CT Skull base to thigh",
+   "date": "2026-10-22",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPET/CT - SKULL BASE TO THIGH\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30    Exam date: 2026-10-22\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.412); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  FDG-avid left breast mass (3.2 cm) and left axillary node (1.6 cm). Multifocal osseous metastases (spine, pelvis, left iliac). No visceral disease.\n\nIMPRESSION:\n  FDG-avid left breast mass (3.2 cm) and left axillary node (1.6 cm). Multifocal osseous metastases (spine, pelvis, left iliac). No visceral disease.\n\nElectronically signed: Dr. Casey Sample, MD  2026-10-22"
+  },
+  {
+   "id": "M100002-Document-001",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Pathology report",
+   "title": "Pathology report - Left breast 2 o'clock, US-guided core biopsy",
+   "date": "2026-10-20",
+   "status": "final",
+   "accession": "SP-26-87393",
+   "author": "Dr. Morgan Testa, MD",
+   "facility": "Synthetic Pathology Associates",
+   "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30\nAccession: SP-26-87393    Collected: 2026-10-20    Status: FINAL\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Left breast 2 o'clock, US-guided core biopsy\n\nDIAGNOSIS / SUMMARY:\n  Invasive ductal carcinoma, Nottingham grade 2.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 95%, strong  [positive]  (IHC (SP1))\n  PR                                 Positive, 70%, strong  [positive]  (IHC (1E2))\n  HER2 IHC                           0  [negative (HER2-null)]  (IHC (4B5))\n  Ki-67                              20%  [intermediate]  (IHC (MIB-1))\n\nCOMMENT:\n  HER2 IHC 0 with no membrane staining in tumor cells (HER2-null).\n\nHER2 testing performed and interpreted per ASCO/CAP guideline (2023 update). Cold ischemia <1 h; formalin fixation 6-72 h.\n\nElectronically signed: Dr. Morgan Testa, MD  2026-10-20"
+  },
+  {
+   "id": "M100002-Document-006",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "Mammogram + US Bilateral diagnostic",
+   "date": "2026-10-18",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nMAMMOGRAM + US - BILATERAL DIAGNOSTIC\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30    Exam date: 2026-10-18\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.412); diagnostic evaluation.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Left breast 2 o'clock irregular mass 3.2 cm, BI-RADS 5. Abnormal left axillary node.\n\nIMPRESSION:\n  Left breast 2 o'clock irregular mass 3.2 cm, BI-RADS 5. Abnormal left axillary node.\n\nElectronically signed: Dr. Casey Sample, MD  2026-10-18"
+  },
+  {
+   "id": "M100002-Document-004",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "MRI Thoracolumbar spine",
+   "date": "2026-10-14",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nMRI - THORACOLUMBAR SPINE\nPatient: Maria Testcase    MRN: M100002    DOB: 1975-09-30    Exam date: 2026-10-14\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.412); diagnostic evaluation.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Multiple T1-hypointense marrow lesions T10, L1, L4 and sacrum without cord compression or pathologic fracture.\n\nIMPRESSION:\n  Multiple T1-hypointense marrow lesions T10, L1, L4 and sacrum without cord compression or pathologic fracture.\n\nElectronically signed: Dr. Casey Sample, MD  2026-10-14"
+  }
+ ],
+ "Insurance": [
+  {
+   "id": "M100002-Insurance-001",
+   "pmgType": "Insurance",
+   "resourceType": "Coverage",
+   "payer": "Bluebonnet Health Plan",
+   "payerFictional": true,
+   "plan": "Bluebonnet Silver HMO (fictional)",
+   "planType": "Commercial HMO",
+   "memberId": "BBH-100002",
+   "groupNumber": "BBH-GRP-3307",
+   "subscriber": "Self",
+   "relationship": "self",
+   "effectiveDate": "2025-01-01",
+   "status": "active",
+   "eligibilityVerification": "Verified 2026-12-10 (demo)",
+   "payerPhone": "(555) 010-0300",
+   "payerFax": "(555) 010-0301",
+   "payerPortal": "https://rohanpande001.github.io/bluebonnet-mock-payer/",
+   "pharmacyBenefit": "DemoRx PBM (fictional) - BIN 000000 / PCN DEMO",
+   "note": "Matches the Bluebonnet mock payer portal demo (same member IDs, names, DOBs, PA references)."
+  }
+ ],
+ "Provider": [
+  {
+   "id": "M100002-Provider-001",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-CRC",
+   "name": "Riley Coordinator, CCRP",
+   "role": "Research Coordinator",
+   "specialty": "Clinical Research",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "M100002-Provider-002",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-DEMO",
+   "name": "Dr. Alex Demo, MD",
+   "role": "Medical Oncologist",
+   "specialty": "Hematology/Oncology",
+   "npi": "1234567893",
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "M100002-Provider-003",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-NAV",
+   "name": "Taylor Navigator, RN, OCN",
+   "role": "Nurse Navigator",
+   "specialty": "Oncology Nursing",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "M100002-Provider-004",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-PA",
+   "name": "Jamie Authson",
+   "role": "Prior Authorization Specialist",
+   "specialty": "Revenue Cycle",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "M100002-Provider-005",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-SAMPLE",
+   "name": "Dr. Casey Sample, MD",
+   "role": "Radiologist",
+   "specialty": "Diagnostic Radiology",
+   "npi": "DEMO-NPI-0005",
+   "organization": "Affiliated (fictional)"
+  }
+ ],
+ "Facility": [
+  {
+   "id": "M100002-Facility-001",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-DEMOSEQ",
+   "name": "DemoSeq Genomics (fictional lab)",
+   "type": "Reference genomics laboratory",
+   "address": "1 Sequence Ct, Nowhere, CA 00000 (fictional)",
+   "phone": "(555) 010-0180"
+  },
+  {
+   "id": "M100002-Facility-002",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-HILL-IMAGING",
+   "name": "Hill Country Demo Imaging",
+   "type": "Imaging center",
+   "address": "42 Placeholder Pkwy, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0150"
+  },
+  {
+   "id": "M100002-Facility-003",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-CENTRAL",
+   "name": "Lone Star Breast Oncology",
+   "type": "Outpatient oncology clinic",
+   "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0199"
+  },
+  {
+   "id": "M100002-Facility-004",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-INFUSION",
+   "name": "Lone Star Breast Oncology Infusion Center",
+   "type": "Infusion center",
+   "address": "100 Example Blvd, Suite 250, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0197"
+  },
+  {
+   "id": "M100002-Facility-005",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-SYNTH-PATH",
+   "name": "Synthetic Pathology Associates",
+   "type": "Pathology laboratory",
+   "address": "7 Test Tube Way, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0170"
+  }
+ ],
+ "PriorAuth": [
+  {
+   "id": "M100002-PriorAuth-001",
+   "pmgType": "PriorAuth",
+   "resourceType": "Claim",
+   "use": "preauthorization",
+   "reference": "BBH-PA-2026-100101",
+   "payer": "Bluebonnet Health Plan",
+   "memberId": "BBH-100002",
+   "plan": "Bluebonnet Silver HMO (fictional)",
+   "drug": "Ribociclib (Kisqali)",
+   "status": "Approved",
+   "createdDate": "2026-12-01",
+   "lineOfTherapy": "First-line metastatic",
+   "icd10Submitted": "C50.912",
+   "authorizationNumber": "BBH-AUTH-77001",
+   "validityPeriod": "2026-12-03 to 2027-06-01",
+   "denialReason": null,
+   "appealDeadline": null,
+   "peerToPeerDeadline": null,
+   "payerPolicy": "BB-ONC-0377",
+   "payerPortal": "https://rohanpande001.github.io/bluebonnet-mock-payer/",
+   "notes": "Ribociclib 600 mg d1-21 q28d + letrozole. Note: PA submitted with ICD-10 C50.912 (left breast, unspecified site); chart documents upper-outer quadrant (C50.412).",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "event": "Submitted"
+    },
+    {
+     "date": "2026-12-02",
+     "event": "In review"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "Approved - BBH-AUTH-77001"
+    }
+   ],
+   "requestedDrug": "M100002-RequestedDrug-001",
+   "specialist": "Jamie Authson"
+  }
+ ],
+ "RequestedDrug": [
+  {
+   "id": "M100002-RequestedDrug-001",
+   "pmgType": "RequestedDrug",
+   "resourceType": "MedicationRequest",
+   "medication": "ribociclib",
+   "label": "Ribociclib (Kisqali)",
+   "code": {
+    "system": "NDC/oral",
+    "code": "oral"
+   },
+   "dose": "600 mg",
+   "route": "PO",
+   "frequency": "daily d1-21 q28d",
+   "plannedStart": "2026-12-05",
+   "duration": "12 months",
+   "siteOfCare": "Specialty pharmacy (DemoRx, fictional)",
+   "diagnosis": "C50.912",
+   "lineOfTherapy": "First-line metastatic",
+   "prescriber": "Dr. Alex Demo, MD",
+   "prescriberNpi": "1234567893"
+  }
+ ],
+ "NavigatorTask": [
+  {
+   "id": "M100002-NavigatorTask-001",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Day-14 ECG on ribociclib (QTc check)",
+   "category": "Lab/monitoring",
+   "dueDate": "2026-12-19",
+   "createdDate": "2026-12-05",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "high",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "C1D1 2026-12-05. Not yet scheduled.",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-NavigatorTask-002",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Day-14 CBC + CMP (LFTs) on ribociclib",
+   "category": "Lab/monitoring",
+   "dueDate": "2026-12-19",
+   "createdDate": "2026-12-05",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "high",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "LFTs q2 weeks for first 2 cycles.",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-NavigatorTask-003",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Chase DemoSeq NGS (PIK3CA/ESR1) - sent 11/02, second block request unanswered",
+   "category": "Results follow-up",
+   "dueDate": "2026-12-03",
+   "createdDate": "2026-11-18",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 7,
+   "priority": "high",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "Lab asked for a second block on 11/18; pathology has not sent it.",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-NavigatorTask-004",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Dental clearance before starting zoledronic acid",
+   "category": "Referral",
+   "dueDate": "2026-11-30",
+   "createdDate": "2026-11-25",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 10,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "Dental office has not confirmed appointment.",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-NavigatorTask-005",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Confirm specialty pharmacy delivered Kisqali",
+   "category": "Pharmacy",
+   "dueDate": "2026-12-04",
+   "createdDate": "2026-12-03",
+   "status": "done",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "Delivered 12/04.",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  }
+ ],
+ "InboxItem": [
+  {
+   "id": "M100002-InboxItem-001",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-12-04",
+   "type": "Pharmacy",
+   "from": "DemoRx Specialty Pharmacy (fictional)",
+   "subject": "Kisqali 200 mg tabs delivered",
+   "body": "Shipment of ribociclib 200 mg x 63 tablets delivered 12/04 10:42. Copay $0 (manufacturer program).",
+   "status": "read",
+   "priority": "normal",
+   "assignedTo": "Taylor Navigator, RN, OCN",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-InboxItem-002",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-12-08",
+   "type": "Patient message",
+   "from": "Maria Testcase (portal)",
+   "subject": "Nausea after pills",
+   "body": "Feeling queasy in the mornings since starting the new pills. Is that normal? Can I take them at night instead?",
+   "status": "unread",
+   "priority": "normal",
+   "assignedTo": "Taylor Navigator, RN, OCN",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  },
+  {
+   "id": "M100002-InboxItem-003",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-11-18",
+   "type": "Fax",
+   "from": "DemoSeq Genomics",
+   "subject": "Request for additional tissue",
+   "body": "Specimen DS-26-55871: insufficient tumor content (<20%). Please send additional block from case SP-26-10442.",
+   "status": "read",
+   "priority": "high",
+   "assignedTo": "Jamie Authson",
+   "patient": "Maria Testcase",
+   "mrn": "M100002"
+  }
+ ],
+ "edges": [
+  {
+   "from": "M100002",
+   "rel": "HAS_INSURANCE",
+   "to": "M100002-Insurance-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CANCER",
+   "to": "M100002-CancerOccurrence-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CONDITION",
+   "to": "M100002-ConditionState-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CONDITION",
+   "to": "M100002-ConditionState-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CONDITION",
+   "to": "M100002-ConditionState-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CONDITION",
+   "to": "M100002-ConditionState-004"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_METASTASIS",
+   "to": "M100002-Metastasis-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_CONDITION",
+   "to": "M100002-ConditionState-005"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_STAGE",
+   "to": "M100002-Stage-001"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_STAGE",
+   "to": "M100002-Stage-002"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_GRADE",
+   "to": "M100002-Grade-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-001"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-001"
+  },
+  {
+   "from": "M100002-Biomarker-001",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-001"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-002"
+  },
+  {
+   "from": "M100002-Biomarker-002",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-001"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-003"
+  },
+  {
+   "from": "M100002-Biomarker-003",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-001"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-004"
+  },
+  {
+   "from": "M100002-Biomarker-004",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-002"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-005"
+  },
+  {
+   "from": "M100002-Biomarker-005",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-003"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-006"
+  },
+  {
+   "from": "M100002-Biomarker-006",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-003"
+  },
+  {
+   "from": "M100002-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "M100002-Biomarker-007"
+  },
+  {
+   "from": "M100002-Biomarker-007",
+   "rel": "DERIVED_FROM",
+   "to": "M100002-Document-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TREATMENT_PLAN",
+   "to": "M100002-TreatmentPlan-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-001"
+  },
+  {
+   "from": "M100002-TreatmentPlan-001",
+   "rel": "INCLUDES",
+   "to": "M100002-MedicationState-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-002"
+  },
+  {
+   "from": "M100002-TreatmentPlan-001",
+   "rel": "INCLUDES",
+   "to": "M100002-MedicationState-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_MEDICATION",
+   "to": "M100002-MedicationState-006"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ALLERGY",
+   "to": "M100002-Allergies-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROCEDURE",
+   "to": "M100002-Procedure-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROCEDURE",
+   "to": "M100002-Procedure-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_IMAGING",
+   "to": "M100002-ImagingStudy-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-004"
+  },
+  {
+   "from": "M100002-ImagingStudy-001",
+   "rel": "HAS_REPORT",
+   "to": "M100002-Document-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_IMAGING",
+   "to": "M100002-ImagingStudy-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-005"
+  },
+  {
+   "from": "M100002-ImagingStudy-002",
+   "rel": "HAS_REPORT",
+   "to": "M100002-Document-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_IMAGING",
+   "to": "M100002-ImagingStudy-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-006"
+  },
+  {
+   "from": "M100002-ImagingStudy-003",
+   "rel": "HAS_REPORT",
+   "to": "M100002-Document-006"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_IMAGING",
+   "to": "M100002-ImagingStudy-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-006"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-007"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-008"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-009"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-010"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-011"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-012"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-013"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-014"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-015"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-016"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-017"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-018"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-019"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-020"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-021"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-022"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-023"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-024"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-025"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-026"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-027"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-028"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-029"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-030"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-031"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-032"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-033"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-034"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-035"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-036"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-037"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-038"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-039"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-040"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-041"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-042"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-043"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_LAB",
+   "to": "M100002-Laboratory-044"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-001"
+  },
+  {
+   "from": "M100002-Encounter-001",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-002"
+  },
+  {
+   "from": "M100002-Encounter-002",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-003"
+  },
+  {
+   "from": "M100002-Encounter-003",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-004"
+  },
+  {
+   "from": "M100002-Encounter-004",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-005"
+  },
+  {
+   "from": "M100002-Encounter-005",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_ENCOUNTER",
+   "to": "M100002-Encounter-006"
+  },
+  {
+   "from": "M100002-Encounter-006",
+   "rel": "HAS_VITALS",
+   "to": "M100002-Vitals-006"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-007"
+  },
+  {
+   "from": "M100002-Encounter-006",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-007"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-008"
+  },
+  {
+   "from": "M100002-Encounter-001",
+   "rel": "HAS_DOCUMENT",
+   "to": "M100002-Document-008"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PRIOR_AUTH",
+   "to": "M100002-PriorAuth-001"
+  },
+  {
+   "from": "M100002-PriorAuth-001",
+   "rel": "REQUESTS",
+   "to": "M100002-RequestedDrug-001"
+  },
+  {
+   "from": "M100002-PriorAuth-001",
+   "rel": "UNDER_COVERAGE",
+   "to": "M100002-Insurance-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TASK",
+   "to": "M100002-NavigatorTask-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TASK",
+   "to": "M100002-NavigatorTask-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TASK",
+   "to": "M100002-NavigatorTask-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TASK",
+   "to": "M100002-NavigatorTask-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_TASK",
+   "to": "M100002-NavigatorTask-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "M100002-InboxItem-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "M100002-InboxItem-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "M100002-InboxItem-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROVIDER",
+   "to": "M100002-Provider-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROVIDER",
+   "to": "M100002-Provider-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROVIDER",
+   "to": "M100002-Provider-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROVIDER",
+   "to": "M100002-Provider-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "HAS_PROVIDER",
+   "to": "M100002-Provider-005"
+  },
+  {
+   "from": "M100002",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "M100002-Facility-001"
+  },
+  {
+   "from": "M100002",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "M100002-Facility-002"
+  },
+  {
+   "from": "M100002",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "M100002-Facility-003"
+  },
+  {
+   "from": "M100002",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "M100002-Facility-004"
+  },
+  {
+   "from": "M100002",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "M100002-Facility-005"
+  }
+ ]
+}

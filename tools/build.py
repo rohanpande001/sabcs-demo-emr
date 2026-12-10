@@ -13,12 +13,17 @@ TD = D(TODAY)
 DISCLAIMER = "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI."
 
 SUBTYPE = {
- "DEMO-0001": "HR+/HER2-low", "DEMO-0002": "HR+/HER2-negative (IHC 0)", "DEMO-0003": "HR+/HER2-low, ESR1-mutant", "DEMO-0004": "HR+/HER2-negative (early, high-risk)",
- "DEMO-0005": "HR+/HER2-low (ISH addendum)", "DEMO-0006": "HER2-positive (ER-low)", "DEMO-0007": "Triple-negative, gBRCA1", "DEMO-0008": "Triple-negative (HER2 0)",
- "DEMO-0009": "HR+/HER2-negative, PIK3CA-mutant", "DEMO-0010": "HR+/HER2-ultralow, ESR1-mutant", "DEMO-0011": "HR+/HER2-negative, gBRCA2", "DEMO-0012": "HR+/HER2-negative (early, high-risk)",
- "DEMO-0013": "HER2-positive/HR+ (early)", "DEMO-0014": "HR+/HER2-negative (early, low-risk)", "DEMO-0015": "ER+/PR-, HER2 equivocal (ISH pending)", "DEMO-0016": "HR-negative/HER2-low",
- "DEMO-0017": "HR+/HER2-low (lobular)", "DEMO-0018": "HR+/HER2-negative, gBRCA2 (early)", "DEMO-0019": "HER2-positive/HR- (locally advanced)", "DEMO-0020": "HR+/HER2-ultralow"}
-LANG = {"DEMO-0005": "Spanish (interpreter requested)", "DEMO-0013": "Spanish (bilingual; prefers Spanish written materials)", "DEMO-0002": "English/Spanish"}
+ "M100001": "HR+/HER2-low", "M100002": "HR+/HER2-negative (IHC 0)", "M100003": "HR+/HER2-low, ESR1-mutant", "M100004": "HR+/HER2-negative (early, high-risk)",
+ "M100005": "HR+/HER2-low (ISH addendum)", "M100006": "HER2-positive (ER-low)", "M100007": "Triple-negative, gBRCA1", "M100008": "Triple-negative (HER2 0)",
+ "M100009": "HR+/HER2-negative, PIK3CA-mutant", "M100010": "HR+/HER2-ultralow, ESR1-mutant", "M100011": "HR+/HER2-negative, gBRCA2", "M100012": "HR+/HER2-negative (early, high-risk)",
+ "M100013": "HER2-positive/HR+ (early)", "M100014": "HR+/HER2-negative (early, low-risk)", "M100015": "ER+/PR-, HER2 equivocal (ISH pending)", "M100016": "HR-negative/HER2-low",
+ "M100017": "HR+/HER2-low (lobular)", "M100018": "HR+/HER2-negative, gBRCA2 (early)", "M100019": "HER2-positive/HR- (locally advanced)", "M100020": "HR+/HER2-ultralow"}
+LANG = {"M100005": "Spanish (interpreter requested)", "M100013": "Spanish (bilingual; prefers Spanish written materials)", "M100002": "English/Spanish"}
+def seed_key(mrn):
+    """Stable seed for the synthetic generators (randomised vitals/labs, accession numbers).
+    Derived from the patient number so re-numbering MRNs (M1000NN) does not change any values."""
+    return "DEMO-%04d" % (int(mrn[1:]) - 100000)
+
 DRUGKEY = {"enhertu": "trastuzumab deruxtecan", "kisqali": "ribociclib"}
 PA_DRUG_LABEL = {"enhertu": "Trastuzumab deruxtecan (Enhertu)", "kisqali": "Ribociclib (Kisqali)"}
 
@@ -35,23 +40,22 @@ def flag(test, v):
 class Rec:
     def __init__(self, s):
         self.s = s; self.mrn = s["mrn"]; self.n = {}; self.edges = []; self.c = {}
-        self.rng = random.Random(self.mrn)
+        self.rng = random.Random(seed_key(self.mrn))
     def nid(self, t):
         self.c[t] = self.c.get(t, 0) + 1; return f"{self.mrn}-{t}-{self.c[t]:03d}"
     def add(self, t, fhir, node, rel=None, frm=None):
         node = dict(id=self.nid(t), pmgType=t, resourceType=fhir, **node)
         self.n.setdefault(t, []).append(node)
-        if rel: self.edges.append({"from": frm or f"{self.mrn}-Patient", "rel": rel, "to": node["id"]})
+        if rel: self.edges.append({"from": frm or self.mrn, "rel": rel, "to": node["id"]})
         return node
 
 def build(s):
     r = Rec(s); mrn = s["mrn"]; ins = s["insurance"]; payer = PAYERS[ins["payer"]]
     onc = PROVIDERS[s["oncologist"]]
     pname = f"{s['given']} {s['family']}"
-    pid = f"{mrn}-Patient"
+    pid = mrn  # the patient id IS the MRN (M1000NN)
     patient = {"id": pid, "pmgType": "Patient", "resourceType": "Patient", "synthetic": True, "disclaimer": DISCLAIMER,
-        "identifier": [{"system": "urn:demo:lone-star-breast-oncology:mrn", "value": mrn}] +
-                      ([{"system": "urn:demo:bluebonnet-mock-payer:mrn", "value": s["portal_mrn"], "note": "MRN shown in the Bluebonnet mock payer portal"}] if s.get("portal_mrn") else []),
+        "identifier": [{"system": "urn:demo:lone-star-breast-oncology:mrn", "value": mrn}],
         "mrn": mrn, "name": {"given": [s["given"]], "family": s["family"], "text": pname}, "gender": "female", "birthDate": s["dob"], "age": age(s["dob"]),
         "address": s["address"], "telecom": [{"system": "phone", "value": s["phone"], "use": "mobile"}, {"system": "email", "value": f"{s['given'].lower()}.{s['family'].lower()}@example.com"}],
         "preferredLanguage": LANG.get(mrn, "English"), "menopausalStatus": s["menopause"], "ecog": s["ecog"],
@@ -97,7 +101,7 @@ def build(s):
     for rep in s["reports"]:
         fac_ids.add(rep["lab"])
         kind = {"pathology": "Pathology report", "ngs": "Genomic profiling report (tissue NGS)", "ctdna": "Genomic profiling report (ctDNA)", "germline": "Germline genetic test report", "genomic": "Genomic assay report"}[rep["kind"]]
-        acc = rep["accession"] or f"{'SP' if rep['kind']=='pathology' else 'DS'}-{rep['date'][2:4]}-{zlib.crc32((mrn + rep["date"] + rep["kind"]).encode()) % 90000 + 10000}"
+        acc = rep["accession"] or f"{'SP' if rep['kind']=='pathology' else 'DS'}-{rep['date'][2:4]}-{zlib.crc32((seed_key(mrn) + rep["date"] + rep["kind"]).encode()) % 90000 + 10000}"
         lines = [f"{FACILITIES[rep['lab']]['name'].upper()}", f"*** {DISCLAIMER} ***", "", f"{kind.upper()}", f"Patient: {pname}    MRN: {mrn}    DOB: {s['dob']}",
                  f"Accession: {acc}    Collected: {rep['date']}    Status: {rep['status'].upper()}", f"Ordering physician: {onc['name']}", "",
                  "SPECIMEN:", f"  {rep['specimen']}", "", "DIAGNOSIS / SUMMARY:", f"  {rep['dx']}"]
@@ -305,7 +309,7 @@ def build(s):
                "scenario": s["scenario"], "useCases": s["use_cases"], "dataQualityFlags": s["messiness"], "ecog": s["ecog"], "lastVisit": last_visit["date"]}
     rec = {"resourceType": "PatientRecord", "schema": "pmg-like-v1", "synthetic": True, "disclaimer": DISCLAIMER, "generated": TODAY, "mrn": mrn, "summary": summary, "Patient": patient}
     for k in order: rec[k] = r.n.get(k, [])
-    rec["edges"] = [{"from": pid, "rel": e["rel"], "to": e["to"]} if e["from"] == f"{mrn}-Patient" else e for e in r.edges]
+    rec["edges"] = [{"from": pid, "rel": e["rel"], "to": e["to"]} if e["from"] == mrn else e for e in r.edges]
     return rec
 
 def fhir_bundle(rec):
