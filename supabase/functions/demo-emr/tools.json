@@ -1,0 +1,554 @@
+[
+ {
+  "name": "list_patients",
+  "description": "Search the 20-patient synthetic breast-cancer clinic roster (as of 2026-12-10). Use first to find a patient or cohort. Filters combine: query (name/MRN/member id/drug/text), payer, diagnosis, biomarker (positive results only, e.g. PIK3CA, ESR1, BRCA2, HER2-low, PD-L1), use_case (trial, prior auth, navigator, teach), overdue_only. One compact line per patient: subtype, therapy, payer, prior-auth status, task counts.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string"
+    },
+    "payer": {
+     "type": "string",
+     "description": "e.g. Bluebonnet, Gulf Coast, Prairie, Lone Star, Medicaid"
+    },
+    "diagnosis": {
+     "type": "string",
+     "description": "Text in diagnosis/subtype/stage, e.g. TNBC, lobular, Stage IV, HER2-positive"
+    },
+    "biomarker": {
+     "type": "string"
+    },
+    "use_case": {
+     "type": "string",
+     "description": "trial | prior auth | navigator | teach"
+    },
+    "overdue_only": {
+     "type": "boolean"
+    },
+    "detail": {
+     "type": "boolean",
+     "description": "Add scenario text and full use-case labels"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_patient",
+  "description": "Read one synthetic patient's chart. section: summary (default), diagnosis, biomarkers, treatment (lines of therapy), meds, labs (latest per test; or test='LVEF' for a trend), vitals, notes (document list: pathology, NGS, imaging, consults, payer letters), document (full text, needs document_id), imaging (incl. overdue orders), prior_auth (status, denial reason, deadlines, requested drug, insurance), tasks, inbox, encounters, allergies, insurance, full (compact everything except note text).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "section": {
+     "type": "string",
+     "enum": [
+      "summary",
+      "diagnosis",
+      "biomarkers",
+      "treatment",
+      "meds",
+      "labs",
+      "vitals",
+      "notes",
+      "document",
+      "imaging",
+      "prior_auth",
+      "tasks",
+      "inbox",
+      "encounters",
+      "allergies",
+      "insurance",
+      "full"
+     ]
+    },
+    "document_id": {
+     "type": "string",
+     "description": "For section=document: id from section=notes"
+    },
+    "max_chars": {
+     "type": "integer",
+     "description": "Document text cap (default 6000)"
+    },
+    "test": {
+     "type": "string",
+     "description": "For labs: one test's trend, e.g. ANC, Creatinine, CA 27-29, LVEF"
+    },
+    "note_type": {
+     "type": "string",
+     "description": "For notes: e.g. pathology, imaging, progress, payer"
+    },
+    "active_only": {
+     "type": "boolean",
+     "description": "For meds"
+    },
+    "include_done": {
+     "type": "boolean",
+     "description": "For tasks"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "mrn"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_tasks",
+  "description": "Nurse-navigator and prior-auth worklist for the clinic or one patient, overdue first (as of 2026-12-10). Use for 'what is overdue', 'what does Taylor have', a patient's open items. Includes tasks completed or added in this demo session.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "open",
+      "done",
+      "missed",
+      "all"
+     ],
+     "description": "Default open"
+    },
+    "overdue_only": {
+     "type": "boolean"
+    },
+    "owner": {
+     "type": "string",
+     "description": "Owner name or role, e.g. Taylor, Prior Authorization"
+    },
+    "category": {
+     "type": "string",
+     "description": "e.g. Imaging, Labs, Prior auth"
+    },
+    "detail": {
+     "type": "boolean"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "list_inbox",
+  "description": "Clinic inbox (patient messages, results, payer letters, faxes, pharmacy), unread first. Filter by patient, status, type, assigned_to. Shows simulated replies and payer acknowledgements from this session.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "unread",
+      "read",
+      "all"
+     ]
+    },
+    "type": {
+     "type": "string",
+     "description": "Patient message, Result, Payer, Fax, Pharmacy, Referral, Internal"
+    },
+    "assigned_to": {
+     "type": "string"
+    },
+    "include_body": {
+     "type": "boolean"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "get_payer_policy",
+  "description": "Fictional payer policy criteria and required documentation (Bluebonnet, Gulf Coast, Lone Star Senior Advantage, Prairie Mutual) for Enhertu, Kisqali, Verzenio. Give policy_id, or payer+drug, or mrn (+drug) for the policy behind that patient's prior auth.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "policy_id": {
+     "type": "string",
+     "description": "e.g. BB-ONC-0420"
+    },
+    "payer": {
+     "type": "string"
+    },
+    "drug": {
+     "type": "string"
+    },
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "full": {
+     "type": "boolean",
+     "description": "Criteria for every match"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "trial_prescreen",
+  "description": "Compact clinical-trial eligibility facts. With mrn: age, menopause, ECOG, ER/PR/HER2 (IHC/ISH), Ki-67, genomics (PIK3CA, ESR1, gBRCA, PD-L1, TMB...), stage, metastatic sites incl. brain, metastatic lines, prior drug classes (CDK4/6i, ADC, IO, PARPi...), key labs with estimated CrCl, comorbidities, chart data gaps. Without mrn: one line per patient, filter by biomarker, subtype, setting. Match trial criteria yourself.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "biomarker": {
+     "type": "string"
+    },
+    "subtype": {
+     "type": "string"
+    },
+    "setting": {
+     "type": "string",
+     "enum": [
+      "metastatic",
+      "early"
+     ]
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": true,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "complete_task",
+  "description": "Mark a navigator task done (simulated; saved only in this demo session). Optional note on what was done.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "task_id": {
+     "type": "string",
+     "description": "Task id from list_tasks, e.g. M100014-NavigatorTask-001"
+    },
+    "note": {
+     "type": "string"
+    },
+    "by": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "task_id"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_task",
+  "description": "Add a navigator task for a patient (simulated). due_date YYYY-MM-DD (default 2026-12-10).",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "title": {
+     "type": "string"
+    },
+    "due_date": {
+     "type": "string"
+    },
+    "priority": {
+     "type": "string",
+     "enum": [
+      "low",
+      "normal",
+      "high",
+      "urgent"
+     ]
+    },
+    "owner": {
+     "type": "string",
+     "description": "Default Taylor Navigator, RN, OCN"
+    },
+    "owner_role": {
+     "type": "string"
+    },
+    "category": {
+     "type": "string"
+    },
+    "detail": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "mrn",
+    "title"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "add_note",
+  "description": "File a note in a patient's chart (simulated; shows under notes as preliminary). For visit summaries, pre-screen notes, call logs.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "text": {
+     "type": "string"
+    },
+    "title": {
+     "type": "string"
+    },
+    "note_type": {
+     "type": "string",
+     "description": "Default Progress note; e.g. Trial pre-screen, Phone call"
+    },
+    "author": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "mrn",
+    "text"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "draft_prior_auth",
+  "description": "Save a prior-auth request or appeal draft (simulated). Picks the patient's PA by pa_id or drug (or the only one; creates a new PA if none matches). Put the letter you wrote in letter. Returns the PA and the payer's documentation checklist.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "pa_id": {
+     "type": "string"
+    },
+    "drug": {
+     "type": "string"
+    },
+    "kind": {
+     "type": "string",
+     "enum": [
+      "request",
+      "appeal"
+     ],
+     "description": "Default: appeal if denied, else request"
+    },
+    "letter": {
+     "type": "string"
+    },
+    "by": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "mrn"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "mark_prior_auth_submitted",
+  "description": "Mark a prior auth or appeal as submitted to the payer (simulated: nothing is sent). Sets a SIM- reference and adds a payer acknowledgement to the inbox. Use after the user approves the draft.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "mrn": {
+     "type": "string",
+     "description": "Patient MRN (M100001..M100020, or just 5) or a name like 'Jane Sample'."
+    },
+    "pa_id": {
+     "type": "string"
+    },
+    "drug": {
+     "type": "string"
+    },
+    "method": {
+     "type": "string",
+     "description": "portal or fax"
+    },
+    "note": {
+     "type": "string"
+    },
+    "letter": {
+     "type": "string"
+    },
+    "kind": {
+     "type": "string",
+     "enum": [
+      "request",
+      "appeal"
+     ]
+    },
+    "by": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "mrn"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "reply_inbox",
+  "description": "Reply to an inbox item and mark it read (simulated: nothing is sent). Leave text empty to only mark it read.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "item_id": {
+     "type": "string",
+     "description": "Inbox id from list_inbox"
+    },
+    "text": {
+     "type": "string"
+    },
+    "by": {
+     "type": "string"
+    },
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   },
+   "required": [
+    "item_id"
+   ]
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ },
+ {
+  "name": "reset_demo",
+  "description": "Start a fresh demo session (no session given), or clear all simulated changes in the given session back to the 2026-12-10 baseline. Call once at the start of a demo and reuse the returned session id.",
+  "inputSchema": {
+   "type": "object",
+   "properties": {
+    "session": {
+     "type": "string",
+     "description": "Demo session id (emr-xxxxxxxxxx) returned by reset_demo or the first action. Pass it on every call so this visitor's simulated changes show up."
+    }
+   }
+  },
+  "annotations": {
+   "readOnlyHint": false,
+   "destructiveHint": false,
+   "openWorldHint": false
+  }
+ }
+]
