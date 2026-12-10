@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Sign in · Lone Star Breast Oncology EMR (Synthetic Demo)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ccircle cx='8' cy='8' r='8' fill='%2317375e'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css"></head>
+<body data-page="login">
+<div class="demo-banner" id="demo-banner" role="note">SYNTHETIC DEMO DATA — NOT REAL PATIENTS. Fictional clinic, providers, payers and records built for the SABCS 2026 demo.</div>
+<header class="topbar"><a class="brand" href="index.html"><span>Lone Star Breast Oncology<small>OncoEMR-style demo · synthetic data only</small></span></a></header>
+<main id="main">
+<div class="login-wrap"><div class="card"><h2>Sign in to the demo EMR</h2><div class="body">
+  <div class="demo-creds" id="demo-credentials"><strong>Demo credentials</strong> (public, synthetic demo only):<br>
+    Username: <code id="demo-username">demo.user</code><br>Password: <code id="demo-password">OncoDemo#2026</code></div>
+  <div class="alert red" id="login-error" role="alert" hidden></div>
+  <form id="login-form" novalidate>
+    <div class="field"><label for="login-username">Username</label><input type="text" id="login-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
+    <div class="field"><label for="login-password">Password</label><input type="password" id="login-password" name="password" autocomplete="current-password" required></div>
+    <button type="submit" class="btn" id="login-submit" style="width:100%">Sign in</button>
+  </form>
+  <p class="small muted" style="margin-bottom:0">This is a static demo site, not a secured system. Raw data for agents: <a href="data/index.json" id="data-link">data/index.json</a> · <a href="data/patients.json">data/patients.json</a></p>
+</div></div></div>
+</main>
+<footer>© 2026 Lone Star Breast Oncology (fictional). All patients are invented. Not affiliated with any EMR vendor. Payer demo: <a href="https://rohanpande001.github.io/bluebonnet-mock-payer/">Bluebonnet Health Plan mock portal</a>.</footer>
+<script>
+(function(){var U='demo.user',P='OncoDemo#2026';
+ if(localStorage.getItem('emr_session')){location.replace('app.html'+(new URLSearchParams(location.search).get('next')||''));}
+ document.getElementById('login-form').addEventListener('submit',function(e){e.preventDefault();
+  var u=document.getElementById('login-username').value.trim(),p=document.getElementById('login-password').value,err=document.getElementById('login-error');
+  if(u===U&&p===P){localStorage.setItem('emr_session',JSON.stringify({user:u,at:new Date().toISOString()}));var n=new URLSearchParams(location.search).get('next');location.href='app.html'+(n||'#/patients');}
+  else{err.hidden=false;err.textContent='Invalid username or password. Use the demo credentials shown above.';}
+ });})();
+</script>
+</body></html>

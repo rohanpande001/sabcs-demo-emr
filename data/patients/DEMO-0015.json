@@ -1,0 +1,1423 @@
+{
+ "resourceType": "PatientRecord",
+ "schema": "pmg-like-v1",
+ "synthetic": true,
+ "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+ "generated": "2026-12-10",
+ "mrn": "DEMO-0015",
+ "summary": {
+  "mrn": "DEMO-0015",
+  "name": "Sandra Sampleton",
+  "dob": "1973-06-17",
+  "age": 53,
+  "sex": "F",
+  "subtype": "ER+/PR-, HER2 equivocal (ISH pending)",
+  "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+  "stage": "Clinical stage IIB (provisional) - staging incomplete",
+  "currentTherapy": "None (workup)",
+  "oncologist": "Dr. Alex Demo, MD",
+  "payer": "Gulf Coast Health",
+  "plan": "Gulf Coast Health Value HMO (fictional)",
+  "memberId": "GCH-4419330",
+  "bluebonnetPortalMember": false,
+  "priorAuths": [
+   {
+    "ref": null,
+    "drug": "breast MRI (breast MRI)",
+    "status": "Not submitted"
+   }
+  ],
+  "openTasks": 7,
+  "overdueTasks": 3,
+  "unreadInbox": 1,
+  "scenario": "New diagnosis right breast IDC grade 3 (cT2 cN1); HER2 IHC 2+ with FISH pending, Ki-67 pending; staging scans and MRI ordered but not scheduled; insurance not verified.",
+  "useCases": [
+   "Nurse navigator: new-patient intake checklist",
+   "Trial pre-screen: incomplete workup (HER2 pending)"
+  ],
+  "dataQualityFlags": [
+   "HER2 FISH pending (IHC 2+).",
+   "Staging CT/bone scan not scheduled.",
+   "New insurance - eligibility not verified; HMO referral needed."
+  ],
+  "ecog": 0,
+  "lastVisit": "2026-12-08"
+ },
+ "Patient": {
+  "id": "DEMO-0015-Patient",
+  "pmgType": "Patient",
+  "resourceType": "Patient",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+  "identifier": [
+   {
+    "system": "urn:demo:lone-star-breast-oncology:mrn",
+    "value": "DEMO-0015"
+   }
+  ],
+  "mrn": "DEMO-0015",
+  "name": {
+   "given": [
+    "Sandra"
+   ],
+   "family": "Sampleton",
+   "text": "Sandra Sampleton"
+  },
+  "gender": "female",
+  "birthDate": "1973-06-17",
+  "age": 53,
+  "address": "400 Example Bend, Lockhart, TX 00000 (fictional)",
+  "telecom": [
+   {
+    "system": "phone",
+    "value": "(512) 555-0115",
+    "use": "mobile"
+   },
+   {
+    "system": "email",
+    "value": "sandra.sampleton@example.com"
+   }
+  ],
+  "preferredLanguage": "English",
+  "menopausalStatus": "perimenopausal",
+  "ecog": 0,
+  "primaryOncologist": "Dr. Alex Demo, MD",
+  "nurseNavigator": "Taylor Navigator, RN, OCN",
+  "clinic": "Lone Star Breast Oncology",
+  "emergencyContact": {
+   "name": "Family contact (fictional)",
+   "phone": "(512) 555-0115"
+  },
+  "heightCm": 167,
+  "weightKg": 83.0,
+  "bsaM2": 1.96
+ },
+ "ConditionState": [
+  {
+   "id": "DEMO-0015-ConditionState-001",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.411",
+    "display": "Breast cancer, right (upper-outer quadrant)"
+   },
+   "category": "oncology-primary",
+   "onsetDate": "2026-11-25",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0015-ConditionState-002",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "Z17.0",
+    "display": "Estrogen receptor positive status"
+   },
+   "category": "oncology-status",
+   "onsetDate": "2026-11-25",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0015-ConditionState-003",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "E66.9",
+    "display": "Obesity, BMI 30"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2018-01-01",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0015-ConditionState-004",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "E11.9",
+    "display": "Type 2 diabetes mellitus"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2020-01-01",
+   "clinicalStatus": "active"
+  }
+ ],
+ "CancerOccurrence": [
+  {
+   "id": "DEMO-0015-CancerOccurrence-001",
+   "pmgType": "CancerOccurrence",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.411",
+    "display": "Malignant neoplasm of upper-outer quadrant of right female breast"
+   },
+   "bodySite": "Right breast, upper-outer quadrant",
+   "laterality": "right",
+   "histology": "Invasive ductal carcinoma",
+   "diagnosisDate": "2026-11-25",
+   "tumorSizeCm": 3.0,
+   "clinicalStatus": "active",
+   "subtype": "ER+/PR-, HER2 equivocal (ISH pending)",
+   "currentStage": "Clinical stage IIB (provisional) - staging incomplete",
+   "recurrence": null
+  }
+ ],
+ "Stage": [
+  {
+   "id": "DEMO-0015-Stage-001",
+   "pmgType": "Stage",
+   "resourceType": "Observation",
+   "type": "clinical",
+   "system": "AJCC 8th edition (anatomic)",
+   "tnm": "cT2 cN1 cMx",
+   "stageGroup": "IIB (provisional, staging incomplete)",
+   "date": "2026-11-25"
+  }
+ ],
+ "Grade": [
+  {
+   "id": "DEMO-0015-Grade-001",
+   "pmgType": "Grade",
+   "resourceType": "Observation",
+   "system": "Nottingham (modified Scarff-Bloom-Richardson)",
+   "value": 3,
+   "display": "Grade 3",
+   "date": "2026-11-25"
+  }
+ ],
+ "Biomarker": [
+  {
+   "id": "DEMO-0015-Biomarker-001",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "ER",
+   "value": "Positive, 40%",
+   "interpretation": "positive",
+   "method": "IHC",
+   "specimen": "Right breast 10 o'clock core biopsy + right axillary node FNA",
+   "date": "2026-11-25",
+   "status": "final",
+   "sourceDocument": "DEMO-0015-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0015-Biomarker-002",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "PR",
+   "value": "Negative, 0%",
+   "interpretation": "negative",
+   "method": "IHC",
+   "specimen": "Right breast 10 o'clock core biopsy + right axillary node FNA",
+   "date": "2026-11-25",
+   "status": "final",
+   "sourceDocument": "DEMO-0015-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0015-Biomarker-003",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "HER2 IHC",
+   "value": "2+",
+   "interpretation": "equivocal",
+   "method": "IHC (4B5)",
+   "specimen": "Right breast 10 o'clock core biopsy + right axillary node FNA",
+   "date": "2026-11-25",
+   "status": "final",
+   "sourceDocument": "DEMO-0015-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0015-Biomarker-004",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "HER2 ISH",
+   "value": "Pending (reflex)",
+   "interpretation": "pending",
+   "method": "ISH",
+   "specimen": "Right breast 10 o'clock core biopsy + right axillary node FNA",
+   "date": "2026-11-25",
+   "status": "pending",
+   "sourceDocument": "DEMO-0015-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0015-Biomarker-005",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "Ki-67",
+   "value": "Pending",
+   "interpretation": "pending",
+   "method": "IHC",
+   "specimen": "Right breast 10 o'clock core biopsy + right axillary node FNA",
+   "date": "2026-11-25",
+   "status": "pending",
+   "sourceDocument": "DEMO-0015-Document-001",
+   "category": "IHC/ISH"
+  }
+ ],
+ "Metastasis": [],
+ "MedicationState": [
+  {
+   "id": "DEMO-0015-MedicationState-001",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "metformin",
+   "dose": "1000 mg PO BID",
+   "category": "supportive/other",
+   "startDate": "2020-01-01",
+   "endDate": null,
+   "status": "active"
+  }
+ ],
+ "TreatmentPlan": [],
+ "Laboratory": [
+  {
+   "id": "DEMO-0015-Laboratory-001",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 6.5,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-002",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 4.0,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-003",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 13.3,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-004",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 233,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-005",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 0.79,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-006",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 23,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-007",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 21,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-008",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.5,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-009",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 89,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-010",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 168,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "H",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-011",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.0,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-012",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.0,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-013",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.3,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-12-08",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0015-Laboratory-014",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin A1c",
+   "code": {
+    "system": "LOINC",
+    "code": "4548-4"
+   },
+   "value": 7.8,
+   "unit": "%",
+   "referenceRange": "4.0-5.6",
+   "flag": "H",
+   "date": "2026-12-08",
+   "panel": "Chemistry/endocrine",
+   "status": "final"
+  }
+ ],
+ "Vitals": [
+  {
+   "id": "DEMO-0015-Vitals-002",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-12-08",
+   "encounter": "DEMO-0015-Encounter-002",
+   "bpSystolic": 131,
+   "bpDiastolic": 82,
+   "heartRate": 87,
+   "temperatureC": 36.7,
+   "respiratoryRate": 18,
+   "spo2": 95,
+   "weightKg": 82.1,
+   "heightCm": 167,
+   "bmi": 29.4,
+   "painScore": 1,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0015-Vitals-001",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-12-04",
+   "encounter": "DEMO-0015-Encounter-001",
+   "bpSystolic": 125,
+   "bpDiastolic": 85,
+   "heartRate": 87,
+   "temperatureC": 36.9,
+   "respiratoryRate": 16,
+   "spo2": 99,
+   "weightKg": 82.5,
+   "heightCm": 167,
+   "bmi": 29.6,
+   "painScore": 1,
+   "ecog": 0
+  }
+ ],
+ "Procedure": [
+  {
+   "id": "DEMO-0015-Procedure-001",
+   "pmgType": "Procedure",
+   "resourceType": "Procedure",
+   "name": "US-guided core biopsy right breast + axillary FNA",
+   "code": {
+    "system": "CPT",
+    "code": "19083/10005"
+   },
+   "date": "2026-11-25",
+   "status": "completed",
+   "detail": "Clip placed",
+   "performer": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging"
+  }
+ ],
+ "Allergies": [
+  {
+   "id": "DEMO-0015-Allergies-001",
+   "pmgType": "Allergies",
+   "resourceType": "AllergyIntolerance",
+   "substance": "Amoxicillin",
+   "reaction": "Rash",
+   "severity": "mild",
+   "status": "active",
+   "verification": "confirmed"
+  }
+ ],
+ "Encounter": [
+  {
+   "id": "DEMO-0015-Encounter-002",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "New patient consult",
+   "date": "2026-12-08",
+   "reason": "New right breast cancer",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0015-Encounter-001",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "New patient consult",
+   "date": "2026-12-04",
+   "reason": "New diagnosis of breast cancer",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  }
+ ],
+ "ImagingStudy": [
+  {
+   "id": "DEMO-0015-ImagingStudy-001",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "Mammogram + US",
+   "region": "Right diagnostic",
+   "date": "2026-11-18",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "Right 10 o'clock 3.0 cm irregular mass BI-RADS 5; 2 abnormal axillary nodes (cortex 6 mm).",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "DEMO-0015-ImagingStudy-002",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "MRI",
+   "region": "Bilateral breast",
+   "date": null,
+   "status": "ordered",
+   "dueDate": "2026-12-09",
+   "overdue": true,
+   "reason": "Ordered 12/08 - not scheduled; prior auth may be needed (HMO)",
+   "impression": null,
+   "orderDescription": "Extent of disease",
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": null
+  },
+  {
+   "id": "DEMO-0015-ImagingStudy-003",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "CT",
+   "region": "Chest/abdomen/pelvis with contrast",
+   "date": null,
+   "status": "ordered",
+   "dueDate": "2026-12-09",
+   "overdue": true,
+   "reason": "Not scheduled",
+   "impression": null,
+   "orderDescription": "Staging (cN1, grade 3)",
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": null
+  },
+  {
+   "id": "DEMO-0015-ImagingStudy-004",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "NM bone scan",
+   "region": "Whole body",
+   "date": null,
+   "status": "ordered",
+   "dueDate": "2026-12-09",
+   "overdue": true,
+   "reason": "Not scheduled",
+   "impression": null,
+   "orderDescription": "Staging",
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": null
+  }
+ ],
+ "Document": [
+  {
+   "id": "DEMO-0015-Document-003",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Progress note",
+   "title": "Medical oncology progress note - New right breast cancer",
+   "date": "2026-12-08",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - MEDICAL ONCOLOGY PROGRESS NOTE\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Sandra Sampleton    MRN: DEMO-0015    DOB: 1973-06-17 (53 y)    Payer: Gulf Coast Health GCH-4419330\nDate of service: 2026-12-08    Provider: Dr. Alex Demo, MD    Visit: New patient consult - New right breast cancer\n\nDIAGNOSIS: Right breast Invasive ductal carcinoma (C50.411), ER+/PR-, HER2 equivocal (ISH pending). Current: Clinical stage IIB (provisional) - staging incomplete.\n\nONCOLOGIC HISTORY:\n  - 2026-11-25: Diagnosed right breast Invasive ductal carcinoma, grade 3, cT2 cN1 cMx (clinical stage IIB (provisional, staging incomplete)).\n  - 2026-11-25: US-guided core biopsy right breast + axillary FNA - Clip placed.\n\nBIOMARKERS:\n  - ER: Positive, 40% [positive] - Right breast 10 o'clock core biopsy + right axillary node FNA, 2026-11-25\n  - PR: Negative, 0% [negative] - Right breast 10 o'clock core biopsy + right axillary node FNA, 2026-11-25\n  - HER2 IHC: 2+ [equivocal] - Right breast 10 o'clock core biopsy + right axillary node FNA, 2026-11-25\n  - HER2 ISH: Pending (reflex) [pending] - Right breast 10 o'clock core biopsy + right axillary node FNA, 2026-11-25\n  - Ki-67: Pending [pending] - Right breast 10 o'clock core biopsy + right axillary node FNA, 2026-11-25\n\nINTERVAL HISTORY:\n  53-year-old perimenopausal woman with self-detected right breast mass. Diagnostic imaging 11/18: 3.0 cm mass, abnormal axillary nodes. Core biopsy 11/25: IDC grade 3, ER 40%, PR 0, HER2 IHC 2+ (ISH pending); axillary FNA positive.\n\nCURRENT MEDICATIONS:\n  - metformin 1000 mg PO BID\n\nALLERGIES: Amoxicillin (Rash)\n\nPHYSICAL EXAM: ECOG 0. Right breast 3 cm mass 10 o'clock; palpable right axillary node 1.5 cm.\n\nLABS (2026-12-08): White blood cell count 6.5, Absolute neutrophil count 4.0, Hemoglobin 13.3, Platelet count 233, Creatinine 0.79, AST 23, ALT 21, Total bilirubin 0.5, Alkaline phosphatase 89, Glucose 168 H, Albumin 4.0, Calcium 9.0, Potassium 4.3, Hemoglobin A1c 7.8 H\n\nIMAGING (2026-11-18, Mammogram + US Right diagnostic): Right 10 o'clock 3.0 cm irregular mass BI-RADS 5; 2 abnormal axillary nodes (cortex 6 mm).\n\nASSESSMENT:\n  Newly diagnosed clinical stage IIB (provisional) right breast cancer, ER-positive (40%), PR-negative, HER2 equivocal pending ISH. Likely neoadjuvant systemic therapy; regimen depends on HER2.\n\nPLAN:\n  1. Complete staging (CT C/A/P, bone scan) and breast MRI.\n  2. Await HER2 ISH / Ki-67.\n  3. Genetic counseling (age, triple-risk features).\n  4. Surgery consult. Port placement once regimen confirmed.\n\nElectronically signed: Dr. Alex Demo, MD  2026-12-08"
+  },
+  {
+   "id": "DEMO-0015-Document-004",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Consult note",
+   "title": "New patient consultation",
+   "date": "2026-12-04",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - NEW PATIENT CONSULTATION\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Sandra Sampleton    MRN: DEMO-0015    DOB: 1973-06-17 (53 y)\nDate of service: 2026-12-04    Provider: Dr. Alex Demo, MD    Referred by: Dr. Pat Primary (PCP, fictional)\n\nREASON FOR CONSULTATION: Newly diagnosed right breast invasive ductal carcinoma.\n\nHPI: 53-year-old perimenopausal woman with a 3.0 cm right breast mass (upper-outer quadrant). Core biopsy 2026-11-25: Invasive ductal carcinoma, grade 3.\nBIOMARKERS AT DIAGNOSIS: ER Positive, 40%; PR Negative, 0%; HER2 IHC 2+; HER2 ISH Pending (reflex); Ki-67 Pending\nCLINICAL STAGE: cT2 cN1 cMx - stage IIB (provisional, staging incomplete).\n\nPAST MEDICAL HISTORY: Obesity, BMI 30; Type 2 diabetes mellitus\nFAMILY HISTORY: See genetics documentation.\nSOCIAL: Lives in Central Texas (fictional address). Never smoker. Rare alcohol.\n\nASSESSMENT/PLAN: Discussed diagnosis, staging, biomarker-directed treatment and multidisciplinary plan. Genetic counseling offered. Navigator introduced.\n\nElectronically signed: Dr. Alex Demo, MD  2026-12-04"
+  },
+  {
+   "id": "DEMO-0015-Document-001",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Pathology report",
+   "title": "Pathology report - Right breast 10 o'clock core biopsy + right axillary node FN",
+   "date": "2026-11-25",
+   "status": "final",
+   "accession": "SP-26-40589",
+   "author": "Dr. Morgan Testa, MD",
+   "facility": "Synthetic Pathology Associates",
+   "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Sandra Sampleton    MRN: DEMO-0015    DOB: 1973-06-17\nAccession: SP-26-40589    Collected: 2026-11-25    Status: FINAL\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Right breast 10 o'clock core biopsy + right axillary node FNA\n\nDIAGNOSIS / SUMMARY:\n  IDC grade 3; axillary FNA positive for metastatic carcinoma.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 40%  [positive]  (IHC)\n  PR                                 Negative, 0%  [negative]  (IHC)\n  HER2 IHC                           2+  [equivocal]  (IHC (4B5))\n  HER2 ISH                           Pending (reflex)  [pending]  (ISH)\n  Ki-67                              Pending  [pending]  (IHC)\n\nCOMMENT:\n  Reflex HER2 ISH and Ki-67 sent 11/26. Final addendum to follow.\n\nHER2 testing performed and interpreted per ASCO/CAP guideline (2023 update). Cold ischemia <1 h; formalin fixation 6-72 h.\n\nElectronically signed: Dr. Morgan Testa, MD  2026-11-25"
+  },
+  {
+   "id": "DEMO-0015-Document-002",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "Mammogram + US Right diagnostic",
+   "date": "2026-11-18",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nMAMMOGRAM + US - RIGHT DIAGNOSTIC\nPatient: Sandra Sampleton    MRN: DEMO-0015    DOB: 1973-06-17    Exam date: 2026-11-18\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.411); diagnostic evaluation.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Right 10 o'clock 3.0 cm irregular mass BI-RADS 5; 2 abnormal axillary nodes (cortex 6 mm).\n\nIMPRESSION:\n  Right 10 o'clock 3.0 cm irregular mass BI-RADS 5; 2 abnormal axillary nodes (cortex 6 mm).\n\nElectronically signed: Dr. Casey Sample, MD  2026-11-18"
+  }
+ ],
+ "Insurance": [
+  {
+   "id": "DEMO-0015-Insurance-001",
+   "pmgType": "Insurance",
+   "resourceType": "Coverage",
+   "payer": "Gulf Coast Health",
+   "payerFictional": true,
+   "plan": "Gulf Coast Health Value HMO (fictional)",
+   "planType": "Commercial HMO",
+   "memberId": "GCH-4419330",
+   "groupNumber": "GCH-90211",
+   "subscriber": "Self",
+   "relationship": "self",
+   "effectiveDate": "2026-11-01",
+   "status": "active",
+   "eligibilityVerification": "PENDING - plan effective 11/01; eligibility not yet verified",
+   "payerPhone": "(555) 010-0320",
+   "payerFax": "(555) 010-0321",
+   "payerPortal": null,
+   "pharmacyBenefit": "DemoRx PBM (fictional) - BIN 000000 / PCN DEMO",
+   "note": null
+  }
+ ],
+ "Provider": [
+  {
+   "id": "DEMO-0015-Provider-001",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-CRC",
+   "name": "Riley Coordinator, CCRP",
+   "role": "Research Coordinator",
+   "specialty": "Clinical Research",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0015-Provider-002",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-DEMO",
+   "name": "Dr. Alex Demo, MD",
+   "role": "Medical Oncologist",
+   "specialty": "Hematology/Oncology",
+   "npi": "1234567893",
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0015-Provider-003",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-NAV",
+   "name": "Taylor Navigator, RN, OCN",
+   "role": "Nurse Navigator",
+   "specialty": "Oncology Nursing",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0015-Provider-004",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-PA",
+   "name": "Jamie Authson",
+   "role": "Prior Authorization Specialist",
+   "specialty": "Revenue Cycle",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0015-Provider-005",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-SAMPLE",
+   "name": "Dr. Casey Sample, MD",
+   "role": "Radiologist",
+   "specialty": "Diagnostic Radiology",
+   "npi": "DEMO-NPI-0005",
+   "organization": "Affiliated (fictional)"
+  }
+ ],
+ "Facility": [
+  {
+   "id": "DEMO-0015-Facility-001",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-HILL-IMAGING",
+   "name": "Hill Country Demo Imaging",
+   "type": "Imaging center",
+   "address": "42 Placeholder Pkwy, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0150"
+  },
+  {
+   "id": "DEMO-0015-Facility-002",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-CENTRAL",
+   "name": "Lone Star Breast Oncology",
+   "type": "Outpatient oncology clinic",
+   "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0199"
+  },
+  {
+   "id": "DEMO-0015-Facility-003",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-INFUSION",
+   "name": "Lone Star Breast Oncology Infusion Center",
+   "type": "Infusion center",
+   "address": "100 Example Blvd, Suite 250, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0197"
+  },
+  {
+   "id": "DEMO-0015-Facility-004",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-SYNTH-PATH",
+   "name": "Synthetic Pathology Associates",
+   "type": "Pathology laboratory",
+   "address": "7 Test Tube Way, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0170"
+  }
+ ],
+ "PriorAuth": [
+  {
+   "id": "DEMO-0015-PriorAuth-001",
+   "pmgType": "PriorAuth",
+   "resourceType": "Claim",
+   "use": "preauthorization",
+   "reference": null,
+   "payer": "Gulf Coast Health",
+   "memberId": "GCH-4419330",
+   "plan": "Gulf Coast Health Value HMO (fictional)",
+   "drug": "breast MRI (breast MRI)",
+   "status": "Not submitted",
+   "createdDate": "2026-12-08",
+   "lineOfTherapy": "Diagnostic",
+   "icd10Submitted": "C50.411",
+   "authorizationNumber": null,
+   "validityPeriod": null,
+   "denialReason": null,
+   "appealDeadline": null,
+   "peerToPeerDeadline": null,
+   "payerPolicy": null,
+   "payerPortal": null,
+   "notes": "HMO requires PA for breast MRI (fictional).",
+   "history": [
+    {
+     "date": "2026-12-08",
+     "event": "Order placed"
+    }
+   ],
+   "requestedDrug": "DEMO-0015-RequestedDrug-001",
+   "specialist": "Jamie Authson"
+  }
+ ],
+ "RequestedDrug": [
+  {
+   "id": "DEMO-0015-RequestedDrug-001",
+   "pmgType": "RequestedDrug",
+   "resourceType": "MedicationRequest",
+   "medication": "breast MRI",
+   "label": "breast MRI (breast MRI)",
+   "code": {
+    "system": "NDC/oral",
+    "code": ""
+   },
+   "dose": null,
+   "route": null,
+   "frequency": null,
+   "plannedStart": null,
+   "duration": "12 months",
+   "siteOfCare": "Specialty pharmacy (DemoRx, fictional)",
+   "diagnosis": "C50.411",
+   "lineOfTherapy": "Diagnostic",
+   "prescriber": "Dr. Alex Demo, MD",
+   "prescriberNpi": "1234567893"
+  }
+ ],
+ "NavigatorTask": [
+  {
+   "id": "DEMO-0015-NavigatorTask-001",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Verify new Gulf Coast HMO eligibility + obtain HMO referral",
+   "category": "Financial",
+   "dueDate": "2026-12-09",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 1,
+   "priority": "high",
+   "owner": "Jamie Authson",
+   "ownerRole": "Prior Authorization Specialist",
+   "detail": "Plan effective 11/01; card on file only.",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-002",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Schedule staging CT C/A/P + bone scan",
+   "category": "Imaging",
+   "dueDate": "2026-12-09",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 1,
+   "priority": "high",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-003",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Breast MRI - PA then schedule",
+   "category": "Imaging",
+   "dueDate": "2026-12-11",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-004",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Chase HER2 ISH + Ki-67 addendum (sent 11/26)",
+   "category": "Results follow-up",
+   "dueDate": "2026-12-04",
+   "createdDate": "2026-11-26",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 6,
+   "priority": "high",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "Needed to choose neoadjuvant regimen.",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-005",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Genetic counseling referral",
+   "category": "Referral",
+   "dueDate": "2026-12-18",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-006",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Surgery consult (Dr. Fictional)",
+   "category": "Referral",
+   "dueDate": "2026-12-15",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-NavigatorTask-007",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Port placement once regimen confirmed",
+   "category": "Scheduling",
+   "dueDate": "2026-12-22",
+   "createdDate": "2026-12-08",
+   "status": "open",
+   "overdue": false,
+   "daysOverdue": 0,
+   "priority": "low",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  }
+ ],
+ "InboxItem": [
+  {
+   "id": "DEMO-0015-InboxItem-001",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-12-08",
+   "type": "Referral",
+   "from": "Dr. Pat Primary (PCP, fictional)",
+   "subject": "New referral: abnormal breast biopsy",
+   "body": "Referral for newly diagnosed right breast cancer. Records attached.",
+   "status": "read",
+   "priority": "normal",
+   "assignedTo": "Taylor Navigator, RN, OCN",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  },
+  {
+   "id": "DEMO-0015-InboxItem-002",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-12-09",
+   "type": "Patient message",
+   "from": "Sandra Sampleton (portal)",
+   "subject": "Scared - what's next?",
+   "body": "I haven't heard about my scans yet. What happens next and how soon?",
+   "status": "unread",
+   "priority": "high",
+   "assignedTo": "Taylor Navigator, RN, OCN",
+   "patient": "Sandra Sampleton",
+   "mrn": "DEMO-0015"
+  }
+ ],
+ "edges": [
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_INSURANCE",
+   "to": "DEMO-0015-Insurance-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_CANCER",
+   "to": "DEMO-0015-CancerOccurrence-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0015-ConditionState-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0015-ConditionState-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0015-ConditionState-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0015-ConditionState-004"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_STAGE",
+   "to": "DEMO-0015-Stage-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_GRADE",
+   "to": "DEMO-0015-Grade-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0015-Biomarker-001"
+  },
+  {
+   "from": "DEMO-0015-Biomarker-001",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0015-Biomarker-002"
+  },
+  {
+   "from": "DEMO-0015-Biomarker-002",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0015-Biomarker-003"
+  },
+  {
+   "from": "DEMO-0015-Biomarker-003",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0015-Biomarker-004"
+  },
+  {
+   "from": "DEMO-0015-Biomarker-004",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0015-Biomarker-005"
+  },
+  {
+   "from": "DEMO-0015-Biomarker-005",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0015-Document-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0015-MedicationState-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_ALLERGY",
+   "to": "DEMO-0015-Allergies-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROCEDURE",
+   "to": "DEMO-0015-Procedure-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0015-ImagingStudy-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-002"
+  },
+  {
+   "from": "DEMO-0015-ImagingStudy-001",
+   "rel": "HAS_REPORT",
+   "to": "DEMO-0015-Document-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0015-ImagingStudy-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0015-ImagingStudy-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0015-ImagingStudy-004"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-004"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-005"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-006"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-007"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-008"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-009"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-010"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-011"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-012"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-013"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0015-Laboratory-014"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0015-Encounter-001"
+  },
+  {
+   "from": "DEMO-0015-Encounter-001",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0015-Vitals-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0015-Encounter-002"
+  },
+  {
+   "from": "DEMO-0015-Encounter-002",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0015-Vitals-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-003"
+  },
+  {
+   "from": "DEMO-0015-Encounter-002",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-004"
+  },
+  {
+   "from": "DEMO-0015-Encounter-001",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0015-Document-004"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PRIOR_AUTH",
+   "to": "DEMO-0015-PriorAuth-001"
+  },
+  {
+   "from": "DEMO-0015-PriorAuth-001",
+   "rel": "REQUESTS",
+   "to": "DEMO-0015-RequestedDrug-001"
+  },
+  {
+   "from": "DEMO-0015-PriorAuth-001",
+   "rel": "UNDER_COVERAGE",
+   "to": "DEMO-0015-Insurance-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-004"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-005"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-006"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0015-NavigatorTask-007"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "DEMO-0015-InboxItem-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "DEMO-0015-InboxItem-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0015-Provider-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0015-Provider-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0015-Provider-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0015-Provider-004"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0015-Provider-005"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0015-Facility-001"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0015-Facility-002"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0015-Facility-003"
+  },
+  {
+   "from": "DEMO-0015-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0015-Facility-004"
+  }
+ ]
+}

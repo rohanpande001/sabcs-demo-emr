@@ -1,0 +1,2778 @@
+{
+ "resourceType": "Bundle",
+ "type": "collection",
+ "id": "bundle-DEMO-0011",
+ "timestamp": "2026-12-10T00:00:00Z",
+ "meta": {
+  "tag": [
+   {
+    "code": "SYNTHETIC",
+    "display": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI."
+   }
+  ]
+ },
+ "entry": [
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Patient",
+   "resource": {
+    "id": "DEMO-0011-Patient",
+    "pmgType": "Patient",
+    "resourceType": "Patient",
+    "synthetic": true,
+    "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+    "identifier": [
+     {
+      "system": "urn:demo:lone-star-breast-oncology:mrn",
+      "value": "DEMO-0011"
+     }
+    ],
+    "mrn": "DEMO-0011",
+    "name": {
+     "given": [
+      "Susan"
+     ],
+     "family": "Placebo",
+     "text": "Susan Placebo"
+    },
+    "gender": "female",
+    "birthDate": "1979-05-14",
+    "age": 47,
+    "address": "5 Stand-In St, Leander, TX 00000 (fictional)",
+    "telecom": [
+     {
+      "system": "phone",
+      "value": "(512) 555-0111",
+      "use": "mobile"
+     },
+     {
+      "system": "email",
+      "value": "susan.placebo@example.com"
+     }
+    ],
+    "preferredLanguage": "English",
+    "menopausalStatus": "premenopausal on OFS (leuprolide)",
+    "ecog": 1,
+    "primaryOncologist": "Dr. Priya Placeholder, MD",
+    "nurseNavigator": "Taylor Navigator, RN, OCN",
+    "clinic": "Lone Star Breast Oncology",
+    "emergencyContact": {
+     "name": "Family contact (fictional)",
+     "phone": "(512) 555-0111"
+    },
+    "heightCm": 172,
+    "weightKg": 70.0,
+    "bsaM2": 1.83
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-001",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-001",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C50.811",
+     "display": "Breast cancer, right (overlapping sites)"
+    },
+    "category": "oncology-primary",
+    "onsetDate": "2022-03-02",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-002",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-002",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "Z17.0",
+     "display": "Estrogen receptor positive status"
+    },
+    "category": "oncology-status",
+    "onsetDate": "2022-03-02",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-003",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-003",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "D64.81",
+     "display": "Anemia due to antineoplastic chemotherapy"
+    },
+    "category": "comorbidity",
+    "onsetDate": "2026-10-01",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-004",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-004",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "Z15.01",
+     "display": "BRCA2 carrier"
+    },
+    "category": "comorbidity",
+    "onsetDate": "2025-02-14",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-005",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-005",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "G43.909",
+     "display": "Migraine"
+    },
+    "category": "comorbidity",
+    "onsetDate": "2005-01-01",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-006",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-006",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C79.51",
+     "display": "Secondary malignant neoplasm - Bone"
+    },
+    "category": "oncology-metastasis",
+    "onsetDate": "2025-01-20",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ConditionState-007",
+   "resource": {
+    "id": "DEMO-0011-ConditionState-007",
+    "pmgType": "ConditionState",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C78.7",
+     "display": "Secondary malignant neoplasm - Liver"
+    },
+    "category": "oncology-metastasis",
+    "onsetDate": "2025-01-20",
+    "clinicalStatus": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-CancerOccurrence-001",
+   "resource": {
+    "id": "DEMO-0011-CancerOccurrence-001",
+    "pmgType": "CancerOccurrence",
+    "resourceType": "Condition",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C50.811",
+     "display": "Malignant neoplasm of overlapping sites of right female breast"
+    },
+    "bodySite": "Right breast, overlapping sites",
+    "laterality": "right",
+    "histology": "Invasive ductal carcinoma",
+    "diagnosisDate": "2022-03-02",
+    "tumorSizeCm": 5.6,
+    "clinicalStatus": "active",
+    "subtype": "HR+/HER2-negative, gBRCA2",
+    "currentStage": "Stage IV (recurrent; M1 bone, liver)",
+    "recurrence": {
+     "date": "2025-01-20",
+     "type": "Distant recurrence",
+     "detail": "Bone and liver",
+     "interval": "on adjuvant OFS + exemestane"
+    }
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Stage-001",
+   "resource": {
+    "id": "DEMO-0011-Stage-001",
+    "pmgType": "Stage",
+    "resourceType": "Observation",
+    "type": "clinical",
+    "system": "AJCC 8th edition (anatomic)",
+    "tnm": "cT3 cN1 cM0",
+    "stageGroup": "IIIA",
+    "date": "2022-03-02"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Stage-002",
+   "resource": {
+    "id": "DEMO-0011-Stage-002",
+    "pmgType": "Stage",
+    "resourceType": "Observation",
+    "type": "post-neoadjuvant pathologic",
+    "system": "AJCC 8th edition (anatomic)",
+    "tnm": "ypT2 ypN1a (2/9)",
+    "stageGroup": "ypIIB",
+    "date": "2022-03-02"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Stage-003",
+   "resource": {
+    "id": "DEMO-0011-Stage-003",
+    "pmgType": "Stage",
+    "resourceType": "Observation",
+    "type": "current",
+    "system": "AJCC 8th edition",
+    "stageGroup": "Stage IV (recurrent; M1 bone, liver)",
+    "date": "2025-01-20"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Grade-001",
+   "resource": {
+    "id": "DEMO-0011-Grade-001",
+    "pmgType": "Grade",
+    "resourceType": "Observation",
+    "system": "Nottingham (modified Scarff-Bloom-Richardson)",
+    "value": 2,
+    "display": "Grade 2",
+    "date": "2022-03-02"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-001",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-001",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "ER",
+    "value": "Positive, 85%",
+    "interpretation": "positive",
+    "method": "IHC",
+    "specimen": "Right breast core biopsy",
+    "date": "2022-03-02",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-001",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-002",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-002",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "PR",
+    "value": "Positive, 50%",
+    "interpretation": "positive",
+    "method": "IHC",
+    "specimen": "Right breast core biopsy",
+    "date": "2022-03-02",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-001",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-003",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-003",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "HER2 IHC",
+    "value": "1+",
+    "interpretation": "negative",
+    "method": "IHC",
+    "specimen": "Right breast core biopsy",
+    "date": "2022-03-02",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-001",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-004",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-004",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "Ki-67",
+    "value": "25%",
+    "interpretation": "intermediate-high",
+    "method": "IHC",
+    "specimen": "Right breast core biopsy",
+    "date": "2022-03-02",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-001",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-005",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-005",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "ER",
+    "value": "Positive, 80%",
+    "interpretation": "positive",
+    "method": "IHC",
+    "specimen": "Liver core biopsy",
+    "date": "2025-01-29",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-002",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-006",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-006",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "PR",
+    "value": "Positive, 10%",
+    "interpretation": "positive",
+    "method": "IHC",
+    "specimen": "Liver core biopsy",
+    "date": "2025-01-29",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-002",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-007",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-007",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "HER2 IHC",
+    "value": "0",
+    "interpretation": "negative",
+    "method": "IHC",
+    "specimen": "Liver core biopsy",
+    "date": "2025-01-29",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-002",
+    "category": "IHC/ISH"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-008",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-008",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "BRCA2 germline",
+    "value": "Pathogenic variant c.5946delT (p.Ser1982ArgfsTer22)",
+    "interpretation": "pathogenic",
+    "method": "Germline NGS",
+    "specimen": "Blood",
+    "date": "2025-02-14",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-003",
+    "category": "germline"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Biomarker-009",
+   "resource": {
+    "id": "DEMO-0011-Biomarker-009",
+    "pmgType": "Biomarker",
+    "resourceType": "Observation",
+    "name": "BRCA1 germline",
+    "value": "Negative",
+    "interpretation": "negative",
+    "method": "Germline NGS",
+    "specimen": "Blood",
+    "date": "2025-02-14",
+    "status": "final",
+    "sourceDocument": "DEMO-0011-Document-003",
+    "category": "germline"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Metastasis-001",
+   "resource": {
+    "id": "DEMO-0011-Metastasis-001",
+    "pmgType": "Metastasis",
+    "resourceType": "Condition",
+    "site": "Bone",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C79.51",
+     "display": "Secondary malignant neoplasm - Bone"
+    },
+    "diagnosisDate": "2025-01-20",
+    "confirmation": "PET/CT",
+    "status": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Metastasis-002",
+   "resource": {
+    "id": "DEMO-0011-Metastasis-002",
+    "pmgType": "Metastasis",
+    "resourceType": "Condition",
+    "site": "Liver",
+    "code": {
+     "system": "ICD-10-CM",
+     "code": "C78.7",
+     "display": "Secondary malignant neoplasm - Liver"
+    },
+    "diagnosisDate": "2025-01-20",
+    "confirmation": "Biopsy-proven 2025-01-29",
+    "status": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-001",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-001",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "doxorubicin",
+    "brand": "doxorubicin",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9000"
+    },
+    "dose": "60 mg/m2",
+    "route": "IV",
+    "schedule": "q14d x4",
+    "category": "antineoplastic",
+    "startDate": "2022-03-21",
+    "endDate": "2022-08-08",
+    "status": "completed",
+    "regimen": "ddAC -> paclitaxel",
+    "setting": "neoadjuvant",
+    "lineOfTherapy": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-002",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-002",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "cyclophosphamide",
+    "brand": "cyclophosphamide",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9070"
+    },
+    "dose": "600 mg/m2",
+    "route": "IV",
+    "schedule": "q14d x4",
+    "category": "antineoplastic",
+    "startDate": "2022-03-21",
+    "endDate": "2022-08-08",
+    "status": "completed",
+    "regimen": "ddAC -> paclitaxel",
+    "setting": "neoadjuvant",
+    "lineOfTherapy": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-003",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-003",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "paclitaxel",
+    "brand": "paclitaxel",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9267"
+    },
+    "dose": "80 mg/m2",
+    "route": "IV",
+    "schedule": "weekly x12",
+    "category": "antineoplastic",
+    "startDate": "2022-03-21",
+    "endDate": "2022-08-08",
+    "status": "completed",
+    "regimen": "ddAC -> paclitaxel",
+    "setting": "neoadjuvant",
+    "lineOfTherapy": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-004",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-004",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "leuprolide",
+    "brand": "Lupron Depot",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9217"
+    },
+    "dose": "11.25 mg",
+    "route": "IM",
+    "schedule": "q3 months",
+    "category": "ovarian function suppression",
+    "startDate": "2022-11-07",
+    "endDate": "2025-01-20",
+    "status": "completed",
+    "regimen": "Leuprolide + exemestane",
+    "setting": "adjuvant",
+    "lineOfTherapy": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-005",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-005",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "exemestane",
+    "brand": "Aromasin",
+    "code": {
+     "system": "route",
+     "code": "oral"
+    },
+    "dose": "25 mg",
+    "route": "PO",
+    "schedule": "daily",
+    "category": "antineoplastic",
+    "startDate": "2022-11-07",
+    "endDate": "2025-01-20",
+    "status": "completed",
+    "regimen": "Leuprolide + exemestane",
+    "setting": "adjuvant",
+    "lineOfTherapy": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-006",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-006",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "fulvestrant",
+    "brand": "Faslodex",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9395"
+    },
+    "dose": "500 mg",
+    "route": "IM",
+    "schedule": "q28d",
+    "category": "antineoplastic",
+    "startDate": "2025-02-24",
+    "endDate": "2026-08-17",
+    "status": "completed",
+    "regimen": "Fulvestrant + abemaciclib + leuprolide",
+    "setting": "metastatic",
+    "lineOfTherapy": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-007",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-007",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "abemaciclib",
+    "brand": "Verzenio",
+    "code": {
+     "system": "route",
+     "code": "oral"
+    },
+    "dose": "150 mg",
+    "route": "PO",
+    "schedule": "BID",
+    "category": "antineoplastic",
+    "startDate": "2025-02-24",
+    "endDate": "2026-08-17",
+    "status": "completed",
+    "regimen": "Fulvestrant + abemaciclib + leuprolide",
+    "setting": "metastatic",
+    "lineOfTherapy": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-008",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-008",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "leuprolide",
+    "brand": "Lupron Depot",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9217"
+    },
+    "dose": "11.25 mg",
+    "route": "IM",
+    "schedule": "q3 months",
+    "category": "ovarian function suppression",
+    "startDate": "2025-02-24",
+    "endDate": "2026-08-17",
+    "status": "completed",
+    "regimen": "Fulvestrant + abemaciclib + leuprolide",
+    "setting": "metastatic",
+    "lineOfTherapy": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-009",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-009",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "olaparib",
+    "brand": "Lynparza",
+    "code": {
+     "system": "route",
+     "code": "oral"
+    },
+    "dose": "300 mg -> 250 mg",
+    "route": "PO",
+    "schedule": "BID",
+    "category": "antineoplastic",
+    "startDate": "2026-09-01",
+    "endDate": null,
+    "status": "active",
+    "regimen": "Olaparib (+ leuprolide)",
+    "setting": "metastatic",
+    "lineOfTherapy": 2
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-010",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-010",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "leuprolide",
+    "brand": "Lupron Depot",
+    "code": {
+     "system": "HCPCS",
+     "code": "J9217"
+    },
+    "dose": "11.25 mg",
+    "route": "IM",
+    "schedule": "q3 months",
+    "category": "ovarian function suppression",
+    "startDate": "2026-09-01",
+    "endDate": null,
+    "status": "active",
+    "regimen": "Olaparib (+ leuprolide)",
+    "setting": "metastatic",
+    "lineOfTherapy": 2
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-011",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-011",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "ferrous sulfate",
+    "dose": "325 mg PO daily",
+    "category": "supportive/other",
+    "startDate": "2026-10-01",
+    "endDate": null,
+    "status": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-012",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-012",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "denosumab (Xgeva)",
+    "dose": "120 mg SC q4 weeks",
+    "category": "supportive/other",
+    "startDate": "2025-02-24",
+    "endDate": null,
+    "status": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-MedicationState-013",
+   "resource": {
+    "id": "DEMO-0011-MedicationState-013",
+    "pmgType": "MedicationState",
+    "resourceType": "MedicationStatement",
+    "medication": "sumatriptan",
+    "dose": "50 mg PO PRN",
+    "category": "supportive/other",
+    "startDate": "2005-01-01",
+    "endDate": null,
+    "status": "active"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-TreatmentPlan-001",
+   "resource": {
+    "id": "DEMO-0011-TreatmentPlan-001",
+    "pmgType": "TreatmentPlan",
+    "resourceType": "CarePlan",
+    "setting": "neoadjuvant",
+    "lineOfTherapy": null,
+    "regimen": "ddAC -> paclitaxel",
+    "intent": "curative",
+    "startDate": "2022-03-21",
+    "endDate": "2022-08-08",
+    "status": "completed",
+    "bestResponse": "Residual disease",
+    "reasonStopped": null,
+    "prescriber": "Dr. Priya Placeholder, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-TreatmentPlan-002",
+   "resource": {
+    "id": "DEMO-0011-TreatmentPlan-002",
+    "pmgType": "TreatmentPlan",
+    "resourceType": "CarePlan",
+    "setting": "adjuvant",
+    "lineOfTherapy": null,
+    "regimen": "Leuprolide + exemestane",
+    "intent": "curative",
+    "startDate": "2022-11-07",
+    "endDate": "2025-01-20",
+    "status": "completed",
+    "bestResponse": null,
+    "reasonStopped": "Distant recurrence",
+    "prescriber": "Dr. Priya Placeholder, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-TreatmentPlan-003",
+   "resource": {
+    "id": "DEMO-0011-TreatmentPlan-003",
+    "pmgType": "TreatmentPlan",
+    "resourceType": "CarePlan",
+    "setting": "metastatic",
+    "lineOfTherapy": 1,
+    "regimen": "Fulvestrant + abemaciclib + leuprolide",
+    "intent": "palliative",
+    "startDate": "2025-02-24",
+    "endDate": "2026-08-17",
+    "status": "completed",
+    "bestResponse": "Partial response; progression 08/2026",
+    "reasonStopped": "Progressive disease",
+    "prescriber": "Dr. Priya Placeholder, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-TreatmentPlan-004",
+   "resource": {
+    "id": "DEMO-0011-TreatmentPlan-004",
+    "pmgType": "TreatmentPlan",
+    "resourceType": "CarePlan",
+    "setting": "metastatic",
+    "lineOfTherapy": 2,
+    "regimen": "Olaparib (+ leuprolide)",
+    "intent": "palliative",
+    "startDate": "2026-09-01",
+    "endDate": null,
+    "status": "active",
+    "bestResponse": "Partial response (11/2026)",
+    "reasonStopped": null,
+    "prescriber": "Dr. Priya Placeholder, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-055",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-055",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Hemoglobin",
+    "code": {
+     "system": "LOINC",
+     "code": "718-7"
+    },
+    "value": 7.8,
+    "unit": "g/dL",
+    "referenceRange": "12.0-15.5",
+    "flag": "L",
+    "date": "2026-11-03",
+    "panel": "Chemistry/endocrine",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-040",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-040",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "White blood cell count",
+    "code": {
+     "system": "LOINC",
+     "code": "6690-2"
+    },
+    "value": 3.6,
+    "unit": "K/uL",
+    "referenceRange": "4.0-11.0",
+    "flag": "L",
+    "date": "2026-10-28",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-041",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-041",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Absolute neutrophil count",
+    "code": {
+     "system": "LOINC",
+     "code": "751-8"
+    },
+    "value": 3.7,
+    "unit": "K/uL",
+    "referenceRange": "1.5-7.5",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-042",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-042",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Hemoglobin",
+    "code": {
+     "system": "LOINC",
+     "code": "718-7"
+    },
+    "value": 8.9,
+    "unit": "g/dL",
+    "referenceRange": "12.0-15.5",
+    "flag": "L",
+    "date": "2026-10-28",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-043",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-043",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Platelet count",
+    "code": {
+     "system": "LOINC",
+     "code": "777-3"
+    },
+    "value": 148,
+    "unit": "K/uL",
+    "referenceRange": "150-400",
+    "flag": "L",
+    "date": "2026-10-28",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-044",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-044",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Creatinine",
+    "code": {
+     "system": "LOINC",
+     "code": "2160-0"
+    },
+    "value": 0.74,
+    "unit": "mg/dL",
+    "referenceRange": "0.5-1.1",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-045",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-045",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "AST",
+    "code": {
+     "system": "LOINC",
+     "code": "1920-8"
+    },
+    "value": 21,
+    "unit": "U/L",
+    "referenceRange": "10-40",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-046",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-046",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "ALT",
+    "code": {
+     "system": "LOINC",
+     "code": "1742-6"
+    },
+    "value": 19,
+    "unit": "U/L",
+    "referenceRange": "7-56",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-047",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-047",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Total bilirubin",
+    "code": {
+     "system": "LOINC",
+     "code": "1975-2"
+    },
+    "value": 0.52,
+    "unit": "mg/dL",
+    "referenceRange": "0.1-1.2",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-048",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-048",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Alkaline phosphatase",
+    "code": {
+     "system": "LOINC",
+     "code": "6768-6"
+    },
+    "value": 91,
+    "unit": "U/L",
+    "referenceRange": "44-147",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-049",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-049",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Glucose",
+    "code": {
+     "system": "LOINC",
+     "code": "2345-7"
+    },
+    "value": 96,
+    "unit": "mg/dL",
+    "referenceRange": "70-99",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-050",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-050",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Albumin",
+    "code": {
+     "system": "LOINC",
+     "code": "1751-7"
+    },
+    "value": 4.3,
+    "unit": "g/dL",
+    "referenceRange": "3.5-5.0",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-051",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-051",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Calcium",
+    "code": {
+     "system": "LOINC",
+     "code": "17861-6"
+    },
+    "value": 9.1,
+    "unit": "mg/dL",
+    "referenceRange": "8.6-10.3",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-052",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-052",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Potassium",
+    "code": {
+     "system": "LOINC",
+     "code": "2823-3"
+    },
+    "value": 4.0,
+    "unit": "mmol/L",
+    "referenceRange": "3.5-5.1",
+    "flag": "",
+    "date": "2026-10-28",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-054",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-054",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "CA 27-29",
+    "code": {
+     "system": "LOINC",
+     "code": "17842-6"
+    },
+    "value": 64,
+    "unit": "U/mL",
+    "referenceRange": "<38",
+    "flag": "H",
+    "date": "2026-10-28",
+    "panel": "Tumor marker",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-027",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-027",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "White blood cell count",
+    "code": {
+     "system": "LOINC",
+     "code": "6690-2"
+    },
+    "value": 3.9,
+    "unit": "K/uL",
+    "referenceRange": "4.0-11.0",
+    "flag": "L",
+    "date": "2026-09-30",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-028",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-028",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Absolute neutrophil count",
+    "code": {
+     "system": "LOINC",
+     "code": "751-8"
+    },
+    "value": 4.0,
+    "unit": "K/uL",
+    "referenceRange": "1.5-7.5",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-029",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-029",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Hemoglobin",
+    "code": {
+     "system": "LOINC",
+     "code": "718-7"
+    },
+    "value": 9.1,
+    "unit": "g/dL",
+    "referenceRange": "12.0-15.5",
+    "flag": "L",
+    "date": "2026-09-30",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-030",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-030",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Platelet count",
+    "code": {
+     "system": "LOINC",
+     "code": "777-3"
+    },
+    "value": 160,
+    "unit": "K/uL",
+    "referenceRange": "150-400",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-031",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-031",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Creatinine",
+    "code": {
+     "system": "LOINC",
+     "code": "2160-0"
+    },
+    "value": 0.79,
+    "unit": "mg/dL",
+    "referenceRange": "0.5-1.1",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-032",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-032",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "AST",
+    "code": {
+     "system": "LOINC",
+     "code": "1920-8"
+    },
+    "value": 22,
+    "unit": "U/L",
+    "referenceRange": "10-40",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-033",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-033",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "ALT",
+    "code": {
+     "system": "LOINC",
+     "code": "1742-6"
+    },
+    "value": 20,
+    "unit": "U/L",
+    "referenceRange": "7-56",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-034",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-034",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Total bilirubin",
+    "code": {
+     "system": "LOINC",
+     "code": "1975-2"
+    },
+    "value": 0.47,
+    "unit": "mg/dL",
+    "referenceRange": "0.1-1.2",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-035",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-035",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Alkaline phosphatase",
+    "code": {
+     "system": "LOINC",
+     "code": "6768-6"
+    },
+    "value": 89,
+    "unit": "U/L",
+    "referenceRange": "44-147",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-036",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-036",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Glucose",
+    "code": {
+     "system": "LOINC",
+     "code": "2345-7"
+    },
+    "value": 97,
+    "unit": "mg/dL",
+    "referenceRange": "70-99",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-037",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-037",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Albumin",
+    "code": {
+     "system": "LOINC",
+     "code": "1751-7"
+    },
+    "value": 4.1,
+    "unit": "g/dL",
+    "referenceRange": "3.5-5.0",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-038",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-038",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Calcium",
+    "code": {
+     "system": "LOINC",
+     "code": "17861-6"
+    },
+    "value": 9.4,
+    "unit": "mg/dL",
+    "referenceRange": "8.6-10.3",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-039",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-039",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Potassium",
+    "code": {
+     "system": "LOINC",
+     "code": "2823-3"
+    },
+    "value": 3.9,
+    "unit": "mmol/L",
+    "referenceRange": "3.5-5.1",
+    "flag": "",
+    "date": "2026-09-30",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-014",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-014",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "White blood cell count",
+    "code": {
+     "system": "LOINC",
+     "code": "6690-2"
+    },
+    "value": 4.2,
+    "unit": "K/uL",
+    "referenceRange": "4.0-11.0",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-015",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-015",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Absolute neutrophil count",
+    "code": {
+     "system": "LOINC",
+     "code": "751-8"
+    },
+    "value": 3.8,
+    "unit": "K/uL",
+    "referenceRange": "1.5-7.5",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-016",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-016",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Hemoglobin",
+    "code": {
+     "system": "LOINC",
+     "code": "718-7"
+    },
+    "value": 10.2,
+    "unit": "g/dL",
+    "referenceRange": "12.0-15.5",
+    "flag": "L",
+    "date": "2026-09-02",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-017",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-017",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Platelet count",
+    "code": {
+     "system": "LOINC",
+     "code": "777-3"
+    },
+    "value": 182,
+    "unit": "K/uL",
+    "referenceRange": "150-400",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-018",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-018",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Creatinine",
+    "code": {
+     "system": "LOINC",
+     "code": "2160-0"
+    },
+    "value": 0.8,
+    "unit": "mg/dL",
+    "referenceRange": "0.5-1.1",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-019",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-019",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "AST",
+    "code": {
+     "system": "LOINC",
+     "code": "1920-8"
+    },
+    "value": 22,
+    "unit": "U/L",
+    "referenceRange": "10-40",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-020",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-020",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "ALT",
+    "code": {
+     "system": "LOINC",
+     "code": "1742-6"
+    },
+    "value": 19,
+    "unit": "U/L",
+    "referenceRange": "7-56",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-021",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-021",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Total bilirubin",
+    "code": {
+     "system": "LOINC",
+     "code": "1975-2"
+    },
+    "value": 0.48,
+    "unit": "mg/dL",
+    "referenceRange": "0.1-1.2",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-022",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-022",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Alkaline phosphatase",
+    "code": {
+     "system": "LOINC",
+     "code": "6768-6"
+    },
+    "value": 85,
+    "unit": "U/L",
+    "referenceRange": "44-147",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-023",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-023",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Glucose",
+    "code": {
+     "system": "LOINC",
+     "code": "2345-7"
+    },
+    "value": 86,
+    "unit": "mg/dL",
+    "referenceRange": "70-99",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-024",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-024",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Albumin",
+    "code": {
+     "system": "LOINC",
+     "code": "1751-7"
+    },
+    "value": 3.8,
+    "unit": "g/dL",
+    "referenceRange": "3.5-5.0",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-025",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-025",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Calcium",
+    "code": {
+     "system": "LOINC",
+     "code": "17861-6"
+    },
+    "value": 9.4,
+    "unit": "mg/dL",
+    "referenceRange": "8.6-10.3",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-026",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-026",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Potassium",
+    "code": {
+     "system": "LOINC",
+     "code": "2823-3"
+    },
+    "value": 4.2,
+    "unit": "mmol/L",
+    "referenceRange": "3.5-5.1",
+    "flag": "",
+    "date": "2026-09-02",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-053",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-053",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "CA 27-29",
+    "code": {
+     "system": "LOINC",
+     "code": "17842-6"
+    },
+    "value": 112,
+    "unit": "U/mL",
+    "referenceRange": "<38",
+    "flag": "H",
+    "date": "2026-08-10",
+    "panel": "Tumor marker",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-001",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-001",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "White blood cell count",
+    "code": {
+     "system": "LOINC",
+     "code": "6690-2"
+    },
+    "value": 5.1,
+    "unit": "K/uL",
+    "referenceRange": "4.0-11.0",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-002",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-002",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Absolute neutrophil count",
+    "code": {
+     "system": "LOINC",
+     "code": "751-8"
+    },
+    "value": 3.9,
+    "unit": "K/uL",
+    "referenceRange": "1.5-7.5",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-003",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-003",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Hemoglobin",
+    "code": {
+     "system": "LOINC",
+     "code": "718-7"
+    },
+    "value": 11.4,
+    "unit": "g/dL",
+    "referenceRange": "12.0-15.5",
+    "flag": "L",
+    "date": "2026-08-05",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-004",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-004",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Platelet count",
+    "code": {
+     "system": "LOINC",
+     "code": "777-3"
+    },
+    "value": 210,
+    "unit": "K/uL",
+    "referenceRange": "150-400",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CBC w/ diff",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-005",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-005",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Creatinine",
+    "code": {
+     "system": "LOINC",
+     "code": "2160-0"
+    },
+    "value": 0.76,
+    "unit": "mg/dL",
+    "referenceRange": "0.5-1.1",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-006",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-006",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "AST",
+    "code": {
+     "system": "LOINC",
+     "code": "1920-8"
+    },
+    "value": 22,
+    "unit": "U/L",
+    "referenceRange": "10-40",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-007",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-007",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "ALT",
+    "code": {
+     "system": "LOINC",
+     "code": "1742-6"
+    },
+    "value": 22,
+    "unit": "U/L",
+    "referenceRange": "7-56",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-008",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-008",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Total bilirubin",
+    "code": {
+     "system": "LOINC",
+     "code": "1975-2"
+    },
+    "value": 0.48,
+    "unit": "mg/dL",
+    "referenceRange": "0.1-1.2",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-009",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-009",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Alkaline phosphatase",
+    "code": {
+     "system": "LOINC",
+     "code": "6768-6"
+    },
+    "value": 83,
+    "unit": "U/L",
+    "referenceRange": "44-147",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-010",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-010",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Glucose",
+    "code": {
+     "system": "LOINC",
+     "code": "2345-7"
+    },
+    "value": 96,
+    "unit": "mg/dL",
+    "referenceRange": "70-99",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-011",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-011",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Albumin",
+    "code": {
+     "system": "LOINC",
+     "code": "1751-7"
+    },
+    "value": 4.3,
+    "unit": "g/dL",
+    "referenceRange": "3.5-5.0",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-012",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-012",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Calcium",
+    "code": {
+     "system": "LOINC",
+     "code": "17861-6"
+    },
+    "value": 9.2,
+    "unit": "mg/dL",
+    "referenceRange": "8.6-10.3",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Laboratory-013",
+   "resource": {
+    "id": "DEMO-0011-Laboratory-013",
+    "pmgType": "Laboratory",
+    "resourceType": "Observation",
+    "test": "Potassium",
+    "code": {
+     "system": "LOINC",
+     "code": "2823-3"
+    },
+    "value": 4.3,
+    "unit": "mmol/L",
+    "referenceRange": "3.5-5.1",
+    "flag": "",
+    "date": "2026-08-05",
+    "panel": "CMP",
+    "status": "final"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-007",
+   "resource": {
+    "id": "DEMO-0011-Vitals-007",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-11-18",
+    "encounter": "DEMO-0011-Encounter-007",
+    "bpSystolic": 123,
+    "bpDiastolic": 70,
+    "heartRate": 79,
+    "temperatureC": 37.0,
+    "respiratoryRate": 18,
+    "spo2": 97,
+    "weightKg": 70.3,
+    "heightCm": 172,
+    "bmi": 23.8,
+    "painScore": 3,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-006",
+   "resource": {
+    "id": "DEMO-0011-Vitals-006",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-11-03",
+    "encounter": "DEMO-0011-Encounter-006",
+    "bpSystolic": 129,
+    "bpDiastolic": 72,
+    "heartRate": 77,
+    "temperatureC": 36.4,
+    "respiratoryRate": 14,
+    "spo2": 95,
+    "weightKg": 70.5,
+    "heightCm": 172,
+    "bmi": 23.8,
+    "painScore": 2,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-005",
+   "resource": {
+    "id": "DEMO-0011-Vitals-005",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-10-28",
+    "encounter": "DEMO-0011-Encounter-005",
+    "bpSystolic": 130,
+    "bpDiastolic": 77,
+    "heartRate": 79,
+    "temperatureC": 36.9,
+    "respiratoryRate": 16,
+    "spo2": 99,
+    "weightKg": 69.9,
+    "heightCm": 172,
+    "bmi": 23.6,
+    "painScore": 0,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-004",
+   "resource": {
+    "id": "DEMO-0011-Vitals-004",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-09-30",
+    "encounter": "DEMO-0011-Encounter-004",
+    "bpSystolic": 112,
+    "bpDiastolic": 69,
+    "heartRate": 79,
+    "temperatureC": 36.4,
+    "respiratoryRate": 17,
+    "spo2": 98,
+    "weightKg": 70.5,
+    "heightCm": 172,
+    "bmi": 23.8,
+    "painScore": 0,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-003",
+   "resource": {
+    "id": "DEMO-0011-Vitals-003",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-09-02",
+    "encounter": "DEMO-0011-Encounter-003",
+    "bpSystolic": 116,
+    "bpDiastolic": 77,
+    "heartRate": 79,
+    "temperatureC": 37.1,
+    "respiratoryRate": 18,
+    "spo2": 97,
+    "weightKg": 70.7,
+    "heightCm": 172,
+    "bmi": 23.9,
+    "painScore": 2,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-002",
+   "resource": {
+    "id": "DEMO-0011-Vitals-002",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2026-08-05",
+    "encounter": "DEMO-0011-Encounter-002",
+    "bpSystolic": 124,
+    "bpDiastolic": 71,
+    "heartRate": 70,
+    "temperatureC": 36.8,
+    "respiratoryRate": 16,
+    "spo2": 97,
+    "weightKg": 70.8,
+    "heightCm": 172,
+    "bmi": 23.9,
+    "painScore": 0,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Vitals-001",
+   "resource": {
+    "id": "DEMO-0011-Vitals-001",
+    "pmgType": "Vitals",
+    "resourceType": "Observation",
+    "date": "2022-03-11",
+    "encounter": "DEMO-0011-Encounter-001",
+    "bpSystolic": 119,
+    "bpDiastolic": 74,
+    "heartRate": 91,
+    "temperatureC": 36.5,
+    "respiratoryRate": 18,
+    "spo2": 98,
+    "weightKg": 69.0,
+    "heightCm": 172,
+    "bmi": 23.3,
+    "painScore": 2,
+    "ecog": 1
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Procedure-001",
+   "resource": {
+    "id": "DEMO-0011-Procedure-001",
+    "pmgType": "Procedure",
+    "resourceType": "Procedure",
+    "name": "Right mastectomy + ALND",
+    "code": {
+     "system": "CPT",
+     "code": "19303/38745"
+    },
+    "date": "2022-09-06",
+    "status": "completed",
+    "detail": "ypT2 ypN1a",
+    "performer": "Dr. Sam Fictional, MD",
+    "facility": "Pecan Valley Demo Hospital"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Procedure-002",
+   "resource": {
+    "id": "DEMO-0011-Procedure-002",
+    "pmgType": "Procedure",
+    "resourceType": "Procedure",
+    "name": "PMRT",
+    "code": {
+     "system": "CPT",
+     "code": "77412"
+    },
+    "date": "2022-10-10",
+    "status": "completed",
+    "detail": "",
+    "performer": "Dr. Jordan Mock, MD",
+    "facility": "Lone Star Radiation Oncology (demo)"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Procedure-003",
+   "resource": {
+    "id": "DEMO-0011-Procedure-003",
+    "pmgType": "Procedure",
+    "resourceType": "Procedure",
+    "name": "CT-guided liver biopsy",
+    "code": {
+     "system": "CPT",
+     "code": "47000"
+    },
+    "date": "2025-01-29",
+    "status": "completed",
+    "detail": "",
+    "performer": "Dr. Casey Sample, MD",
+    "facility": "Hill Country Demo Imaging"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Procedure-004",
+   "resource": {
+    "id": "DEMO-0011-Procedure-004",
+    "pmgType": "Procedure",
+    "resourceType": "Procedure",
+    "name": "Transfusion 1 unit PRBC",
+    "code": {
+     "system": "CPT",
+     "code": "36430"
+    },
+    "date": "2026-11-03",
+    "status": "completed",
+    "detail": "Hgb 7.8",
+    "performer": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology Infusion Center"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Allergies-001",
+   "resource": {
+    "id": "DEMO-0011-Allergies-001",
+    "pmgType": "Allergies",
+    "resourceType": "AllergyIntolerance",
+    "substance": "Ibuprofen",
+    "reaction": "Angioedema",
+    "severity": "severe",
+    "status": "active",
+    "verification": "confirmed"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-007",
+   "resource": {
+    "id": "DEMO-0011-Encounter-007",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Office visit",
+    "date": "2026-11-18",
+    "reason": "Restaging - partial response",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-006",
+   "resource": {
+    "id": "DEMO-0011-Encounter-006",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Infusion",
+    "date": "2026-11-03",
+    "reason": "PRBC transfusion; olaparib reduced to 250 mg BID",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology Infusion Center",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-005",
+   "resource": {
+    "id": "DEMO-0011-Encounter-005",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Lab/clinic visit",
+    "date": "2026-10-28",
+    "reason": "Follow-up labs",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-004",
+   "resource": {
+    "id": "DEMO-0011-Encounter-004",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Lab/clinic visit",
+    "date": "2026-09-30",
+    "reason": "Follow-up labs",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-003",
+   "resource": {
+    "id": "DEMO-0011-Encounter-003",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Lab/clinic visit",
+    "date": "2026-09-02",
+    "reason": "Follow-up labs",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-002",
+   "resource": {
+    "id": "DEMO-0011-Encounter-002",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "Lab/clinic visit",
+    "date": "2026-08-05",
+    "reason": "Follow-up labs",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Encounter-001",
+   "resource": {
+    "id": "DEMO-0011-Encounter-001",
+    "pmgType": "Encounter",
+    "resourceType": "Encounter",
+    "type": "New patient consult",
+    "date": "2022-03-11",
+    "reason": "New diagnosis of breast cancer",
+    "provider": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "status": "finished"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ImagingStudy-001",
+   "resource": {
+    "id": "DEMO-0011-ImagingStudy-001",
+    "pmgType": "ImagingStudy",
+    "resourceType": "ImagingStudy",
+    "modality": "PET/CT",
+    "region": "Skull base to thigh",
+    "date": "2025-01-20",
+    "status": "final",
+    "dueDate": null,
+    "overdue": false,
+    "reason": null,
+    "impression": "Hepatic lesions (3) and diffuse osseous metastases.",
+    "orderDescription": null,
+    "facility": "Hill Country Demo Imaging",
+    "readingRadiologist": "Dr. Casey Sample, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ImagingStudy-002",
+   "resource": {
+    "id": "DEMO-0011-ImagingStudy-002",
+    "pmgType": "ImagingStudy",
+    "resourceType": "ImagingStudy",
+    "modality": "CT",
+    "region": "Chest/abdomen/pelvis",
+    "date": "2026-08-10",
+    "status": "final",
+    "dueDate": null,
+    "overdue": false,
+    "reason": null,
+    "impression": "Progression in liver (new 1.8 cm segment 2 lesion).",
+    "orderDescription": null,
+    "facility": "Hill Country Demo Imaging",
+    "readingRadiologist": "Dr. Casey Sample, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-ImagingStudy-003",
+   "resource": {
+    "id": "DEMO-0011-ImagingStudy-003",
+    "pmgType": "ImagingStudy",
+    "resourceType": "ImagingStudy",
+    "modality": "CT",
+    "region": "Chest/abdomen/pelvis",
+    "date": "2026-11-16",
+    "status": "final",
+    "dueDate": null,
+    "overdue": false,
+    "reason": null,
+    "impression": "Partial response: hepatic lesions decreased (segment 2 1.0 cm).",
+    "orderDescription": null,
+    "facility": "Hill Country Demo Imaging",
+    "readingRadiologist": "Dr. Casey Sample, MD"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-007",
+   "resource": {
+    "id": "DEMO-0011-Document-007",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Progress note",
+    "title": "Medical oncology progress note - Restaging - partial response",
+    "date": "2026-11-18",
+    "status": "final",
+    "author": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "text": "LONE STAR BREAST ONCOLOGY - MEDICAL ONCOLOGY PROGRESS NOTE\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14 (47 y)    Payer: Gulf Coast Health GCH-4412907\nDate of service: 2026-11-18    Provider: Dr. Priya Placeholder, MD    Visit: Office visit - Restaging - partial response\n\nDIAGNOSIS: Right breast Invasive ductal carcinoma (C50.811), HR+/HER2-negative, gBRCA2. Current: Stage IV (recurrent; M1 bone, liver).\n\nONCOLOGIC HISTORY:\n  - 2022-03-02: Diagnosed right breast Invasive ductal carcinoma, grade 2, cT3 cN1 cM0 (clinical stage IIIA).\n  - 2022-03-21: Neoadjuvant: ddAC -> paclitaxel (2022-03-21 - 2022-08-08); Residual disease.\n  - 2022-09-06: Right mastectomy + ALND - ypT2 ypN1a.\n  - 2022-10-10: PMRT.\n  - 2022-11-07: Adjuvant: Leuprolide + exemestane (2022-11-07 - 2025-01-20); stopped: Distant recurrence.\n  - 2025-01-20: Distant recurrence: Bone and liver (on adjuvant OFS + exemestane).\n  - 2025-01-29: CT-guided liver biopsy.\n  - 2025-02-24: Metastatic line 1: Fulvestrant + abemaciclib + leuprolide (2025-02-24 - 2026-08-17); Partial response; progression 08/2026; stopped: Progressive disease.\n  - 2026-09-01: Metastatic line 2: Olaparib (+ leuprolide) (2026-09-01 - present); Partial response (11/2026).\n  - 2026-11-03: Transfusion 1 unit PRBC - Hgb 7.8.\n\nBIOMARKERS:\n  - ER: Positive, 85% [positive] - Right breast core biopsy, 2022-03-02\n  - PR: Positive, 50% [positive] - Right breast core biopsy, 2022-03-02\n  - HER2 IHC: 1+ [negative] - Right breast core biopsy, 2022-03-02\n  - Ki-67: 25% [intermediate-high] - Right breast core biopsy, 2022-03-02\n  - ER: Positive, 80% [positive] - Liver core biopsy, 2025-01-29\n  - PR: Positive, 10% [positive] - Liver core biopsy, 2025-01-29\n  - HER2 IHC: 0 [negative] - Liver core biopsy, 2025-01-29\n  - BRCA2 germline: Pathogenic variant c.5946delT (p.Ser1982ArgfsTer22) [pathogenic] - Blood, 2025-02-14\n  - BRCA1 germline: Negative [negative] - Blood, 2025-02-14\n\nINTERVAL HISTORY:\n  47-year-old with gBRCA2-associated HR+/HER2- MBC (bone, liver). Progressed on fulvestrant + abemaciclib + OFS; olaparib since 09/2026 with partial response on 11/16 CT. Anemia requiring transfusion 11/03; olaparib reduced to 250 mg BID.\n\nCURRENT MEDICATIONS:\n  - olaparib 300 mg -> 250 mg PO BID\n  - leuprolide 11.25 mg IM q3 months\n  - ferrous sulfate 325 mg PO daily\n  - denosumab (Xgeva) 120 mg SC q4 weeks\n  - sumatriptan 50 mg PO PRN\n\nALLERGIES: Ibuprofen (Angioedema)\n\nPHYSICAL EXAM: ECOG 1. Pale conjunctivae. HR 96.\n\nLABS (2026-10-28): White blood cell count 3.6 L, Absolute neutrophil count 3.7, Hemoglobin 8.9 L, Platelet count 148 L, Creatinine 0.74, AST 21, ALT 19, Total bilirubin 0.52, Alkaline phosphatase 91, Glucose 96, Albumin 4.3, Calcium 9.1, Potassium 4.0, CA 27-29 64 H\n\nIMAGING (2026-11-16, CT Chest/abdomen/pelvis): Partial response: hepatic lesions decreased (segment 2 1.0 cm).\n\nASSESSMENT:\n  gBRCA2 HR+ MBC responding to olaparib; symptomatic anemia - CBC overdue.\n\nPLAN:\n  1. CBC today; transfuse if Hgb <8 or symptomatic.\n  2. Continue olaparib 250 mg BID + leuprolide.\n  3. Cascade testing letters.\n\nElectronically signed: Dr. Priya Placeholder, MD  2026-11-18"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-006",
+   "resource": {
+    "id": "DEMO-0011-Document-006",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Imaging report",
+    "title": "CT Chest/abdomen/pelvis",
+    "date": "2026-11-16",
+    "status": "final",
+    "author": "Dr. Casey Sample, MD",
+    "facility": "Hill Country Demo Imaging",
+    "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nCT - CHEST/ABDOMEN/PELVIS\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14    Exam date: 2026-11-16\nOrdering: Dr. Priya Placeholder, MD\n\nCLINICAL INDICATION: Breast cancer (C50.811); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Partial response: hepatic lesions decreased (segment 2 1.0 cm).\n\nIMPRESSION:\n  Partial response: hepatic lesions decreased (segment 2 1.0 cm).\n\nElectronically signed: Dr. Casey Sample, MD  2026-11-16"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-005",
+   "resource": {
+    "id": "DEMO-0011-Document-005",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Imaging report",
+    "title": "CT Chest/abdomen/pelvis",
+    "date": "2026-08-10",
+    "status": "final",
+    "author": "Dr. Casey Sample, MD",
+    "facility": "Hill Country Demo Imaging",
+    "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nCT - CHEST/ABDOMEN/PELVIS\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14    Exam date: 2026-08-10\nOrdering: Dr. Priya Placeholder, MD\n\nCLINICAL INDICATION: Breast cancer (C50.811); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Progression in liver (new 1.8 cm segment 2 lesion).\n\nIMPRESSION:\n  Progression in liver (new 1.8 cm segment 2 lesion).\n\nElectronically signed: Dr. Casey Sample, MD  2026-08-10"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-003",
+   "resource": {
+    "id": "DEMO-0011-Document-003",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Germline genetic test report",
+    "title": "Germline genetic test report - Blood",
+    "date": "2025-02-14",
+    "status": "final",
+    "accession": "DS-25-93850",
+    "author": "DemoSeq Genomics (fictional)",
+    "facility": "DemoSeq Genomics (fictional lab)",
+    "text": "DEMOSEQ GENOMICS (FICTIONAL LAB)\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nGERMLINE GENETIC TEST REPORT\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14\nAccession: DS-25-93850    Collected: 2025-02-14    Status: FINAL\nOrdering physician: Dr. Priya Placeholder, MD\n\nSPECIMEN:\n  Blood\n\nDIAGNOSIS / SUMMARY:\n  Germline multigene panel: PATHOGENIC VARIANT DETECTED in BRCA2.\n\nBIOMARKER RESULTS:\n  BRCA2 germline                     Pathogenic variant c.5946delT (p.Ser1982ArgfsTer22)  [pathogenic]  (Germline NGS)\n  BRCA1 germline                     Negative  [negative]  (Germline NGS)\n\nCOMMENT:\n  Family history: mother ovarian cancer age 52 - testing should have been offered at initial diagnosis.\n\nElectronically signed: DemoSeq Laboratory Director (fictional)  2025-02-14"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-002",
+   "resource": {
+    "id": "DEMO-0011-Document-002",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Pathology report",
+    "title": "Pathology report - Liver core biopsy",
+    "date": "2025-01-29",
+    "status": "final",
+    "accession": "SP-25-15422",
+    "author": "Dr. Morgan Testa, MD",
+    "facility": "Synthetic Pathology Associates",
+    "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14\nAccession: SP-25-15422    Collected: 2025-01-29    Status: FINAL\nOrdering physician: Dr. Priya Placeholder, MD\n\nSPECIMEN:\n  Liver core biopsy\n\nDIAGNOSIS / SUMMARY:\n  Metastatic breast carcinoma.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 80%  [positive]  (IHC)\n  PR                                 Positive, 10%  [positive]  (IHC)\n  HER2 IHC                           0  [negative]  (IHC)\n\nHER2 testing performed and interpreted per ASCO/CAP guideline (2023 update). Cold ischemia <1 h; formalin fixation 6-72 h.\n\nElectronically signed: Dr. Morgan Testa, MD  2025-01-29"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-004",
+   "resource": {
+    "id": "DEMO-0011-Document-004",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Imaging report",
+    "title": "PET/CT Skull base to thigh",
+    "date": "2025-01-20",
+    "status": "final",
+    "author": "Dr. Casey Sample, MD",
+    "facility": "Hill Country Demo Imaging",
+    "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPET/CT - SKULL BASE TO THIGH\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14    Exam date: 2025-01-20\nOrdering: Dr. Priya Placeholder, MD\n\nCLINICAL INDICATION: Breast cancer (C50.811); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Hepatic lesions (3) and diffuse osseous metastases.\n\nIMPRESSION:\n  Hepatic lesions (3) and diffuse osseous metastases.\n\nElectronically signed: Dr. Casey Sample, MD  2025-01-20"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-008",
+   "resource": {
+    "id": "DEMO-0011-Document-008",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Consult note",
+    "title": "New patient consultation",
+    "date": "2022-03-11",
+    "status": "final",
+    "author": "Dr. Priya Placeholder, MD",
+    "facility": "Lone Star Breast Oncology",
+    "text": "LONE STAR BREAST ONCOLOGY - NEW PATIENT CONSULTATION\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14 (42 y)\nDate of service: 2022-03-11    Provider: Dr. Priya Placeholder, MD    Referred by: Dr. Pat Primary (PCP, fictional)\n\nREASON FOR CONSULTATION: Newly diagnosed right breast invasive ductal carcinoma.\n\nHPI: 42-year-old premenopausal on OFS woman with a 5.6 cm right breast mass (overlapping sites). Core biopsy 2022-03-02: Invasive ductal carcinoma, grade 2.\nBIOMARKERS AT DIAGNOSIS: ER Positive, 85%; PR Positive, 50%; HER2 IHC 1+; Ki-67 25%\nCLINICAL STAGE: cT3 cN1 cM0 - stage IIIA.\n\nPAST MEDICAL HISTORY: Anemia due to antineoplastic chemotherapy; BRCA2 carrier; Migraine\nFAMILY HISTORY: See genetics documentation.\nSOCIAL: Lives in Central Texas (fictional address). Never smoker. Rare alcohol.\n\nASSESSMENT/PLAN: Discussed diagnosis, staging, biomarker-directed treatment and multidisciplinary plan. Genetic counseling offered. Navigator introduced.\n\nElectronically signed: Dr. Priya Placeholder, MD  2022-03-11"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Document-001",
+   "resource": {
+    "id": "DEMO-0011-Document-001",
+    "pmgType": "Document",
+    "resourceType": "DocumentReference",
+    "type": "Pathology report",
+    "title": "Pathology report - Right breast core biopsy",
+    "date": "2022-03-02",
+    "status": "final",
+    "accession": "SP-22-82534",
+    "author": "Dr. Morgan Testa, MD",
+    "facility": "Synthetic Pathology Associates",
+    "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Susan Placebo    MRN: DEMO-0011    DOB: 1979-05-14\nAccession: SP-22-82534    Collected: 2022-03-02    Status: FINAL\nOrdering physician: Dr. Priya Placeholder, MD\n\nSPECIMEN:\n  Right breast core biopsy\n\nDIAGNOSIS / SUMMARY:\n  IDC grade 2.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 85%  [positive]  (IHC)\n  PR                                 Positive, 50%  [positive]  (IHC)\n  HER2 IHC                           1+  [negative]  (IHC)\n  Ki-67                              25%  [intermediate-high]  (IHC)\n\nHER2 testing performed and interpreted per ASCO/CAP guideline (2023 update). Cold ischemia <1 h; formalin fixation 6-72 h.\n\nElectronically signed: Dr. Morgan Testa, MD  2022-03-02"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Insurance-001",
+   "resource": {
+    "id": "DEMO-0011-Insurance-001",
+    "pmgType": "Insurance",
+    "resourceType": "Coverage",
+    "payer": "Gulf Coast Health",
+    "payerFictional": true,
+    "plan": "Gulf Coast Health Choice PPO (fictional)",
+    "planType": "Commercial PPO",
+    "memberId": "GCH-4412907",
+    "groupNumber": "GCH-77810",
+    "subscriber": "Self",
+    "relationship": "self",
+    "effectiveDate": "2022-01-01",
+    "status": "active",
+    "eligibilityVerification": "Verified 2026-12-10 (demo)",
+    "payerPhone": "(555) 010-0320",
+    "payerFax": "(555) 010-0321",
+    "payerPortal": null,
+    "pharmacyBenefit": "DemoRx PBM (fictional) - BIN 000000 / PCN DEMO",
+    "note": null
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-001",
+   "resource": {
+    "id": "DEMO-0011-Provider-001",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-CRC",
+    "name": "Riley Coordinator, CCRP",
+    "role": "Research Coordinator",
+    "specialty": "Clinical Research",
+    "npi": null,
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-002",
+   "resource": {
+    "id": "DEMO-0011-Provider-002",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-FICTIONAL",
+    "name": "Dr. Sam Fictional, MD",
+    "role": "Breast Surgeon",
+    "specialty": "Surgical Oncology",
+    "npi": "DEMO-NPI-0003",
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-003",
+   "resource": {
+    "id": "DEMO-0011-Provider-003",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-GC",
+    "name": "Avery Geneson, MS, CGC",
+    "role": "Genetic Counselor",
+    "specialty": "Cancer Genetics",
+    "npi": null,
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-004",
+   "resource": {
+    "id": "DEMO-0011-Provider-004",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-MOCK",
+    "name": "Dr. Jordan Mock, MD",
+    "role": "Radiation Oncologist",
+    "specialty": "Radiation Oncology",
+    "npi": "DEMO-NPI-0004",
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-005",
+   "resource": {
+    "id": "DEMO-0011-Provider-005",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-NAV",
+    "name": "Taylor Navigator, RN, OCN",
+    "role": "Nurse Navigator",
+    "specialty": "Oncology Nursing",
+    "npi": null,
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-006",
+   "resource": {
+    "id": "DEMO-0011-Provider-006",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-PA",
+    "name": "Jamie Authson",
+    "role": "Prior Authorization Specialist",
+    "specialty": "Revenue Cycle",
+    "npi": null,
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-007",
+   "resource": {
+    "id": "DEMO-0011-Provider-007",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-PLACEHOLDER",
+    "name": "Dr. Priya Placeholder, MD",
+    "role": "Medical Oncologist",
+    "specialty": "Hematology/Oncology",
+    "npi": "DEMO-NPI-0002",
+    "organization": "Lone Star Breast Oncology"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Provider-008",
+   "resource": {
+    "id": "DEMO-0011-Provider-008",
+    "pmgType": "Provider",
+    "resourceType": "Practitioner",
+    "providerId": "PRV-SAMPLE",
+    "name": "Dr. Casey Sample, MD",
+    "role": "Radiologist",
+    "specialty": "Diagnostic Radiology",
+    "npi": "DEMO-NPI-0005",
+    "organization": "Affiliated (fictional)"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-001",
+   "resource": {
+    "id": "DEMO-0011-Facility-001",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-DEMO-RT",
+    "name": "Lone Star Radiation Oncology (demo)",
+    "type": "Radiation oncology",
+    "address": "100 Example Blvd, Suite 100, Austin, TX 00000 (fictional)",
+    "phone": "(555) 010-0140"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-002",
+   "resource": {
+    "id": "DEMO-0011-Facility-002",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-DEMOSEQ",
+    "name": "DemoSeq Genomics (fictional lab)",
+    "type": "Reference genomics laboratory",
+    "address": "1 Sequence Ct, Nowhere, CA 00000 (fictional)",
+    "phone": "(555) 010-0180"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-003",
+   "resource": {
+    "id": "DEMO-0011-Facility-003",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-HILL-IMAGING",
+    "name": "Hill Country Demo Imaging",
+    "type": "Imaging center",
+    "address": "42 Placeholder Pkwy, Austin, TX 00000 (fictional)",
+    "phone": "(555) 010-0150"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-004",
+   "resource": {
+    "id": "DEMO-0011-Facility-004",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-LSBO-CENTRAL",
+    "name": "Lone Star Breast Oncology",
+    "type": "Outpatient oncology clinic",
+    "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+    "phone": "(555) 010-0199"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-005",
+   "resource": {
+    "id": "DEMO-0011-Facility-005",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-LSBO-INFUSION",
+    "name": "Lone Star Breast Oncology Infusion Center",
+    "type": "Infusion center",
+    "address": "100 Example Blvd, Suite 250, Austin, TX 00000 (fictional)",
+    "phone": "(555) 010-0197"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-006",
+   "resource": {
+    "id": "DEMO-0011-Facility-006",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-PECAN-HOSP",
+    "name": "Pecan Valley Demo Hospital",
+    "type": "Hospital",
+    "address": "9 Sample Medical Dr, Round Rock, TX 00000 (fictional)",
+    "phone": "(555) 010-0160"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-Facility-007",
+   "resource": {
+    "id": "DEMO-0011-Facility-007",
+    "pmgType": "Facility",
+    "resourceType": "Location",
+    "facilityId": "FAC-SYNTH-PATH",
+    "name": "Synthetic Pathology Associates",
+    "type": "Pathology laboratory",
+    "address": "7 Test Tube Way, Austin, TX 00000 (fictional)",
+    "phone": "(555) 010-0170"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-PriorAuth-001",
+   "resource": {
+    "id": "DEMO-0011-PriorAuth-001",
+    "pmgType": "PriorAuth",
+    "resourceType": "Claim",
+    "use": "preauthorization",
+    "reference": "GCH-PA-80455",
+    "payer": "Gulf Coast Health",
+    "memberId": "GCH-4412907",
+    "plan": "Gulf Coast Health Choice PPO (fictional)",
+    "drug": "olaparib (Lynparza)",
+    "status": "Approved",
+    "createdDate": "2026-08-20",
+    "lineOfTherapy": "Second-line metastatic",
+    "icd10Submitted": "C50.811",
+    "authorizationNumber": "GCH-AUTH-80455",
+    "validityPeriod": "2026-08-25 to 2027-02-24",
+    "denialReason": null,
+    "appealDeadline": null,
+    "peerToPeerDeadline": null,
+    "payerPolicy": null,
+    "payerPortal": null,
+    "notes": "gBRCA2 HER2-negative MBC.",
+    "history": [
+     {
+      "date": "2026-08-20",
+      "event": "Submitted"
+     },
+     {
+      "date": "2026-08-25",
+      "event": "Approved"
+     }
+    ],
+    "requestedDrug": "DEMO-0011-RequestedDrug-001",
+    "specialist": "Jamie Authson"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-RequestedDrug-001",
+   "resource": {
+    "id": "DEMO-0011-RequestedDrug-001",
+    "pmgType": "RequestedDrug",
+    "resourceType": "MedicationRequest",
+    "medication": "olaparib",
+    "label": "olaparib (Lynparza)",
+    "code": {
+     "system": "NDC/oral",
+     "code": "oral"
+    },
+    "dose": "300 mg -> 250 mg",
+    "route": "PO",
+    "frequency": "BID",
+    "plannedStart": "2026-09-01",
+    "duration": "12 months",
+    "siteOfCare": "Specialty pharmacy (DemoRx, fictional)",
+    "diagnosis": "C50.811",
+    "lineOfTherapy": "Second-line metastatic",
+    "prescriber": "Dr. Priya Placeholder, MD",
+    "prescriberNpi": "DEMO-NPI-0002"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-NavigatorTask-001",
+   "resource": {
+    "id": "DEMO-0011-NavigatorTask-001",
+    "pmgType": "NavigatorTask",
+    "resourceType": "Task",
+    "title": "Monthly CBC on olaparib - overdue (last 10/28)",
+    "category": "Lab/monitoring",
+    "dueDate": "2026-11-25",
+    "createdDate": "2026-10-28",
+    "status": "open",
+    "overdue": true,
+    "daysOverdue": 15,
+    "priority": "high",
+    "owner": "Taylor Navigator, RN, OCN",
+    "ownerRole": "Nurse Navigator",
+    "detail": "Hgb 8.9 last check, transfused 11/03.",
+    "patient": "Susan Placebo",
+    "mrn": "DEMO-0011"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-NavigatorTask-002",
+   "resource": {
+    "id": "DEMO-0011-NavigatorTask-002",
+    "pmgType": "NavigatorTask",
+    "resourceType": "Task",
+    "title": "Cascade testing letter for sister and daughter (BRCA2)",
+    "category": "Genetics",
+    "dueDate": "2026-10-15",
+    "createdDate": "2026-09-01",
+    "status": "open",
+    "overdue": true,
+    "daysOverdue": 56,
+    "priority": "normal",
+    "owner": "Avery Geneson, MS, CGC",
+    "ownerRole": "Genetic Counselor",
+    "detail": "",
+    "patient": "Susan Placebo",
+    "mrn": "DEMO-0011"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-NavigatorTask-003",
+   "resource": {
+    "id": "DEMO-0011-NavigatorTask-003",
+    "pmgType": "NavigatorTask",
+    "resourceType": "Task",
+    "title": "Leuprolide due (q3 months)",
+    "category": "Scheduling",
+    "dueDate": "2026-12-07",
+    "createdDate": "2026-09-07",
+    "status": "open",
+    "overdue": true,
+    "daysOverdue": 3,
+    "priority": "normal",
+    "owner": "Taylor Navigator, RN, OCN",
+    "ownerRole": "Nurse Navigator",
+    "detail": "Last given 09/07.",
+    "patient": "Susan Placebo",
+    "mrn": "DEMO-0011"
+   }
+  },
+  {
+   "fullUrl": "urn:demo:DEMO-0011-InboxItem-001",
+   "resource": {
+    "id": "DEMO-0011-InboxItem-001",
+    "pmgType": "InboxItem",
+    "resourceType": "Communication",
+    "date": "2026-12-05",
+    "type": "Patient message",
+    "from": "Susan Placebo (portal)",
+    "subject": "Short of breath on stairs",
+    "body": "Getting winded on stairs again like before the transfusion. Do I need labs?",
+    "status": "unread",
+    "priority": "high",
+    "assignedTo": "Taylor Navigator, RN, OCN",
+    "patient": "Susan Placebo",
+    "mrn": "DEMO-0011"
+   }
+  }
+ ]
+}

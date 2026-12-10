@@ -1,0 +1,2931 @@
+{
+ "resourceType": "PatientRecord",
+ "schema": "pmg-like-v1",
+ "synthetic": true,
+ "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+ "generated": "2026-12-10",
+ "mrn": "DEMO-0012",
+ "summary": {
+  "mrn": "DEMO-0012",
+  "name": "Karen Dummy",
+  "dob": "1968-10-23",
+  "age": 58,
+  "sex": "F",
+  "subtype": "HR+/HER2-negative (early, high-risk)",
+  "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+  "stage": "Stage IIIA (pT2 pN2a M0) - NED",
+  "currentTherapy": "Letrozole + abemaciclib x 2 years (monarchE) [active]",
+  "oncologist": "Dr. Alex Demo, MD",
+  "payer": "Prairie Mutual Insurance",
+  "plan": "Prairie Mutual Choice HMO (fictional)",
+  "memberId": "PMI-7731034",
+  "bluebonnetPortalMember": false,
+  "priorAuths": [
+   {
+    "ref": "PMI-PA-61877",
+    "drug": "abemaciclib (Verzenio)",
+    "status": "Reauthorization due"
+   }
+  ],
+  "openTasks": 3,
+  "overdueTasks": 3,
+  "unreadInbox": 1,
+  "scenario": "High-risk early HR+/HER2- stage IIIA (pN2a) on adjuvant abemaciclib + letrozole (monarchE) with diarrhea/dose reduction; 6-month reauthorization overdue; DEXA overdue.",
+  "useCases": [
+   "Nurse navigator: PA reauthorization + overdue DEXA + LFTs"
+  ],
+  "dataQualityFlags": [
+   "Prairie Mutual abemaciclib reauthorization was due 11/20 - not submitted; refill may be blocked.",
+   "Baseline DEXA never done."
+  ],
+  "ecog": 0,
+  "lastVisit": "2026-11-09"
+ },
+ "Patient": {
+  "id": "DEMO-0012-Patient",
+  "pmgType": "Patient",
+  "resourceType": "Patient",
+  "synthetic": true,
+  "disclaimer": "SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI.",
+  "identifier": [
+   {
+    "system": "urn:demo:lone-star-breast-oncology:mrn",
+    "value": "DEMO-0012"
+   }
+  ],
+  "mrn": "DEMO-0012",
+  "name": {
+   "given": [
+    "Karen"
+   ],
+   "family": "Dummy",
+   "text": "Karen Dummy"
+  },
+  "gender": "female",
+  "birthDate": "1968-10-23",
+  "age": 58,
+  "address": "19 Facsimile Pl, Hutto, TX 00000 (fictional)",
+  "telecom": [
+   {
+    "system": "phone",
+    "value": "(512) 555-0112",
+    "use": "mobile"
+   },
+   {
+    "system": "email",
+    "value": "karen.dummy@example.com"
+   }
+  ],
+  "preferredLanguage": "English",
+  "menopausalStatus": "postmenopausal",
+  "ecog": 0,
+  "primaryOncologist": "Dr. Alex Demo, MD",
+  "nurseNavigator": "Taylor Navigator, RN, OCN",
+  "clinic": "Lone Star Breast Oncology",
+  "emergencyContact": {
+   "name": "Family contact (fictional)",
+   "phone": "(512) 555-0112"
+  },
+  "heightCm": 164,
+  "weightKg": 77.0,
+  "bsaM2": 1.87
+ },
+ "ConditionState": [
+  {
+   "id": "DEMO-0012-ConditionState-001",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.411",
+    "display": "Breast cancer, right (upper-outer quadrant)"
+   },
+   "category": "oncology-primary",
+   "onsetDate": "2025-12-01",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0012-ConditionState-002",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "Z17.0",
+    "display": "Estrogen receptor positive status"
+   },
+   "category": "oncology-status",
+   "onsetDate": "2025-12-01",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0012-ConditionState-003",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "I10",
+    "display": "Hypertension"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2015-01-01",
+   "clinicalStatus": "active"
+  },
+  {
+   "id": "DEMO-0012-ConditionState-004",
+   "pmgType": "ConditionState",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "K52.1",
+    "display": "Diarrhea due to abemaciclib"
+   },
+   "category": "comorbidity",
+   "onsetDate": "2026-07-20",
+   "clinicalStatus": "active"
+  }
+ ],
+ "CancerOccurrence": [
+  {
+   "id": "DEMO-0012-CancerOccurrence-001",
+   "pmgType": "CancerOccurrence",
+   "resourceType": "Condition",
+   "code": {
+    "system": "ICD-10-CM",
+    "code": "C50.411",
+    "display": "Malignant neoplasm of upper-outer quadrant of right female breast"
+   },
+   "bodySite": "Right breast, upper-outer quadrant",
+   "laterality": "right",
+   "histology": "Invasive ductal carcinoma",
+   "diagnosisDate": "2025-12-01",
+   "tumorSizeCm": 3.8,
+   "clinicalStatus": "remission/NED (on adjuvant therapy or surveillance)",
+   "subtype": "HR+/HER2-negative (early, high-risk)",
+   "currentStage": "Stage IIIA (pT2 pN2a M0) - NED",
+   "recurrence": null
+  }
+ ],
+ "Stage": [
+  {
+   "id": "DEMO-0012-Stage-001",
+   "pmgType": "Stage",
+   "resourceType": "Observation",
+   "type": "clinical",
+   "system": "AJCC 8th edition (anatomic)",
+   "tnm": "cT2 cN1 cM0",
+   "stageGroup": "IIB",
+   "date": "2025-12-01"
+  },
+  {
+   "id": "DEMO-0012-Stage-002",
+   "pmgType": "Stage",
+   "resourceType": "Observation",
+   "type": "pathologic",
+   "system": "AJCC 8th edition (anatomic)",
+   "tnm": "pT2 (3.8 cm) pN2a (5/15) cM0",
+   "stageGroup": "IIIA",
+   "date": "2025-12-01"
+  }
+ ],
+ "Grade": [
+  {
+   "id": "DEMO-0012-Grade-001",
+   "pmgType": "Grade",
+   "resourceType": "Observation",
+   "system": "Nottingham (modified Scarff-Bloom-Richardson)",
+   "value": 2,
+   "display": "Grade 2",
+   "date": "2025-12-01"
+  }
+ ],
+ "Biomarker": [
+  {
+   "id": "DEMO-0012-Biomarker-001",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "ER",
+   "value": "Positive, 98%",
+   "interpretation": "positive",
+   "method": "IHC",
+   "specimen": "Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "sourceDocument": "DEMO-0012-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0012-Biomarker-002",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "PR",
+   "value": "Positive, 80%",
+   "interpretation": "positive",
+   "method": "IHC",
+   "specimen": "Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "sourceDocument": "DEMO-0012-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0012-Biomarker-003",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "HER2 IHC",
+   "value": "2+",
+   "interpretation": "equivocal",
+   "method": "IHC",
+   "specimen": "Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "sourceDocument": "DEMO-0012-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0012-Biomarker-004",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "HER2 ISH",
+   "value": "Not amplified (ratio 1.1)",
+   "interpretation": "negative",
+   "method": "ISH",
+   "specimen": "Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "sourceDocument": "DEMO-0012-Document-001",
+   "category": "IHC/ISH"
+  },
+  {
+   "id": "DEMO-0012-Biomarker-005",
+   "pmgType": "Biomarker",
+   "resourceType": "Observation",
+   "name": "Ki-67",
+   "value": "18%",
+   "interpretation": "intermediate",
+   "method": "IHC",
+   "specimen": "Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "sourceDocument": "DEMO-0012-Document-001",
+   "category": "IHC/ISH"
+  }
+ ],
+ "Metastasis": [],
+ "MedicationState": [
+  {
+   "id": "DEMO-0012-MedicationState-001",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "docetaxel",
+   "brand": "docetaxel",
+   "code": {
+    "system": "HCPCS",
+    "code": "J9171"
+   },
+   "dose": "75 mg/m2",
+   "route": "IV",
+   "schedule": "q21d x6",
+   "category": "antineoplastic",
+   "startDate": "2026-02-02",
+   "endDate": "2026-05-18",
+   "status": "completed",
+   "regimen": "TC (docetaxel + cyclophosphamide) x6",
+   "setting": "adjuvant",
+   "lineOfTherapy": null
+  },
+  {
+   "id": "DEMO-0012-MedicationState-002",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "cyclophosphamide",
+   "brand": "cyclophosphamide",
+   "code": {
+    "system": "HCPCS",
+    "code": "J9070"
+   },
+   "dose": "600 mg/m2",
+   "route": "IV",
+   "schedule": "q21d x6",
+   "category": "antineoplastic",
+   "startDate": "2026-02-02",
+   "endDate": "2026-05-18",
+   "status": "completed",
+   "regimen": "TC (docetaxel + cyclophosphamide) x6",
+   "setting": "adjuvant",
+   "lineOfTherapy": null
+  },
+  {
+   "id": "DEMO-0012-MedicationState-003",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "letrozole",
+   "brand": "Femara",
+   "code": {
+    "system": "route",
+    "code": "oral"
+   },
+   "dose": "2.5 mg",
+   "route": "PO",
+   "schedule": "daily",
+   "category": "antineoplastic",
+   "startDate": "2026-07-13",
+   "endDate": null,
+   "status": "active",
+   "regimen": "Letrozole + abemaciclib x 2 years (monarchE)",
+   "setting": "adjuvant",
+   "lineOfTherapy": null
+  },
+  {
+   "id": "DEMO-0012-MedicationState-004",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "abemaciclib",
+   "brand": "Verzenio",
+   "code": {
+    "system": "route",
+    "code": "oral"
+   },
+   "dose": "150 mg -> 100 mg (08/2026)",
+   "route": "PO",
+   "schedule": "BID",
+   "category": "antineoplastic",
+   "startDate": "2026-07-13",
+   "endDate": null,
+   "status": "active",
+   "regimen": "Letrozole + abemaciclib x 2 years (monarchE)",
+   "setting": "adjuvant",
+   "lineOfTherapy": null
+  },
+  {
+   "id": "DEMO-0012-MedicationState-005",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "loperamide",
+   "dose": "2 mg PO after each loose stool (max 16 mg/day)",
+   "category": "supportive/other",
+   "startDate": "2026-07-13",
+   "endDate": null,
+   "status": "active"
+  },
+  {
+   "id": "DEMO-0012-MedicationState-006",
+   "pmgType": "MedicationState",
+   "resourceType": "MedicationStatement",
+   "medication": "hydrochlorothiazide",
+   "dose": "12.5 mg PO daily",
+   "category": "supportive/other",
+   "startDate": "2015-01-01",
+   "endDate": null,
+   "status": "active"
+  }
+ ],
+ "TreatmentPlan": [
+  {
+   "id": "DEMO-0012-TreatmentPlan-001",
+   "pmgType": "TreatmentPlan",
+   "resourceType": "CarePlan",
+   "setting": "adjuvant",
+   "lineOfTherapy": null,
+   "regimen": "TC (docetaxel + cyclophosphamide) x6",
+   "intent": "curative",
+   "startDate": "2026-02-02",
+   "endDate": "2026-05-18",
+   "status": "completed",
+   "bestResponse": "Completed",
+   "reasonStopped": null,
+   "prescriber": "Dr. Alex Demo, MD"
+  },
+  {
+   "id": "DEMO-0012-TreatmentPlan-002",
+   "pmgType": "TreatmentPlan",
+   "resourceType": "CarePlan",
+   "setting": "adjuvant",
+   "lineOfTherapy": null,
+   "regimen": "Letrozole + abemaciclib x 2 years (monarchE)",
+   "intent": "curative",
+   "startDate": "2026-07-13",
+   "endDate": null,
+   "status": "active",
+   "bestResponse": null,
+   "reasonStopped": null,
+   "prescriber": "Dr. Alex Demo, MD"
+  }
+ ],
+ "Laboratory": [
+  {
+   "id": "DEMO-0012-Laboratory-053",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 6.5,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-054",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 1.8,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-055",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 12.1,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-056",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 245,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-057",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 1.2,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "H",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-058",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 23,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-059",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 35,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-060",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.5,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-061",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 90,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-062",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 94,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-063",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.4,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-064",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.2,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-065",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.2,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-11-09",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-040",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 5.9,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-041",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 1.9,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-042",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 12.4,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-043",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 245,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-044",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 1.1,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-045",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 22,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-046",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 39,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-047",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.52,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-048",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 90,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-049",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 98,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-050",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.3,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-051",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 10.1,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-052",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.1,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-10-12",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-027",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 6.2,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-028",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 1.7,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-029",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 13.8,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-030",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 248,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-031",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 1.2,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "H",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-032",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 21,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-033",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 48,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-034",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.5,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-035",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 88,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-036",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 90,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-037",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 3.8,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-038",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 8.8,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-039",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 3.8,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-09-14",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-014",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 6.5,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-015",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 1.6,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-016",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 13.8,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-017",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 249,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-018",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 1.1,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-019",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 23,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-020",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 61,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "H",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-021",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.52,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-022",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 81,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-023",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 86,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-024",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 4.4,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-025",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.9,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-026",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 3.8,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-08-17",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-001",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "White blood cell count",
+   "code": {
+    "system": "LOINC",
+    "code": "6690-2"
+   },
+   "value": 6.2,
+   "unit": "K/uL",
+   "referenceRange": "4.0-11.0",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-002",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Absolute neutrophil count",
+   "code": {
+    "system": "LOINC",
+    "code": "751-8"
+   },
+   "value": 2.8,
+   "unit": "K/uL",
+   "referenceRange": "1.5-7.5",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-003",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Hemoglobin",
+   "code": {
+    "system": "LOINC",
+    "code": "718-7"
+   },
+   "value": 13.5,
+   "unit": "g/dL",
+   "referenceRange": "12.0-15.5",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-004",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Platelet count",
+   "code": {
+    "system": "LOINC",
+    "code": "777-3"
+   },
+   "value": 229,
+   "unit": "K/uL",
+   "referenceRange": "150-400",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CBC w/ diff",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-005",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Creatinine",
+   "code": {
+    "system": "LOINC",
+    "code": "2160-0"
+   },
+   "value": 0.9,
+   "unit": "mg/dL",
+   "referenceRange": "0.5-1.1",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-006",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "AST",
+   "code": {
+    "system": "LOINC",
+    "code": "1920-8"
+   },
+   "value": 22,
+   "unit": "U/L",
+   "referenceRange": "10-40",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-007",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "ALT",
+   "code": {
+    "system": "LOINC",
+    "code": "1742-6"
+   },
+   "value": 24,
+   "unit": "U/L",
+   "referenceRange": "7-56",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-008",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Total bilirubin",
+   "code": {
+    "system": "LOINC",
+    "code": "1975-2"
+   },
+   "value": 0.48,
+   "unit": "mg/dL",
+   "referenceRange": "0.1-1.2",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-009",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Alkaline phosphatase",
+   "code": {
+    "system": "LOINC",
+    "code": "6768-6"
+   },
+   "value": 82,
+   "unit": "U/L",
+   "referenceRange": "44-147",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-010",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Glucose",
+   "code": {
+    "system": "LOINC",
+    "code": "2345-7"
+   },
+   "value": 89,
+   "unit": "mg/dL",
+   "referenceRange": "70-99",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-011",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Albumin",
+   "code": {
+    "system": "LOINC",
+    "code": "1751-7"
+   },
+   "value": 3.8,
+   "unit": "g/dL",
+   "referenceRange": "3.5-5.0",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-012",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Calcium",
+   "code": {
+    "system": "LOINC",
+    "code": "17861-6"
+   },
+   "value": 9.8,
+   "unit": "mg/dL",
+   "referenceRange": "8.6-10.3",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  },
+  {
+   "id": "DEMO-0012-Laboratory-013",
+   "pmgType": "Laboratory",
+   "resourceType": "Observation",
+   "test": "Potassium",
+   "code": {
+    "system": "LOINC",
+    "code": "2823-3"
+   },
+   "value": 4.1,
+   "unit": "mmol/L",
+   "referenceRange": "3.5-5.1",
+   "flag": "",
+   "date": "2026-07-20",
+   "panel": "CMP",
+   "status": "final"
+  }
+ ],
+ "Vitals": [
+  {
+   "id": "DEMO-0012-Vitals-007",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-11-09",
+   "encounter": "DEMO-0012-Encounter-007",
+   "bpSystolic": 132,
+   "bpDiastolic": 80,
+   "heartRate": 77,
+   "temperatureC": 37.1,
+   "respiratoryRate": 18,
+   "spo2": 97,
+   "weightKg": 77.0,
+   "heightCm": 164,
+   "bmi": 28.6,
+   "painScore": 0,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-006",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-10-12",
+   "encounter": "DEMO-0012-Encounter-006",
+   "bpSystolic": 115,
+   "bpDiastolic": 80,
+   "heartRate": 76,
+   "temperatureC": 36.5,
+   "respiratoryRate": 15,
+   "spo2": 95,
+   "weightKg": 76.1,
+   "heightCm": 164,
+   "bmi": 28.3,
+   "painScore": 0,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-005",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-09-14",
+   "encounter": "DEMO-0012-Encounter-005",
+   "bpSystolic": 124,
+   "bpDiastolic": 80,
+   "heartRate": 75,
+   "temperatureC": 36.8,
+   "respiratoryRate": 16,
+   "spo2": 98,
+   "weightKg": 77.4,
+   "heightCm": 164,
+   "bmi": 28.8,
+   "painScore": 2,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-004",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-08-17",
+   "encounter": "DEMO-0012-Encounter-004",
+   "bpSystolic": 113,
+   "bpDiastolic": 83,
+   "heartRate": 77,
+   "temperatureC": 36.5,
+   "respiratoryRate": 16,
+   "spo2": 97,
+   "weightKg": 76.7,
+   "heightCm": 164,
+   "bmi": 28.5,
+   "painScore": 0,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-003",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-08-10",
+   "encounter": "DEMO-0012-Encounter-003",
+   "bpSystolic": 119,
+   "bpDiastolic": 78,
+   "heartRate": 90,
+   "temperatureC": 37.1,
+   "respiratoryRate": 18,
+   "spo2": 99,
+   "weightKg": 78.0,
+   "heightCm": 164,
+   "bmi": 29.0,
+   "painScore": 0,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-002",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2026-07-20",
+   "encounter": "DEMO-0012-Encounter-002",
+   "bpSystolic": 136,
+   "bpDiastolic": 72,
+   "heartRate": 83,
+   "temperatureC": 37.0,
+   "respiratoryRate": 15,
+   "spo2": 97,
+   "weightKg": 76.4,
+   "heightCm": 164,
+   "bmi": 28.4,
+   "painScore": 0,
+   "ecog": 0
+  },
+  {
+   "id": "DEMO-0012-Vitals-001",
+   "pmgType": "Vitals",
+   "resourceType": "Observation",
+   "date": "2025-12-10",
+   "encounter": "DEMO-0012-Encounter-001",
+   "bpSystolic": 137,
+   "bpDiastolic": 77,
+   "heartRate": 67,
+   "temperatureC": 36.5,
+   "respiratoryRate": 18,
+   "spo2": 95,
+   "weightKg": 76.3,
+   "heightCm": 164,
+   "bmi": 28.4,
+   "painScore": 1,
+   "ecog": 0
+  }
+ ],
+ "Procedure": [
+  {
+   "id": "DEMO-0012-Procedure-001",
+   "pmgType": "Procedure",
+   "resourceType": "Procedure",
+   "name": "Right mastectomy + ALND",
+   "code": {
+    "system": "CPT",
+    "code": "19303/38745"
+   },
+   "date": "2026-01-06",
+   "status": "completed",
+   "detail": "5/15 LN+",
+   "performer": "Dr. Sam Fictional, MD",
+   "facility": "Pecan Valley Demo Hospital"
+  },
+  {
+   "id": "DEMO-0012-Procedure-002",
+   "pmgType": "Procedure",
+   "resourceType": "Procedure",
+   "name": "PMRT 50 Gy/25 fx",
+   "code": {
+    "system": "CPT",
+    "code": "77412"
+   },
+   "date": "2026-06-01",
+   "status": "completed",
+   "detail": "Completed 2026-07-06",
+   "performer": "Dr. Jordan Mock, MD",
+   "facility": "Lone Star Radiation Oncology (demo)"
+  }
+ ],
+ "Allergies": [
+  {
+   "id": "DEMO-0012-Allergies-001",
+   "pmgType": "Allergies",
+   "resourceType": "AllergyIntolerance",
+   "substance": "No known drug allergies",
+   "reaction": null,
+   "severity": null,
+   "status": "active",
+   "verification": "confirmed"
+  }
+ ],
+ "Encounter": [
+  {
+   "id": "DEMO-0012-Encounter-007",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Office visit",
+   "date": "2026-11-09",
+   "reason": "Adjuvant abemaciclib month 4",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-006",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-10-12",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-005",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-09-14",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-004",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-08-17",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-003",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Office visit",
+   "date": "2026-08-10",
+   "reason": "Grade 2 diarrhea - abemaciclib reduced to 100 mg BID",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-002",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "Lab/clinic visit",
+   "date": "2026-07-20",
+   "reason": "Follow-up labs",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  },
+  {
+   "id": "DEMO-0012-Encounter-001",
+   "pmgType": "Encounter",
+   "resourceType": "Encounter",
+   "type": "New patient consult",
+   "date": "2025-12-10",
+   "reason": "New diagnosis of breast cancer",
+   "provider": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "status": "finished"
+  }
+ ],
+ "ImagingStudy": [
+  {
+   "id": "DEMO-0012-ImagingStudy-001",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "CT",
+   "region": "Chest/abdomen/pelvis",
+   "date": "2025-12-10",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "No distant metastases.",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "DEMO-0012-ImagingStudy-002",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "NM bone scan",
+   "region": "Whole body",
+   "date": "2025-12-10",
+   "status": "final",
+   "dueDate": null,
+   "overdue": false,
+   "reason": null,
+   "impression": "Negative.",
+   "orderDescription": null,
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": "Dr. Casey Sample, MD"
+  },
+  {
+   "id": "DEMO-0012-ImagingStudy-003",
+   "pmgType": "ImagingStudy",
+   "resourceType": "ImagingStudy",
+   "modality": "DEXA",
+   "region": "Hip/spine",
+   "date": null,
+   "status": "ordered",
+   "dueDate": "2026-08-15",
+   "overdue": true,
+   "reason": "Baseline DEXA - never scheduled",
+   "impression": null,
+   "orderDescription": "Baseline bone density on AI",
+   "facility": "Hill Country Demo Imaging",
+   "readingRadiologist": null
+  }
+ ],
+ "Document": [
+  {
+   "id": "DEMO-0012-Document-005",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Progress note",
+   "title": "Medical oncology progress note - Adjuvant abemaciclib month 4",
+   "date": "2026-11-09",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - MEDICAL ONCOLOGY PROGRESS NOTE\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23 (58 y)    Payer: Prairie Mutual Insurance PMI-7731034\nDate of service: 2026-11-09    Provider: Dr. Alex Demo, MD    Visit: Office visit - Adjuvant abemaciclib month 4\n\nDIAGNOSIS: Right breast Invasive ductal carcinoma (C50.411), HR+/HER2-negative (early, high-risk). Current: Stage IIIA (pT2 pN2a M0) - NED.\n\nONCOLOGIC HISTORY:\n  - 2025-12-01: Diagnosed right breast Invasive ductal carcinoma, grade 2, cT2 cN1 cM0 (clinical stage IIB).\n  - 2026-01-06: Right mastectomy + ALND - 5/15 LN+.\n  - 2026-02-02: Adjuvant: TC (docetaxel + cyclophosphamide) x6 (2026-02-02 - 2026-05-18); Completed.\n  - 2026-06-01: PMRT 50 Gy/25 fx - Completed 2026-07-06.\n  - 2026-07-13: Adjuvant: Letrozole + abemaciclib x 2 years (monarchE) (2026-07-13 - present).\n\nBIOMARKERS:\n  - ER: Positive, 98% [positive] - Right breast core biopsy, 2025-12-01\n  - PR: Positive, 80% [positive] - Right breast core biopsy, 2025-12-01\n  - HER2 IHC: 2+ [equivocal] - Right breast core biopsy, 2025-12-01\n  - HER2 ISH: Not amplified (ratio 1.1) [negative] - Right breast core biopsy, 2025-12-01\n  - Ki-67: 18% [intermediate] - Right breast core biopsy, 2025-12-01\n\nINTERVAL HISTORY:\n  58-year-old with stage IIIA HR+/HER2- right breast cancer (pN2a) post mastectomy, TC x6, PMRT; on letrozole + abemaciclib since 07/2026 (reduced to 100 mg BID for grade 2 diarrhea). Diarrhea now grade 1.\n\nCURRENT MEDICATIONS:\n  - letrozole 2.5 mg PO daily\n  - abemaciclib 150 mg -> 100 mg (08/2026) PO BID\n  - loperamide 2 mg PO after each loose stool (max 16 mg/day)\n  - hydrochlorothiazide 12.5 mg PO daily\n\nALLERGIES: No known drug allergies\n\nPHYSICAL EXAM: ECOG 0. Well. Healed chest wall. No lymphedema.\n\nLABS (2026-11-09): White blood cell count 6.5, Absolute neutrophil count 1.8, Hemoglobin 12.1, Platelet count 245, Creatinine 1.2 H, AST 23, ALT 35, Total bilirubin 0.5, Alkaline phosphatase 90, Glucose 94, Albumin 4.4, Calcium 9.2, Potassium 4.2\n\nIMAGING (2025-12-10, CT Chest/abdomen/pelvis): No distant metastases.\n\nASSESSMENT:\n  High-risk early HR+ breast cancer on adjuvant abemaciclib + letrozole, tolerating reduced dose. Reauthorization lapsed.\n\nPLAN:\n  1. Reauthorize abemaciclib urgently.\n  2. Labs monthly.\n  3. Baseline DEXA.\n\nElectronically signed: Dr. Alex Demo, MD  2026-11-09"
+  },
+  {
+   "id": "DEMO-0012-Document-002",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Pathology report",
+   "title": "Pathology report - Right mastectomy + ALND",
+   "date": "2026-01-06",
+   "status": "final",
+   "accession": "SP-26-59930",
+   "author": "Dr. Morgan Testa, MD",
+   "facility": "Synthetic Pathology Associates",
+   "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23\nAccession: SP-26-59930    Collected: 2026-01-06    Status: FINAL\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Right mastectomy + ALND\n\nDIAGNOSIS / SUMMARY:\n  IDC 3.8 cm, grade 2; 5/15 nodes positive (ENE present, 1 mm).\n\nCOMMENT:\n  pT2 pN2a.\n\nElectronically signed: Dr. Morgan Testa, MD  2026-01-06"
+  },
+  {
+   "id": "DEMO-0012-Document-003",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "CT Chest/abdomen/pelvis",
+   "date": "2025-12-10",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nCT - CHEST/ABDOMEN/PELVIS\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23    Exam date: 2025-12-10\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.411); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  No distant metastases.\n\nIMPRESSION:\n  No distant metastases.\n\nElectronically signed: Dr. Casey Sample, MD  2025-12-10"
+  },
+  {
+   "id": "DEMO-0012-Document-004",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Imaging report",
+   "title": "NM bone scan Whole body",
+   "date": "2025-12-10",
+   "status": "final",
+   "author": "Dr. Casey Sample, MD",
+   "facility": "Hill Country Demo Imaging",
+   "text": "HILL COUNTRY DEMO IMAGING\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nNM BONE SCAN - WHOLE BODY\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23    Exam date: 2025-12-10\nOrdering: Dr. Alex Demo, MD\n\nCLINICAL INDICATION: Breast cancer (C50.411); restaging.\nCOMPARISON: Prior studies in PACS when available.\n\nFINDINGS:\n  Negative.\n\nIMPRESSION:\n  Negative.\n\nElectronically signed: Dr. Casey Sample, MD  2025-12-10"
+  },
+  {
+   "id": "DEMO-0012-Document-006",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Consult note",
+   "title": "New patient consultation",
+   "date": "2025-12-10",
+   "status": "final",
+   "author": "Dr. Alex Demo, MD",
+   "facility": "Lone Star Breast Oncology",
+   "text": "LONE STAR BREAST ONCOLOGY - NEW PATIENT CONSULTATION\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23 (57 y)\nDate of service: 2025-12-10    Provider: Dr. Alex Demo, MD    Referred by: Dr. Pat Primary (PCP, fictional)\n\nREASON FOR CONSULTATION: Newly diagnosed right breast invasive ductal carcinoma.\n\nHPI: 57-year-old postmenopausal woman with a 3.8 cm right breast mass (upper-outer quadrant). Core biopsy 2025-12-01: Invasive ductal carcinoma, grade 2.\nBIOMARKERS AT DIAGNOSIS: ER Positive, 98%; PR Positive, 80%; HER2 IHC 2+; HER2 ISH Not amplified (ratio 1.1); Ki-67 18%\nCLINICAL STAGE: cT2 cN1 cM0 - stage IIB.\n\nPAST MEDICAL HISTORY: Hypertension; Diarrhea due to abemaciclib\nFAMILY HISTORY: See genetics documentation.\nSOCIAL: Lives in Central Texas (fictional address). Never smoker. Rare alcohol.\n\nASSESSMENT/PLAN: Discussed diagnosis, staging, biomarker-directed treatment and multidisciplinary plan. Genetic counseling offered. Navigator introduced.\n\nElectronically signed: Dr. Alex Demo, MD  2025-12-10"
+  },
+  {
+   "id": "DEMO-0012-Document-001",
+   "pmgType": "Document",
+   "resourceType": "DocumentReference",
+   "type": "Pathology report",
+   "title": "Pathology report - Right breast core biopsy",
+   "date": "2025-12-01",
+   "status": "final",
+   "accession": "SP-25-17257",
+   "author": "Dr. Morgan Testa, MD",
+   "facility": "Synthetic Pathology Associates",
+   "text": "SYNTHETIC PATHOLOGY ASSOCIATES\n*** SYNTHETIC DEMO DATA - fictional patient created for the SABCS 2026 demo. Not a real person. No PHI. ***\n\nPATHOLOGY REPORT\nPatient: Karen Dummy    MRN: DEMO-0012    DOB: 1968-10-23\nAccession: SP-25-17257    Collected: 2025-12-01    Status: FINAL\nOrdering physician: Dr. Alex Demo, MD\n\nSPECIMEN:\n  Right breast core biopsy\n\nDIAGNOSIS / SUMMARY:\n  IDC grade 2.\n\nBIOMARKER RESULTS:\n  ER                                 Positive, 98%  [positive]  (IHC)\n  PR                                 Positive, 80%  [positive]  (IHC)\n  HER2 IHC                           2+  [equivocal]  (IHC)\n  HER2 ISH                           Not amplified (ratio 1.1)  [negative]  (ISH)\n  Ki-67                              18%  [intermediate]  (IHC)\n\nHER2 testing performed and interpreted per ASCO/CAP guideline (2023 update). Cold ischemia <1 h; formalin fixation 6-72 h.\n\nElectronically signed: Dr. Morgan Testa, MD  2025-12-01"
+  }
+ ],
+ "Insurance": [
+  {
+   "id": "DEMO-0012-Insurance-001",
+   "pmgType": "Insurance",
+   "resourceType": "Coverage",
+   "payer": "Prairie Mutual Insurance",
+   "payerFictional": true,
+   "plan": "Prairie Mutual Choice HMO (fictional)",
+   "planType": "Commercial HMO",
+   "memberId": "PMI-7731034",
+   "groupNumber": "PMI-31440",
+   "subscriber": "Self",
+   "relationship": "self",
+   "effectiveDate": "2024-01-01",
+   "status": "active",
+   "eligibilityVerification": "Verified 2026-12-10 (demo)",
+   "payerPhone": "(555) 010-0310",
+   "payerFax": "(555) 010-0311",
+   "payerPortal": null,
+   "pharmacyBenefit": "DemoRx PBM (fictional) - BIN 000000 / PCN DEMO",
+   "note": null
+  }
+ ],
+ "Provider": [
+  {
+   "id": "DEMO-0012-Provider-001",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-CRC",
+   "name": "Riley Coordinator, CCRP",
+   "role": "Research Coordinator",
+   "specialty": "Clinical Research",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-002",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-DEMO",
+   "name": "Dr. Alex Demo, MD",
+   "role": "Medical Oncologist",
+   "specialty": "Hematology/Oncology",
+   "npi": "1234567893",
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-003",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-FICTIONAL",
+   "name": "Dr. Sam Fictional, MD",
+   "role": "Breast Surgeon",
+   "specialty": "Surgical Oncology",
+   "npi": "DEMO-NPI-0003",
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-004",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-MOCK",
+   "name": "Dr. Jordan Mock, MD",
+   "role": "Radiation Oncologist",
+   "specialty": "Radiation Oncology",
+   "npi": "DEMO-NPI-0004",
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-005",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-NAV",
+   "name": "Taylor Navigator, RN, OCN",
+   "role": "Nurse Navigator",
+   "specialty": "Oncology Nursing",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-006",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-PA",
+   "name": "Jamie Authson",
+   "role": "Prior Authorization Specialist",
+   "specialty": "Revenue Cycle",
+   "npi": null,
+   "organization": "Lone Star Breast Oncology"
+  },
+  {
+   "id": "DEMO-0012-Provider-007",
+   "pmgType": "Provider",
+   "resourceType": "Practitioner",
+   "providerId": "PRV-SAMPLE",
+   "name": "Dr. Casey Sample, MD",
+   "role": "Radiologist",
+   "specialty": "Diagnostic Radiology",
+   "npi": "DEMO-NPI-0005",
+   "organization": "Affiliated (fictional)"
+  }
+ ],
+ "Facility": [
+  {
+   "id": "DEMO-0012-Facility-001",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-DEMO-RT",
+   "name": "Lone Star Radiation Oncology (demo)",
+   "type": "Radiation oncology",
+   "address": "100 Example Blvd, Suite 100, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0140"
+  },
+  {
+   "id": "DEMO-0012-Facility-002",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-HILL-IMAGING",
+   "name": "Hill Country Demo Imaging",
+   "type": "Imaging center",
+   "address": "42 Placeholder Pkwy, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0150"
+  },
+  {
+   "id": "DEMO-0012-Facility-003",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-CENTRAL",
+   "name": "Lone Star Breast Oncology",
+   "type": "Outpatient oncology clinic",
+   "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0199"
+  },
+  {
+   "id": "DEMO-0012-Facility-004",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-LSBO-INFUSION",
+   "name": "Lone Star Breast Oncology Infusion Center",
+   "type": "Infusion center",
+   "address": "100 Example Blvd, Suite 250, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0197"
+  },
+  {
+   "id": "DEMO-0012-Facility-005",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-PECAN-HOSP",
+   "name": "Pecan Valley Demo Hospital",
+   "type": "Hospital",
+   "address": "9 Sample Medical Dr, Round Rock, TX 00000 (fictional)",
+   "phone": "(555) 010-0160"
+  },
+  {
+   "id": "DEMO-0012-Facility-006",
+   "pmgType": "Facility",
+   "resourceType": "Location",
+   "facilityId": "FAC-SYNTH-PATH",
+   "name": "Synthetic Pathology Associates",
+   "type": "Pathology laboratory",
+   "address": "7 Test Tube Way, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0170"
+  }
+ ],
+ "PriorAuth": [
+  {
+   "id": "DEMO-0012-PriorAuth-001",
+   "pmgType": "PriorAuth",
+   "resourceType": "Claim",
+   "use": "preauthorization",
+   "reference": "PMI-PA-61877",
+   "payer": "Prairie Mutual Insurance",
+   "memberId": "PMI-7731034",
+   "plan": "Prairie Mutual Choice HMO (fictional)",
+   "drug": "abemaciclib (Verzenio)",
+   "status": "Reauthorization due",
+   "createdDate": "2026-05-20",
+   "lineOfTherapy": "Adjuvant",
+   "icd10Submitted": "C50.411",
+   "authorizationNumber": "PMI-AUTH-61877",
+   "validityPeriod": "2026-05-22 to 2026-11-21",
+   "denialReason": null,
+   "appealDeadline": null,
+   "peerToPeerDeadline": null,
+   "payerPolicy": "PMI-ONC-022",
+   "payerPortal": null,
+   "notes": "Prairie Mutual requires reauthorization every 6 months (policy PMI-ONC-022): attestation of tolerance, no recurrence, LFTs within 60 days. Expired 11/21.",
+   "history": [
+    {
+     "date": "2026-05-20",
+     "event": "Submitted"
+    },
+    {
+     "date": "2026-05-22",
+     "event": "Approved (6 months)"
+    },
+    {
+     "date": "2026-11-21",
+     "event": "Authorization expired - renewal not submitted"
+    }
+   ],
+   "requestedDrug": "DEMO-0012-RequestedDrug-001",
+   "specialist": "Jamie Authson"
+  }
+ ],
+ "RequestedDrug": [
+  {
+   "id": "DEMO-0012-RequestedDrug-001",
+   "pmgType": "RequestedDrug",
+   "resourceType": "MedicationRequest",
+   "medication": "abemaciclib",
+   "label": "abemaciclib (Verzenio)",
+   "code": {
+    "system": "NDC/oral",
+    "code": "oral"
+   },
+   "dose": "150 mg -> 100 mg (08/2026)",
+   "route": "PO",
+   "frequency": "BID",
+   "plannedStart": "2026-07-13",
+   "duration": "12 months",
+   "siteOfCare": "Specialty pharmacy (DemoRx, fictional)",
+   "diagnosis": "C50.411",
+   "lineOfTherapy": "Adjuvant",
+   "prescriber": "Dr. Alex Demo, MD",
+   "prescriberNpi": "1234567893"
+  }
+ ],
+ "NavigatorTask": [
+  {
+   "id": "DEMO-0012-NavigatorTask-001",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Submit abemaciclib reauthorization to Prairie Mutual (expired 11/21)",
+   "category": "Prior auth",
+   "dueDate": "2026-11-20",
+   "createdDate": "2026-11-01",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 20,
+   "priority": "high",
+   "owner": "Jamie Authson",
+   "ownerRole": "Prior Authorization Specialist",
+   "detail": "Specialty pharmacy says next fill on hold.",
+   "patient": "Karen Dummy",
+   "mrn": "DEMO-0012"
+  },
+  {
+   "id": "DEMO-0012-NavigatorTask-002",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Schedule baseline DEXA (on letrozole)",
+   "category": "Imaging",
+   "dueDate": "2026-08-15",
+   "createdDate": "2026-07-13",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 117,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Karen Dummy",
+   "mrn": "DEMO-0012"
+  },
+  {
+   "id": "DEMO-0012-NavigatorTask-003",
+   "pmgType": "NavigatorTask",
+   "resourceType": "Task",
+   "title": "Monthly CMP/CBC on abemaciclib",
+   "category": "Lab/monitoring",
+   "dueDate": "2026-12-07",
+   "createdDate": "2026-11-09",
+   "status": "open",
+   "overdue": true,
+   "daysOverdue": 3,
+   "priority": "normal",
+   "owner": "Taylor Navigator, RN, OCN",
+   "ownerRole": "Nurse Navigator",
+   "detail": "",
+   "patient": "Karen Dummy",
+   "mrn": "DEMO-0012"
+  }
+ ],
+ "InboxItem": [
+  {
+   "id": "DEMO-0012-InboxItem-001",
+   "pmgType": "InboxItem",
+   "resourceType": "Communication",
+   "date": "2026-12-04",
+   "type": "Pharmacy",
+   "from": "DemoRx Specialty Pharmacy (fictional)",
+   "subject": "Refill on hold: abemaciclib",
+   "body": "Refill on hold - prior authorization expired 11/21/2026. Patient has ~6 days of supply.",
+   "status": "unread",
+   "priority": "high",
+   "assignedTo": "Taylor Navigator, RN, OCN",
+   "patient": "Karen Dummy",
+   "mrn": "DEMO-0012"
+  }
+ ],
+ "edges": [
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_INSURANCE",
+   "to": "DEMO-0012-Insurance-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_CANCER",
+   "to": "DEMO-0012-CancerOccurrence-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0012-ConditionState-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0012-ConditionState-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0012-ConditionState-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_CONDITION",
+   "to": "DEMO-0012-ConditionState-004"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_STAGE",
+   "to": "DEMO-0012-Stage-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_STAGE",
+   "to": "DEMO-0012-Stage-002"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_GRADE",
+   "to": "DEMO-0012-Grade-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0012-Biomarker-001"
+  },
+  {
+   "from": "DEMO-0012-Biomarker-001",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0012-Biomarker-002"
+  },
+  {
+   "from": "DEMO-0012-Biomarker-002",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0012-Biomarker-003"
+  },
+  {
+   "from": "DEMO-0012-Biomarker-003",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0012-Biomarker-004"
+  },
+  {
+   "from": "DEMO-0012-Biomarker-004",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-CancerOccurrence-001",
+   "rel": "HAS_BIOMARKER",
+   "to": "DEMO-0012-Biomarker-005"
+  },
+  {
+   "from": "DEMO-0012-Biomarker-005",
+   "rel": "DERIVED_FROM",
+   "to": "DEMO-0012-Document-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_TREATMENT_PLAN",
+   "to": "DEMO-0012-TreatmentPlan-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-001"
+  },
+  {
+   "from": "DEMO-0012-TreatmentPlan-001",
+   "rel": "INCLUDES",
+   "to": "DEMO-0012-MedicationState-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-002"
+  },
+  {
+   "from": "DEMO-0012-TreatmentPlan-001",
+   "rel": "INCLUDES",
+   "to": "DEMO-0012-MedicationState-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_TREATMENT_PLAN",
+   "to": "DEMO-0012-TreatmentPlan-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-003"
+  },
+  {
+   "from": "DEMO-0012-TreatmentPlan-002",
+   "rel": "INCLUDES",
+   "to": "DEMO-0012-MedicationState-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-004"
+  },
+  {
+   "from": "DEMO-0012-TreatmentPlan-002",
+   "rel": "INCLUDES",
+   "to": "DEMO-0012-MedicationState-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_MEDICATION",
+   "to": "DEMO-0012-MedicationState-006"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ALLERGY",
+   "to": "DEMO-0012-Allergies-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROCEDURE",
+   "to": "DEMO-0012-Procedure-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROCEDURE",
+   "to": "DEMO-0012-Procedure-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0012-ImagingStudy-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-003"
+  },
+  {
+   "from": "DEMO-0012-ImagingStudy-001",
+   "rel": "HAS_REPORT",
+   "to": "DEMO-0012-Document-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0012-ImagingStudy-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-004"
+  },
+  {
+   "from": "DEMO-0012-ImagingStudy-002",
+   "rel": "HAS_REPORT",
+   "to": "DEMO-0012-Document-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_IMAGING",
+   "to": "DEMO-0012-ImagingStudy-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-006"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-007"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-008"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-009"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-010"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-011"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-012"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-013"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-014"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-015"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-016"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-017"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-018"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-019"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-020"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-021"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-022"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-023"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-024"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-025"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-026"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-027"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-028"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-029"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-030"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-031"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-032"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-033"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-034"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-035"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-036"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-037"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-038"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-039"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-040"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-041"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-042"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-043"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-044"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-045"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-046"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-047"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-048"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-049"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-050"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-051"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-052"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-053"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-054"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-055"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-056"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-057"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-058"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-059"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-060"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-061"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-062"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-063"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-064"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_LAB",
+   "to": "DEMO-0012-Laboratory-065"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-001"
+  },
+  {
+   "from": "DEMO-0012-Encounter-001",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-002"
+  },
+  {
+   "from": "DEMO-0012-Encounter-002",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-003"
+  },
+  {
+   "from": "DEMO-0012-Encounter-003",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-004"
+  },
+  {
+   "from": "DEMO-0012-Encounter-004",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-005"
+  },
+  {
+   "from": "DEMO-0012-Encounter-005",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-006"
+  },
+  {
+   "from": "DEMO-0012-Encounter-006",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-006"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_ENCOUNTER",
+   "to": "DEMO-0012-Encounter-007"
+  },
+  {
+   "from": "DEMO-0012-Encounter-007",
+   "rel": "HAS_VITALS",
+   "to": "DEMO-0012-Vitals-007"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-005"
+  },
+  {
+   "from": "DEMO-0012-Encounter-007",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-006"
+  },
+  {
+   "from": "DEMO-0012-Encounter-001",
+   "rel": "HAS_DOCUMENT",
+   "to": "DEMO-0012-Document-006"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PRIOR_AUTH",
+   "to": "DEMO-0012-PriorAuth-001"
+  },
+  {
+   "from": "DEMO-0012-PriorAuth-001",
+   "rel": "REQUESTS",
+   "to": "DEMO-0012-RequestedDrug-001"
+  },
+  {
+   "from": "DEMO-0012-PriorAuth-001",
+   "rel": "UNDER_COVERAGE",
+   "to": "DEMO-0012-Insurance-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0012-NavigatorTask-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0012-NavigatorTask-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_TASK",
+   "to": "DEMO-0012-NavigatorTask-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_INBOX_ITEM",
+   "to": "DEMO-0012-InboxItem-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-006"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "HAS_PROVIDER",
+   "to": "DEMO-0012-Provider-007"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-001"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-002"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-003"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-004"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-005"
+  },
+  {
+   "from": "DEMO-0012-Patient",
+   "rel": "RECEIVES_CARE_AT",
+   "to": "DEMO-0012-Facility-006"
+  }
+ ]
+}

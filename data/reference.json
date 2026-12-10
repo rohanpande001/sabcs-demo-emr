@@ -1,0 +1,157 @@
+{
+ "synthetic": true,
+ "disclaimer": "ALL DATA SYNTHETIC - invented for the SABCS 2026 Optimist demo. No real patients, providers, payers or PHI.",
+ "generated": "2026-12-10",
+ "asOfDate": "2026-12-10",
+ "clinic": {
+  "id": "FAC-LSBO-CENTRAL",
+  "name": "Lone Star Breast Oncology",
+  "type": "Outpatient oncology clinic",
+  "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+  "phone": "(555) 010-0199",
+  "fax": "(555) 010-0198",
+  "taxId": "00-0000000 (fictional)"
+ },
+ "schema": "pmg-like-v1 (see README)",
+ "count": 20,
+ "providers": {
+  "PRV-DEMO": {
+   "id": "PRV-DEMO",
+   "name": "Dr. Alex Demo, MD",
+   "role": "Medical Oncologist",
+   "specialty": "Hematology/Oncology",
+   "npi": "1234567893",
+   "npiNote": "CMS example NPI used by the Bluebonnet mock payer portal"
+  },
+  "PRV-PLACEHOLDER": {
+   "id": "PRV-PLACEHOLDER",
+   "name": "Dr. Priya Placeholder, MD",
+   "role": "Medical Oncologist",
+   "specialty": "Hematology/Oncology",
+   "npi": "DEMO-NPI-0002"
+  },
+  "PRV-FICTIONAL": {
+   "id": "PRV-FICTIONAL",
+   "name": "Dr. Sam Fictional, MD",
+   "role": "Breast Surgeon",
+   "specialty": "Surgical Oncology",
+   "npi": "DEMO-NPI-0003"
+  },
+  "PRV-MOCK": {
+   "id": "PRV-MOCK",
+   "name": "Dr. Jordan Mock, MD",
+   "role": "Radiation Oncologist",
+   "specialty": "Radiation Oncology",
+   "npi": "DEMO-NPI-0004"
+  },
+  "PRV-SAMPLE": {
+   "id": "PRV-SAMPLE",
+   "name": "Dr. Casey Sample, MD",
+   "role": "Radiologist",
+   "specialty": "Diagnostic Radiology",
+   "npi": "DEMO-NPI-0005"
+  },
+  "PRV-TESTA": {
+   "id": "PRV-TESTA",
+   "name": "Dr. Morgan Testa, MD",
+   "role": "Pathologist",
+   "specialty": "Anatomic Pathology",
+   "npi": "DEMO-NPI-0006"
+  },
+  "PRV-NAV": {
+   "id": "PRV-NAV",
+   "name": "Taylor Navigator, RN, OCN",
+   "role": "Nurse Navigator",
+   "specialty": "Oncology Nursing",
+   "npi": null
+  },
+  "PRV-CRC": {
+   "id": "PRV-CRC",
+   "name": "Riley Coordinator, CCRP",
+   "role": "Research Coordinator",
+   "specialty": "Clinical Research",
+   "npi": null
+  },
+  "PRV-PA": {
+   "id": "PRV-PA",
+   "name": "Jamie Authson",
+   "role": "Prior Authorization Specialist",
+   "specialty": "Revenue Cycle",
+   "npi": null
+  },
+  "PRV-PHARM": {
+   "id": "PRV-PHARM",
+   "name": "Dana Pharmer, PharmD, BCOP",
+   "role": "Oncology Pharmacist",
+   "specialty": "Pharmacy",
+   "npi": null
+  },
+  "PRV-GC": {
+   "id": "PRV-GC",
+   "name": "Avery Geneson, MS, CGC",
+   "role": "Genetic Counselor",
+   "specialty": "Cancer Genetics",
+   "npi": null
+  },
+  "PRV-CARD": {
+   "id": "PRV-CARD",
+   "name": "Dr. Robin Heartwell, MD",
+   "role": "Cardio-oncologist",
+   "specialty": "Cardiology",
+   "npi": "DEMO-NPI-0007"
+  }
+ },
+ "facilities": {
+  "FAC-LSBO-CENTRAL": {
+   "id": "FAC-LSBO-CENTRAL",
+   "name": "Lone Star Breast Oncology",
+   "type": "Outpatient oncology clinic",
+   "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0199",
+   "fax": "(555) 010-0198",
+   "taxId": "00-0000000 (fictional)"
+  },
+  "FAC-LSBO-INFUSION": {
+   "id": "FAC-LSBO-INFUSION",
+   "name": "Lone Star Breast Oncology Infusion Center",
+   "type": "Infusion center",
+   "address": "100 Example Blvd, Suite 250, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0197"
+  },
+  "FAC-HILL-IMAGING": {
+   "id": "FAC-HILL-IMAGING",
+   "name": "Hill Country Demo Imaging",
+   "type": "Imaging center",
+   "address": "42 Placeholder Pkwy, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0150"
+  },
+  "FAC-PECAN-HOSP": {
+   "id": "FAC-PECAN-HOSP",
+   "name": "Pecan Valley Demo Hospital",
+   "type": "Hospital",
+   "address": "9 Sample Medical Dr, Round Rock, TX 00000 (fictional)",
+   "phone": "(555) 010-0160"
+  },
+  "FAC-SYNTH-PATH": {
+   "id": "FAC-SYNTH-PATH",
+   "name": "Synthetic Pathology Associates",
+   "type": "Pathology laboratory",
+   "address": "7 Test Tube Way, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0170"
+  },
+  "FAC-DEMOSEQ": {
+   "id": "FAC-DEMOSEQ",
+   "name": "DemoSeq Genomics (fictional lab)",
+   "type": "Reference genomics laboratory",
+   "address": "1 Sequence Ct, Nowhere, CA 00000 (fictional)",
+   "phone": "(555) 010-0180"
+  },
+  "FAC-DEMO-RT": {
+   "id": "FAC-DEMO-RT",
+   "name": "Lone Star Radiation Oncology (demo)",
+   "type": "Radiation oncology",
+   "address": "100 Example Blvd, Suite 100, Austin, TX 00000 (fictional)",
+   "phone": "(555) 010-0140"
+  }
+ }
+}

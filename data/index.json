@@ -1,0 +1,755 @@
+{
+ "synthetic": true,
+ "disclaimer": "ALL DATA SYNTHETIC - invented for the SABCS 2026 Optimist demo. No real patients, providers, payers or PHI.",
+ "generated": "2026-12-10",
+ "asOfDate": "2026-12-10",
+ "clinic": {
+  "id": "FAC-LSBO-CENTRAL",
+  "name": "Lone Star Breast Oncology",
+  "type": "Outpatient oncology clinic",
+  "address": "100 Example Blvd, Suite 200, Austin, TX 00000 (fictional)",
+  "phone": "(555) 010-0199",
+  "fax": "(555) 010-0198",
+  "taxId": "00-0000000 (fictional)"
+ },
+ "schema": "pmg-like-v1 (see README)",
+ "count": 20,
+ "patients": [
+  {
+   "mrn": "DEMO-0001",
+   "name": "Jane Sample",
+   "dob": "1968-04-12",
+   "age": 58,
+   "sex": "F",
+   "subtype": "HR+/HER2-low",
+   "diagnosis": "Right breast Invasive ductal carcinoma, NST (C50.411)",
+   "stage": "Stage IV (recurrent; rT0 N0 M1 - bone, liver)",
+   "currentTherapy": "Trastuzumab deruxtecan (planned) [planned]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Bluebonnet Health Plan",
+   "plan": "Bluebonnet Gold PPO (fictional)",
+   "memberId": "BBH-100001",
+   "bluebonnetPortalMember": true,
+   "priorAuths": [
+    {
+     "ref": null,
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "Not submitted (draft needed)"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 0,
+   "unreadInbox": 2,
+   "scenario": "HR+/HER2-low metastatic breast cancer (bone, liver), progressed on 2L capecitabine; Enhertu planned 3L - Bluebonnet PA not yet submitted.",
+   "useCases": [
+    "Prior auth: Enhertu (Bluebonnet)",
+    "Trial pre-screen: HR+/HER2-low MBC post-chemo"
+   ],
+   "dataQualityFlags": [
+    "Primary tumor (2018) was HER2 IHC 0; HER2-low only on 2023 liver biopsy - PA must cite the metastatic specimen.",
+    "Enhertu PA not yet submitted; target start 2026-12-17."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-12-03"
+  },
+  {
+   "mrn": "DEMO-0002",
+   "name": "Maria Testcase",
+   "dob": "1975-09-30",
+   "age": 51,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative (IHC 0)",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+   "stage": "Stage IV de novo (cT2 cN1 M1, bone-only)",
+   "currentTherapy": "Ribociclib + letrozole [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Bluebonnet Health Plan",
+   "plan": "Bluebonnet Silver HMO (fictional)",
+   "memberId": "BBH-100002",
+   "bluebonnetPortalMember": true,
+   "priorAuths": [
+    {
+     "ref": "BBH-PA-2026-100101",
+     "drug": "Ribociclib (Kisqali)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 2,
+   "unreadInbox": 1,
+   "scenario": "De novo HR+/HER2- (IHC 0) bone-only metastatic breast cancer; 1L ribociclib + letrozole started 2026-12-05 after Bluebonnet approval. Monitoring calendar (ECG/LFT) and pending NGS.",
+   "useCases": [
+    "Nurse navigator: ribociclib monitoring + overdue items",
+    "Prior auth: approved Kisqali example (BBH-PA-2026-100101)"
+   ],
+   "dataQualityFlags": [
+    "Tissue NGS (PIK3CA/ESR1) sent 2026-11-02, still pending (>5 weeks).",
+    "Dental clearance before zoledronic acid overdue.",
+    "Day-14 ECG and LFTs not yet scheduled."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-12-05"
+  },
+  {
+   "mrn": "DEMO-0003",
+   "name": "Linda Placeholder",
+   "dob": "1959-01-22",
+   "age": 67,
+   "sex": "F",
+   "subtype": "HR+/HER2-low, ESR1-mutant",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+   "stage": "Stage IV (recurrent; M1 bone, lung)",
+   "currentTherapy": "Trastuzumab deruxtecan (pending PA) [planned]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Bluebonnet Health Plan",
+   "plan": "Bluebonnet Medicare Advantage (fictional)",
+   "memberId": "BBH-100003",
+   "bluebonnetPortalMember": true,
+   "priorAuths": [
+    {
+     "ref": "BBH-PA-2026-100102",
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "In review"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 0,
+   "unreadInbox": 1,
+   "scenario": "HR+/HER2-low (IHC 2+/ISH-) MBC with ESR1 Y537S; post AI+palbociclib, elacestrant, paclitaxel. Enhertu PA BBH-PA-2026-100102 in review.",
+   "useCases": [
+    "Prior auth: Enhertu in review (Bluebonnet)",
+    "Trial pre-screen: ESR1-mutant / HER2-low MBC"
+   ],
+   "dataQualityFlags": [
+    "Grade 2 neuropathy from paclitaxel.",
+    "CKD 3a (creatinine 1.3) - relevant to trial eligibility.",
+    "PA in review since 2026-12-07; no update."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-12-01"
+  },
+  {
+   "mrn": "DEMO-0004",
+   "name": "Ann Example",
+   "dob": "1982-06-05",
+   "age": 44,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative (early, high-risk)",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+   "stage": "Stage IIB (pT2 pN1a M0) - no evidence of disease after local therapy",
+   "currentTherapy": "Ovarian function suppression + anastrozole [active]; Ribociclib (planned, NATALEE) x 3 years [planned]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Bluebonnet Health Plan",
+   "plan": "Bluebonnet Gold PPO (fictional)",
+   "memberId": "BBH-100004",
+   "bluebonnetPortalMember": true,
+   "priorAuths": [
+    {
+     "ref": null,
+     "drug": "Ribociclib (Kisqali)",
+     "status": "Not submitted (draft needed)"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 2,
+   "unreadInbox": 1,
+   "scenario": "Premenopausal high-risk early HR+/HER2- (stage IIB, pN1a, grade 3, Ki-67 35%) after mastectomy, ddAC-T and PMRT; adjuvant ribociclib (NATALEE) + OFS/AI planned - Kisqali PA not yet started.",
+   "useCases": [
+    "Prior auth: Kisqali adjuvant (Bluebonnet)",
+    "Nurse navigator: ECG/estradiol before ribociclib"
+   ],
+   "dataQualityFlags": [
+    "Baseline ECG ordered 2026-11-20, not done (overdue).",
+    "Estradiol to confirm ovarian suppression pending.",
+    "HER2 IHC 1+ (HER2-low) - irrelevant for early stage but may confuse PA forms; still HER2-negative."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-11-20"
+  },
+  {
+   "mrn": "DEMO-0005",
+   "name": "Rosa Fictitious",
+   "dob": "1964-11-18",
+   "age": 62,
+   "sex": "F",
+   "subtype": "HR+/HER2-low (ISH addendum)",
+   "diagnosis": "Left breast Invasive lobular carcinoma (C50.412)",
+   "stage": "Stage IV (recurrent; M1 liver, bone)",
+   "currentTherapy": "Trastuzumab deruxtecan (PA denied - appeal) [on hold]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Bluebonnet Health Plan",
+   "plan": "Bluebonnet Bronze EPO (fictional)",
+   "memberId": "BBH-100005",
+   "bluebonnetPortalMember": true,
+   "priorAuths": [
+    {
+     "ref": "BBH-PA-2026-100103",
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "Denied"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 1,
+   "unreadInbox": 2,
+   "scenario": "HR+ MBC (liver, bone) after ribociclib+AI and capecitabine; Enhertu PA BBH-PA-2026-100103 DENIED (HER2 'not documented', no prior therapy listed). ISH addendum now shows HER2-low - appeal needed.",
+   "useCases": [
+    "Prior auth: Enhertu DENIED -> appeal letter (Bluebonnet)",
+    "Nurse navigator: appeal/P2P deadlines"
+   ],
+   "dataQualityFlags": [
+    "PA was submitted 12/04 with HER2 'pending' and no prior therapies; RFI not answered; denied 12/08.",
+    "HER2 ISH addendum (not amplified -> HER2-low) finalized 12/02 but scanned into chart only 12/09.",
+    "PA used ICD-10 C50.919 (unspecified); chart documents left UOQ C50.412."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-11-18"
+  },
+  {
+   "mrn": "DEMO-0006",
+   "name": "Patricia Mockwell",
+   "dob": "1971-07-19",
+   "age": 55,
+   "sex": "F",
+   "subtype": "HER2-positive (ER-low)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.111)",
+   "stage": "Stage IV de novo; CNS progression 10/2026",
+   "currentTherapy": "Trastuzumab deruxtecan (PA pended) [planned]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Gulf Coast Health",
+   "plan": "Gulf Coast Health Choice PPO (fictional)",
+   "memberId": "GCH-4410021",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "GCH-PA-88231",
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "Pended - information requested"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 2,
+   "unreadInbox": 1,
+   "scenario": "De novo HER2+ MBC (liver, bone) with new brain metastases after 1L THP; SRS done; Enhertu 2L PA pended by Gulf Coast for an echo within 3 months - echo overdue.",
+   "useCases": [
+    "Prior auth: Enhertu HER2+ (pended - missing LVEF)",
+    "Nurse navigator: overdue echo",
+    "Trial pre-screen: HER2+ brain mets"
+   ],
+   "dataQualityFlags": [
+    "Last echo 2026-06-11 (>5 months) - q3-month echo on HER2 therapy overdue; payer pended PA for it.",
+    "ER-low (10%)."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-11-21"
+  },
+  {
+   "mrn": "DEMO-0007",
+   "name": "Grace Fakerson",
+   "dob": "1988-02-27",
+   "age": 38,
+   "sex": "F",
+   "subtype": "Triple-negative, gBRCA1",
+   "diagnosis": "Left breast Invasive ductal carcinoma (basal-like) (C50.412)",
+   "stage": "Stage IIB (clinical) - residual disease after neoadjuvant therapy; NED",
+   "currentTherapy": "Pembrolizumab (complete 9 cycles) [active]; Olaparib x 1 year (OlympiA) [active]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Prairie Mutual Insurance",
+   "plan": "Prairie Mutual Select PPO (fictional)",
+   "memberId": "PMI-7720145",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "PMI-PA-55102",
+     "drug": "olaparib (Lynparza)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 3,
+   "unreadInbox": 1,
+   "scenario": "Germline BRCA1 carrier with stage IIB TNBC; KEYNOTE-522 with residual disease (RCB-II); now adjuvant pembrolizumab + olaparib. Immune hypothyroidism; overdue TSH and RRSO referral.",
+   "useCases": [
+    "Nurse navigator: irAE thyroid labs, genetics cascade, RRSO referral",
+    "Trial pre-screen: residual TNBC / gBRCA"
+   ],
+   "dataQualityFlags": [
+    "TSH recheck overdue (due 12/03).",
+    "Gyn-onc referral for risk-reducing BSO not placed.",
+    "ER-low 2% (treated as TNBC)."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-11-12"
+  },
+  {
+   "mrn": "DEMO-0008",
+   "name": "Dorothy Synthetica",
+   "dob": "1955-03-03",
+   "age": 71,
+   "sex": "F",
+   "subtype": "Triple-negative (HER2 0)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.211)",
+   "stage": "Stage IV (recurrent TNBC; M1 lung, nodes)",
+   "currentTherapy": "Sacituzumab govitecan [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Lone Star Senior Advantage",
+   "plan": "Lone Star Senior Advantage HMO (fictional)",
+   "memberId": "LSSA-30088412",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "LSSA-PA-20260601",
+     "drug": "sacituzumab govitecan (Trodelvy)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 2,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "Metastatic TNBC (lung, mediastinal nodes) on 2L sacituzumab govitecan after pembro + nab-paclitaxel; neutropenia with dose reduction; restaging CT overdue.",
+   "useCases": [
+    "Nurse navigator: overdue restaging CT, G-CSF",
+    "Trial pre-screen: TNBC after prior ADC/IO"
+   ],
+   "dataQualityFlags": [
+    "Restaging CT due 11/26 never scheduled (overdue).",
+    "HER2 IHC 0 on recurrence biopsy (not HER2-low)."
+   ],
+   "ecog": 1,
+   "lastVisit": "2021-04-21"
+  },
+  {
+   "mrn": "DEMO-0009",
+   "name": "Helen Notreal",
+   "dob": "1962-08-08",
+   "age": 64,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative, PIK3CA-mutant",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.512)",
+   "stage": "Stage IV de novo; progression 09/2026 (new liver lesions)",
+   "currentTherapy": "TBD: PI3K-alpha trial vs capivasertib + fulvestrant [pending decision]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Prairie Mutual Insurance",
+   "plan": "Prairie Mutual Select PPO (fictional)",
+   "memberId": "PMI-7720588",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [],
+   "openTasks": 3,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "HR+/HER2- MBC with PIK3CA H1047R; progressed on 1L letrozole + ribociclib (09/2026). Deciding 2L: PI3K-alpha trial vs capivasertib + fulvestrant. Prediabetes (A1c 6.1).",
+   "useCases": [
+    "Trial pre-screen: PIK3CA-mutant HR+/HER2- MBC (2L)",
+    "Teach-me-your-workflow: research coordinator pre-screen"
+   ],
+   "dataQualityFlags": [
+    "HbA1c 6.1 (prediabetes) - check trial glucose criteria.",
+    "No 2L therapy started yet - decision visit 12/02."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-12-02"
+  },
+  {
+   "mrn": "DEMO-0010",
+   "name": "Barbara Testwell",
+   "dob": "1958-12-01",
+   "age": 68,
+   "sex": "F",
+   "subtype": "HR+/HER2-ultralow, ESR1-mutant",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+   "stage": "Stage IV (recurrent; bone-only)",
+   "currentTherapy": "Elacestrant [active]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Lone Star Senior Advantage",
+   "plan": "Lone Star Senior Advantage PPO (fictional)",
+   "memberId": "LSSA-30091277",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [],
+   "openTasks": 2,
+   "overdueTasks": 0,
+   "unreadInbox": 0,
+   "scenario": "HR+/HER2-ultralow bone-only MBC with ESR1 D538G on 2L elacestrant (since 06/2026); CA 27-29 creeping up; restaging due 12/15.",
+   "useCases": [
+    "Trial pre-screen: ESR1-mutant MBC",
+    "Nurse navigator: upcoming restaging"
+   ],
+   "dataQualityFlags": [
+    "CA 27-29 rising without radiographic progression.",
+    "HER2 reported 'IHC 0' in synoptic field; comment says faint staining in <10% (ultralow)."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-11-30"
+  },
+  {
+   "mrn": "DEMO-0011",
+   "name": "Susan Placebo",
+   "dob": "1979-05-14",
+   "age": 47,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative, gBRCA2",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.811)",
+   "stage": "Stage IV (recurrent; M1 bone, liver)",
+   "currentTherapy": "Olaparib (+ leuprolide) [active]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Gulf Coast Health",
+   "plan": "Gulf Coast Health Choice PPO (fictional)",
+   "memberId": "GCH-4412907",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "GCH-PA-80455",
+     "drug": "olaparib (Lynparza)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 3,
+   "unreadInbox": 1,
+   "scenario": "Germline BRCA2 carrier (found only at recurrence) with HR+/HER2- MBC; 2L olaparib with anemia; monthly CBC overdue.",
+   "useCases": [
+    "Nurse navigator: overdue CBC on olaparib, transfusion threshold",
+    "Trial pre-screen: gBRCA2 HR+ MBC"
+   ],
+   "dataQualityFlags": [
+    "Germline testing was not done at initial 2022 diagnosis despite family history (missed).",
+    "Monthly CBC overdue (last 10/28).",
+    "Hgb 8.9."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-11-18"
+  },
+  {
+   "mrn": "DEMO-0012",
+   "name": "Karen Dummy",
+   "dob": "1968-10-23",
+   "age": 58,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative (early, high-risk)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+   "stage": "Stage IIIA (pT2 pN2a M0) - NED",
+   "currentTherapy": "Letrozole + abemaciclib x 2 years (monarchE) [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Prairie Mutual Insurance",
+   "plan": "Prairie Mutual Choice HMO (fictional)",
+   "memberId": "PMI-7731034",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "PMI-PA-61877",
+     "drug": "abemaciclib (Verzenio)",
+     "status": "Reauthorization due"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 3,
+   "unreadInbox": 1,
+   "scenario": "High-risk early HR+/HER2- stage IIIA (pN2a) on adjuvant abemaciclib + letrozole (monarchE) with diarrhea/dose reduction; 6-month reauthorization overdue; DEXA overdue.",
+   "useCases": [
+    "Nurse navigator: PA reauthorization + overdue DEXA + LFTs"
+   ],
+   "dataQualityFlags": [
+    "Prairie Mutual abemaciclib reauthorization was due 11/20 - not submitted; refill may be blocked.",
+    "Baseline DEXA never done."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-11-09"
+  },
+  {
+   "mrn": "DEMO-0013",
+   "name": "Nancy Fictional",
+   "dob": "1984-04-30",
+   "age": 42,
+   "sex": "F",
+   "subtype": "HER2-positive/HR+ (early)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+   "stage": "Stage IIA (clinical); residual disease post neoadjuvant - NED",
+   "currentTherapy": "Ado-trastuzumab emtansine (T-DM1) x14 (KATHERINE) [active]; Tamoxifen [active]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Texas Demo Medicaid",
+   "plan": "Texas Demo Medicaid - STAR (fictional)",
+   "memberId": "TDM-55120773",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "TDM-PA-33019",
+     "drug": "ado-trastuzumab emtansine (Kadcyla)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "Early HER2+/HR+ stage IIA with residual disease after TCHP; adjuvant T-DM1 (C8 of 14) + tamoxifen. Echo overdue (q3 months), mild thrombocytopenia.",
+   "useCases": [
+    "Nurse navigator: overdue echo on T-DM1"
+   ],
+   "dataQualityFlags": [
+    "Echo due 11/20 not done.",
+    "Transportation barrier documented (Medicaid ride benefit)."
+   ],
+   "ecog": 0,
+   "lastVisit": "2025-12-24"
+  },
+  {
+   "mrn": "DEMO-0014",
+   "name": "Betty Imaginary",
+   "dob": "1950-01-09",
+   "age": 76,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative (early, low-risk)",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+   "stage": "Stage IA - NED (survivorship)",
+   "currentTherapy": "Anastrozole x 5 years [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Lone Star Senior Advantage",
+   "plan": "Lone Star Senior Advantage HMO (fictional)",
+   "memberId": "LSSA-30017745",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [],
+   "openTasks": 2,
+   "overdueTasks": 2,
+   "unreadInbox": 0,
+   "scenario": "Low-risk stage IA HR+/HER2- (Oncotype RS 12) on adjuvant anastrozole (year 3); annual mammogram and DEXA overdue; arthralgias.",
+   "useCases": [
+    "Nurse navigator: survivorship overdue items",
+    "Trial pre-screen negative example (low risk)"
+   ],
+   "dataQualityFlags": [
+    "Annual mammogram overdue (last 2025-02-18).",
+    "DEXA overdue (osteopenia T -1.8 in 2024)."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-10-06"
+  },
+  {
+   "mrn": "DEMO-0015",
+   "name": "Sandra Sampleton",
+   "dob": "1973-06-17",
+   "age": 53,
+   "sex": "F",
+   "subtype": "ER+/PR-, HER2 equivocal (ISH pending)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+   "stage": "Clinical stage IIB (provisional) - staging incomplete",
+   "currentTherapy": "None (workup)",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Gulf Coast Health",
+   "plan": "Gulf Coast Health Value HMO (fictional)",
+   "memberId": "GCH-4419330",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": null,
+     "drug": "breast MRI (breast MRI)",
+     "status": "Not submitted"
+    }
+   ],
+   "openTasks": 7,
+   "overdueTasks": 3,
+   "unreadInbox": 1,
+   "scenario": "New diagnosis right breast IDC grade 3 (cT2 cN1); HER2 IHC 2+ with FISH pending, Ki-67 pending; staging scans and MRI ordered but not scheduled; insurance not verified.",
+   "useCases": [
+    "Nurse navigator: new-patient intake checklist",
+    "Trial pre-screen: incomplete workup (HER2 pending)"
+   ],
+   "dataQualityFlags": [
+    "HER2 FISH pending (IHC 2+).",
+    "Staging CT/bone scan not scheduled.",
+    "New insurance - eligibility not verified; HMO referral needed."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-12-08"
+  },
+  {
+   "mrn": "DEMO-0016",
+   "name": "Carol Mockingbird",
+   "dob": "1977-09-02",
+   "age": 49,
+   "sex": "F",
+   "subtype": "HR-negative/HER2-low",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.312)",
+   "stage": "Stage IV (recurrent; M1 lung, pleura)",
+   "currentTherapy": "Trastuzumab deruxtecan (PA denied - appeal) [on hold]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Gulf Coast Health",
+   "plan": "Gulf Coast Health Choice PPO (fictional)",
+   "memberId": "GCH-4415562",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "GCH-PA-87990",
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "Denied"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 2,
+   "unreadInbox": 1,
+   "scenario": "HR-negative/HER2-low (IHC 1+) metastatic breast cancer (lung, pleura) after carboplatin/gemcitabine and sacituzumab; Enhertu PA DENIED by Gulf Coast ('HER2 from primary >24 months old') although a 2025 lung biopsy shows IHC 1+ - appeal needed.",
+   "useCases": [
+    "Prior auth: Enhertu denial -> appeal (Gulf Coast)",
+    "Trial pre-screen: HER2-low HR-negative MBC"
+   ],
+   "dataQualityFlags": [
+    "Payer only received 2023 primary pathology; 2025 lung biopsy HER2 IHC 1+ report not sent.",
+    "Small pleural effusion; SpO2 94%."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-10-26"
+  },
+  {
+   "mrn": "DEMO-0017",
+   "name": "Deborah Exampleton",
+   "dob": "1961-04-04",
+   "age": 65,
+   "sex": "F",
+   "subtype": "HR+/HER2-low (lobular)",
+   "diagnosis": "Right breast Invasive lobular carcinoma (C50.411)",
+   "stage": "Stage IV (recurrent; M1 bone, distant nodes)",
+   "currentTherapy": "Fulvestrant + ribociclib (ribociclib pending PA) [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Lone Star Senior Advantage",
+   "plan": "Lone Star Senior Advantage PPO (fictional)",
+   "memberId": "LSSA-30104456",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "LSSA-CD-2026-118804",
+     "drug": "Ribociclib (Kisqali)",
+     "status": "Pending - no response"
+    }
+   ],
+   "openTasks": 4,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "Relapse on adjuvant anastrozole (bone, nodes) - endocrine-resistant; 1L Kisqali + fulvestrant PA pending with Lone Star Senior Advantage for 16 days (no response); fulvestrant already started.",
+   "useCases": [
+    "Prior auth: Kisqali pending - chase",
+    "Nurse navigator: overdue PA follow-up, copay assistance"
+   ],
+   "dataQualityFlags": [
+    "Part D coverage determination should be decided within 72h - no response since 11/24; no confirmation number.",
+    "Copay ~$3,100/month without assistance.",
+    "ctDNA (PIK3CA/ESR1) pending."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-11-20"
+  },
+  {
+   "mrn": "DEMO-0018",
+   "name": "Michelle Phantom",
+   "dob": "1990-11-11",
+   "age": 36,
+   "sex": "F",
+   "subtype": "HR+/HER2-negative, gBRCA2 (early)",
+   "diagnosis": "Left breast Invasive ductal carcinoma (C50.412)",
+   "stage": "Stage IIIA (clinical); residual disease - NED",
+   "currentTherapy": "Olaparib x 1 year (OlympiA) [active]; Goserelin + exemestane [active]",
+   "oncologist": "Dr. Priya Placeholder, MD",
+   "payer": "Prairie Mutual Insurance",
+   "plan": "Prairie Mutual Select PPO (fictional)",
+   "memberId": "PMI-7740021",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "PMI-PA-60231",
+     "drug": "olaparib (Lynparza)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 1,
+   "unreadInbox": 0,
+   "scenario": "Young gBRCA2 carrier with high-risk early HR+/HER2- (residual ypT2 ypN1a, CPS+EG 3) on adjuvant olaparib + OFS/exemestane; fertility preservation done.",
+   "useCases": [
+    "Nurse navigator: survivorship + olaparib CBC",
+    "Trial pre-screen: young women / gBRCA early stage"
+   ],
+   "dataQualityFlags": [
+    "Abemaciclib vs olaparib discussion documented; chose olaparib.",
+    "Psychology referral pending."
+   ],
+   "ecog": 0,
+   "lastVisit": "2026-11-16"
+  },
+  {
+   "mrn": "DEMO-0019",
+   "name": "Laura Testarossa",
+   "dob": "1976-03-21",
+   "age": 50,
+   "sex": "F",
+   "subtype": "HER2-positive/HR- (locally advanced)",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.111)",
+   "stage": "Stage IIIB - on neoadjuvant therapy",
+   "currentTherapy": "TCHP x6 [active]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Texas Demo Medicaid",
+   "plan": "Texas Demo Medicaid - STAR (fictional)",
+   "memberId": "TDM-55139902",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": "TDM-PA-34477",
+     "drug": "pertuzumab + trastuzumab (pertuzumab + trastuzumab)",
+     "status": "Approved"
+    }
+   ],
+   "openTasks": 2,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "Locally advanced HER2+/HR- stage IIIB (cT4b N1) on neoadjuvant TCHP (C4 of 6); grade 3 diarrhea admission; echo before C5 overdue; C5 due 12/15.",
+   "useCases": [
+    "Nurse navigator: overdue echo before C5, toxicity follow-up"
+   ],
+   "dataQualityFlags": [
+    "Echo before C5 (due 12/08) not done.",
+    "C3 delayed 1 week for diarrhea (admission 10/31-11/02)."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-09-06"
+  },
+  {
+   "mrn": "DEMO-0020",
+   "name": "Joan Hypothetical",
+   "dob": "1948-07-27",
+   "age": 78,
+   "sex": "F",
+   "subtype": "HR+/HER2-ultralow",
+   "diagnosis": "Right breast Invasive ductal carcinoma (C50.411)",
+   "stage": "Stage IV (recurrent; M1 bone, liver)",
+   "currentTherapy": "Trastuzumab deruxtecan (planned, DESTINY-Breast06) [planned]",
+   "oncologist": "Dr. Alex Demo, MD",
+   "payer": "Lone Star Senior Advantage",
+   "plan": "Lone Star Senior Advantage PPO (fictional)",
+   "memberId": "LSSA-30008891",
+   "bluebonnetPortalMember": false,
+   "priorAuths": [
+    {
+     "ref": null,
+     "drug": "Trastuzumab deruxtecan (Enhertu)",
+     "status": "Not submitted (draft needed)"
+    }
+   ],
+   "openTasks": 3,
+   "overdueTasks": 1,
+   "unreadInbox": 1,
+   "scenario": "Elderly, chemo-naive HR+/HER2-ultralow MBC (bone, liver) after 2 endocrine-based lines; Enhertu (DESTINY-Breast06) planned - PA draft needed; pathology synoptic says 'HER2 0' (ultralow in comment). CrCl ~45.",
+   "useCases": [
+    "Prior auth: Enhertu HER2-ultralow (Medicare Advantage)",
+    "Trial pre-screen: elderly/renal edge case"
+   ],
+   "dataQualityFlags": [
+    "HER2 synoptic field reads '0'; ultralow only in comment - easy to mis-submit as HER2-negative.",
+    "Bone scan overdue.",
+    "CrCl ~45 mL/min."
+   ],
+   "ecog": 1,
+   "lastVisit": "2026-12-01"
+  }
+ ],
+ "files": {
+  "all": "patients.json",
+  "perPatient": "patients/{MRN}.json",
+  "fhir": "fhir/{MRN}.json",
+  "tasks": "tasks.json",
+  "payerPolicies": "payer-policies.json"
+ }
+}
